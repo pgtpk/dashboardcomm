@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agrar-Frühwarnsystem · Beschaffungsrisiken LEH</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="viz-root">
+  <header class="kopf">
+    <div>
+      <h1>Agrar-Frühwarnsystem</h1>
+      <p class="sub">Naturereignisse mit Wirkung auf Beschaffungspreise im deutschen Lebensmitteleinzelhandel</p>
+    </div>
+    <div class="meta" id="meta"></div>
+  </header>
+  <div id="banner"></div>
+
+  <section class="kacheln" id="kacheln" aria-label="Lage je Rohstoff"></section>
+
+  <section class="raster">
+    <div class="panel karte-panel">
+      <div class="panel-kopf">
+        <h2>Lagekarte</h2>
+        <div class="filter" id="filter" role="group" aria-label="Rohstoff wählen"></div>
+      </div>
+      <div id="karte" role="img" aria-label="Weltkarte der Anbauregionen mit Signalstufen"></div>
+      <div class="legende" id="legende"></div>
+    </div>
+    <div class="panel">
+      <div class="panel-kopf"><h2>Hypothesen</h2><span class="hinweis">regelbasiert · täglich aktualisiert</span></div>
+      <div id="hypothesen"></div>
+    </div>
+  </section>
+
+  <section class="raster">
+    <div class="panel">
+      <div class="panel-kopf">
+        <h2 id="preis-titel">Weltmarktpreis</h2>
+        <div class="filter" id="zeitraum" role="group" aria-label="Zeitraum"></div>
+      </div>
+      <div class="chart-box"><canvas id="preis-chart" aria-label="Preisverlauf"></canvas></div>
+      <p class="quelle" id="preis-quelle"></p>
+    </div>
+    <div class="panel">
+      <div class="panel-kopf"><h2>Phänologischer Kalender</h2><span class="hinweis">Wann ist die Pflanze verwundbar?</span></div>
+      <div id="kalender"></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-kopf"><h2>Regionen &amp; Messwerte</h2><span class="hinweis" id="regionen-hinweis"></span></div>
+    <div class="tabelle-wrap"><table id="regionen"></table></div>
+  </section>
+
+  <section class="raster">
+    <div class="panel">
+      <div class="panel-kopf"><h2>Trefferbilanz</h2><span class="hinweis">Hypothesen vs. spätere Preisentwicklung</span></div>
+      <div id="bilanz"></div>
+    </div>
+    <div class="panel">
+      <div class="panel-kopf"><h2>Backtest historischer Ereignisse</h2></div>
+      <div id="backtest"></div>
+    </div>
+  </section>
+
+  <section class="raster">
+    <div class="panel">
+      <div class="panel-kopf"><h2>Kontext: ENSO</h2></div>
+      <div id="enso"></div>
+    </div>
+    <div class="panel">
+      <div class="panel-kopf"><h2>Datenquellen</h2></div>
+      <ul class="quellen-liste" id="quellen"></ul>
+    </div>
+  </section>
+
+  <footer class="fuss">
+    <p><strong>Methodik:</strong> Wetter-Signale werden je Anbauregion gegen die Klimanormale 2001–2025 (ERA5) und die
+      verwundbaren Phasen der Pflanze bewertet und mit dem Produktionsanteil gewichtet. Hypothesen, Größenordnungen und
+      Zeitfenster folgen festen Regeln aus den Commodity Cards (<code>config/commodities</code>) und sind Arbeitshypothesen für
+      die Beschaffung, keine Preisprognose und keine Handelsempfehlung.</p>
+  </footer>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns@3.0.0/dist/chartjs-adapter-date-fns.bundle.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

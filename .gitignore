@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+# Echte Beschaffungsdaten nie committen – im Workflow aus einem Secret einspielen
+config/beschaffung.yaml

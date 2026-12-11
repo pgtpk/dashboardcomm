@@ -1,0 +1,1406 @@
+{
+ "rohstoffe": [
+  {
+   "id": "kaffee",
+   "name": "Kaffee",
+   "untertitel": "Arabica & Robusta",
+   "farbe_slot": 1,
+   "ampel": 3,
+   "ampel_label": "Kritisch",
+   "angebotsrisiko": 13.0,
+   "puffer": {
+    "stufe": "angespannt",
+    "stand": "Annahme – monatlich mit USDA FAS 'Coffee: World Markets and Trade' und ICE-Zertifikatsbeständen prüfen"
+   },
+   "weitergabe": {
+    "boerse": "Tage bis wenige Wochen",
+    "ek_monate": [
+     3,
+     9
+    ],
+    "text": "Röster und Markenhersteller sichern Rohkaffee typischerweise 6–12 Monate ab. Preisforderungen an den Handel folgen dem Terminmarkt mit 3–9 Monaten Verzögerung; Eigenmarken-Kontrakte laufen oft halbjährlich."
+   },
+   "kalender": [
+    {
+     "region_gruppe": "Brasilien Arabica",
+     "phasen": [
+      {
+       "monate": [
+        5,
+        6,
+        7,
+        8,
+        9
+       ],
+       "phase": "Ernte & Winter – Frostfenster",
+       "risiko": "Frost schädigt Blätter und Blütenanlagen der Folgeernte"
+      },
+      {
+       "monate": [
+        9,
+        10,
+        11
+       ],
+       "phase": "Blüte",
+       "risiko": "Trockenheit/Hitze verhindert gleichmäßige Blüte"
+      },
+      {
+       "monate": [
+        12,
+        1,
+        2,
+        3
+       ],
+       "phase": "Kirschentwicklung",
+       "risiko": "Dürre mindert Bohnengröße und Ertrag"
+      }
+     ]
+    },
+    {
+     "region_gruppe": "Vietnam Robusta",
+     "phasen": [
+      {
+       "monate": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "phase": "Blüte (bewässert) & Trockenzeit",
+       "risiko": "Dürre, Wassermangel für Bewässerung"
+      },
+      {
+       "monate": [
+        10,
+        11,
+        12
+       ],
+       "phase": "Ernte",
+       "risiko": "Starkregen verzögert Ernte und Trocknung"
+      }
+     ]
+    },
+    {
+     "region_gruppe": "Kolumbien",
+     "phasen": [
+      {
+       "monate": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ],
+       "phase": "Zwei Ernten (Haupt- & Mitaca)",
+       "risiko": "Übermäßiger Regen (La Niña) stört Blüte, fördert Rost"
+      }
+     ]
+    }
+   ],
+   "aktive_regeln": [
+    {
+     "id": "duerre_fruchtfuellung_br",
+     "name": "Dürre in der Kirschentwicklung (Brasilien)"
+    },
+    {
+     "id": "regen_ernte_vietnam",
+     "name": "Starkregen zur Ernte (Vietnam)"
+    },
+    {
+     "id": "nass_kolumbien",
+     "name": "Anhaltende Nässe in Kolumbien"
+    },
+    {
+     "id": "duerre_ostafrika_indonesien",
+     "name": "Trockenheit Ostafrika / Indonesien"
+    }
+   ],
+   "regionen": [
+    {
+     "id": "sul_de_minas",
+     "name": "Sul de Minas (BR)",
+     "land": "BR",
+     "lat": -21.55,
+     "lon": -45.43,
+     "gewicht": 10,
+     "sorte": "Arabica",
+     "stufe": 2,
+     "stufe_label": "Warnung",
+     "signale": [
+      {
+       "regel": "duerre_fruchtfuellung_br",
+       "regel_name": "Dürre in der Kirschentwicklung (Brasilien)",
+       "region": "sul_de_minas",
+       "region_name": "Sul de Minas (BR)",
+       "gewicht": 10,
+       "metrik": "niederschlag_pct",
+       "einheit": "% vom Normal",
+       "wert": 52.0,
+       "wert_beobachtet": 32.0,
+       "stufe": 2,
+       "basis": "beobachtet",
+       "details": {
+        "ist_mm": 170.0,
+        "normal_mm": 329.4
+       }
+      }
+     ],
+     "messungen": [
+      {
+       "regel": "duerre_fruchtfuellung_br",
+       "name": "Dürre in der Kirschentwicklung (Brasilien)",
+       "wert": 52.0,
+       "einheit": "% vom Normal",
+       "stufe": 2,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "cerrado",
+     "name": "Cerrado Mineiro (BR)",
+     "land": "BR",
+     "lat": -18.94,
+     "lon": -46.99,
+     "gewicht": 6,
+     "sorte": "Arabica",
+     "stufe": 1,
+     "stufe_label": "Beobachten",
+     "signale": [
+      {
+       "regel": "duerre_fruchtfuellung_br",
+       "regel_name": "Dürre in der Kirschentwicklung (Brasilien)",
+       "region": "cerrado",
+       "region_name": "Cerrado Mineiro (BR)",
+       "gewicht": 6,
+       "metrik": "niederschlag_pct",
+       "einheit": "% vom Normal",
+       "wert": 67.0,
+       "wert_beobachtet": 59.0,
+       "stufe": 1,
+       "basis": "beobachtet",
+       "details": {
+        "ist_mm": 221.3,
+        "normal_mm": 329.4
+       }
+      }
+     ],
+     "messungen": [
+      {
+       "regel": "duerre_fruchtfuellung_br",
+       "name": "Dürre in der Kirschentwicklung (Brasilien)",
+       "wert": 67.0,
+       "einheit": "% vom Normal",
+       "stufe": 1,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "mogiana",
+     "name": "Alta Mogiana (BR)",
+     "land": "BR",
+     "lat": -20.54,
+     "lon": -47.4,
+     "gewicht": 4,
+     "sorte": "Arabica",
+     "stufe": 3,
+     "stufe_label": "Kritisch",
+     "signale": [
+      {
+       "regel": "duerre_fruchtfuellung_br",
+       "regel_name": "Dürre in der Kirschentwicklung (Brasilien)",
+       "region": "mogiana",
+       "region_name": "Alta Mogiana (BR)",
+       "gewicht": 4,
+       "metrik": "niederschlag_pct",
+       "einheit": "% vom Normal",
+       "wert": 38.0,
+       "wert_beobachtet": 25.0,
+       "stufe": 3,
+       "basis": "beobachtet",
+       "details": {
+        "ist_mm": 126.1,
+        "normal_mm": 329.4
+       }
+      }
+     ],
+     "messungen": [
+      {
+       "regel": "duerre_fruchtfuellung_br",
+       "name": "Dürre in der Kirschentwicklung (Brasilien)",
+       "wert": 38.0,
+       "einheit": "% vom Normal",
+       "stufe": 3,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "matas_minas",
+     "name": "Matas de Minas (BR)",
+     "land": "BR",
+     "lat": -20.75,
+     "lon": -42.03,
+     "gewicht": 6,
+     "sorte": "Arabica",
+     "stufe": 0,
+     "stufe_label": "Unauffällig",
+     "signale": [],
+     "messungen": [
+      {
+       "regel": "duerre_fruchtfuellung_br",
+       "name": "Dürre in der Kirschentwicklung (Brasilien)",
+       "wert": 89.0,
+       "einheit": "% vom Normal",
+       "stufe": 0,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "espirito_santo",
+     "name": "Espírito Santo (BR)",
+     "land": "BR",
+     "lat": -19.39,
+     "lon": -40.07,
+     "gewicht": 9,
+     "sorte": "Robusta (Conilon)",
+     "stufe": 1,
+     "stufe_label": "Beobachten",
+     "signale": [
+      {
+       "regel": "duerre_fruchtfuellung_br",
+       "regel_name": "Dürre in der Kirschentwicklung (Brasilien)",
+       "region": "espirito_santo",
+       "region_name": "Espírito Santo (BR)",
+       "gewicht": 9,
+       "metrik": "niederschlag_pct",
+       "einheit": "% vom Normal",
+       "wert": 70.0,
+       "wert_beobachtet": 71.0,
+       "stufe": 1,
+       "basis": "Prognose",
+       "details": {
+        "ist_mm": 229.0,
+        "normal_mm": 329.4
+       }
+      }
+     ],
+     "messungen": [
+      {
+       "regel": "duerre_fruchtfuellung_br",
+       "name": "Dürre in der Kirschentwicklung (Brasilien)",
+       "wert": 70.0,
+       "einheit": "% vom Normal",
+       "stufe": 1,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "central_highlands",
+     "name": "Zentrales Hochland (VN)",
+     "land": "VN",
+     "lat": 12.67,
+     "lon": 108.04,
+     "gewicht": 17,
+     "sorte": "Robusta",
+     "stufe": 0,
+     "stufe_label": "Unauffällig",
+     "signale": [],
+     "messungen": [
+      {
+       "regel": "regen_ernte_vietnam",
+       "name": "Starkregen zur Ernte (Vietnam)",
+       "wert": 99.0,
+       "einheit": "% vom Normal",
+       "stufe": 0,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "huila",
+     "name": "Huila (CO)",
+     "land": "CO",
+     "lat": 2.03,
+     "lon": -75.76,
+     "gewicht": 4,
+     "sorte": "Arabica",
+     "stufe": 0,
+     "stufe_label": "Unauffällig",
+     "signale": [],
+     "messungen": [
+      {
+       "regel": "nass_kolumbien",
+       "name": "Anhaltende Nässe in Kolumbien",
+       "wert": 104.0,
+       "einheit": "% vom Normal",
+       "stufe": 0,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "eje_cafetero",
+     "name": "Eje Cafetero (CO)",
+     "land": "CO",
+     "lat": 4.81,
+     "lon": -75.69,
+     "gewicht": 3,
+     "sorte": "Arabica",
+     "stufe": 0,
+     "stufe_label": "Unauffällig",
+     "signale": [],
+     "messungen": [
+      {
+       "regel": "nass_kolumbien",
+       "name": "Anhaltende Nässe in Kolumbien",
+       "wert": 89.0,
+       "einheit": "% vom Normal",
+       "stufe": 0,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "lampung",
+     "name": "Lampung (ID)",
+     "land": "ID",
+     "lat": -5.1,
+     "lon": 104.6,
+     "gewicht": 5,
+     "sorte": "Robusta",
+     "stufe": 0,
+     "stufe_label": "Unauffällig",
+     "signale": [],
+     "messungen": [
+      {
+       "regel": "duerre_ostafrika_indonesien",
+       "name": "Trockenheit Ostafrika / Indonesien",
+       "wert": 141.0,
+       "einheit": "% vom Normal",
+       "stufe": 0,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "sidama",
+     "name": "Sidama (ET)",
+     "land": "ET",
+     "lat": 6.75,
+     "lon": 38.4,
+     "gewicht": 5,
+     "sorte": "Arabica",
+     "stufe": 0,
+     "stufe_label": "Unauffällig",
+     "signale": [],
+     "messungen": [
+      {
+       "regel": "duerre_ostafrika_indonesien",
+       "name": "Trockenheit Ostafrika / Indonesien",
+       "wert": 127.0,
+       "einheit": "% vom Normal",
+       "stufe": 0,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "honduras",
+     "name": "Westliches Hochland (HN)",
+     "land": "HN",
+     "lat": 14.15,
+     "lon": -88.03,
+     "gewicht": 3,
+     "sorte": "Arabica",
+     "stufe": 0,
+     "stufe_label": "Unauffällig",
+     "signale": [],
+     "messungen": [
+      {
+       "regel": "duerre_ostafrika_indonesien",
+       "name": "Trockenheit Ostafrika / Indonesien",
+       "wert": 115.0,
+       "einheit": "% vom Normal",
+       "stufe": 0,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "uganda",
+     "name": "Zentral-Uganda (UG)",
+     "land": "UG",
+     "lat": 0.6,
+     "lon": 32.2,
+     "gewicht": 3,
+     "sorte": "Robusta",
+     "stufe": 0,
+     "stufe_label": "Unauffällig",
+     "signale": [],
+     "messungen": [
+      {
+       "regel": "duerre_ostafrika_indonesien",
+       "name": "Trockenheit Ostafrika / Indonesien",
+       "wert": 109.0,
+       "einheit": "% vom Normal",
+       "stufe": 0,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    }
+   ],
+   "markt": {
+    "referenz": "arabica",
+    "reihen": [
+     {
+      "id": "arabica",
+      "name": "Arabica",
+      "einheit": "US-Cent/lb",
+      "kennzahlen": {
+       "aufloesung": "Tag",
+       "stand": "2026-12-11",
+       "wert": 222.48,
+       "veraenderung_kurz": -0.0,
+       "veraenderung_mittel": -3.2,
+       "label_kurz": "4 Wochen",
+       "label_mittel": "3 Monaten",
+       "jahr_min": 200.41,
+       "jahr_max": 238.03,
+       "veraenderung_mittel_eur": -1.4
+      },
+      "quelle": "ICE Coffee C (KC), Tagesschluss (inoffizielle Yahoo-Schnittstelle)"
+     },
+     {
+      "id": "robusta",
+      "name": "Robusta",
+      "einheit": "US-Cent/lb",
+      "kennzahlen": {
+       "aufloesung": "Tag",
+       "stand": "2026-12-11",
+       "wert": 341.93,
+       "veraenderung_kurz": 13.5,
+       "veraenderung_mittel": 16.4,
+       "label_kurz": "4 Wochen",
+       "label_mittel": "3 Monaten",
+       "jahr_min": 253.15,
+       "jahr_max": 341.93,
+       "veraenderung_mittel_eur": 18.6
+      },
+      "quelle": "ICE Robusta (RC), Tagesschluss (inoffizielle Yahoo-Schnittstelle)"
+     }
+    ],
+    "hinweis": null
+   },
+   "hypothese": {
+    "rohstoff": "kaffee",
+    "titel": "Kaffee: Aufwärtsrisiko für Einkaufspreise – Dürre in der Kirschentwicklung (Brasilien)",
+    "haupt_regel": "duerre_fruchtfuellung_br",
+    "stufe": 3,
+    "stufe_label": "Kritisch",
+    "kernaussage": "Dürre in der Kirschentwicklung (Brasilien) in 4 Region(en). Erwartete Richtung Weltmarkt: steigend, indikativ deutlich (> 15 %). Einkaufspreise voraussichtlich betroffen zwischen März 2027 und September 2027.",
+    "richtung": "steigend",
+    "ausmass": "deutlich (> 15 %)",
+    "ausmass_hinweis": "Indikative Größenordnung als Regelannahme (Ampel × Marktpuffer) – mit Backtests kalibrieren.",
+    "zeitfenster": {
+     "boerse": "Tage bis wenige Wochen",
+     "ek_von": "2027-03-01",
+     "ek_bis": "2027-09-01",
+     "ek_text": "März 2027 – September 2027"
+    },
+    "konfidenz": "hoch",
+    "konfidenz_gruende": [
+     "kritische Schwelle gerissen",
+     "durch Messwerte bestätigt",
+     "4 Regionen betroffen"
+    ],
+    "eingepreist": {
+     "status": "offen",
+     "text": "Preis -0,0 % in 4 Wochen – noch keine deutliche Marktreaktion."
+    },
+    "kausalkette": [
+     {
+      "schritt": "Ereignis",
+      "text": "Alta Mogiana (BR): 38 % des normalen Niederschlags; Sul de Minas (BR): 52 % des normalen Niederschlags; Espírito Santo (BR): 70 % des normalen Niederschlags; Cerrado Mineiro (BR): 67 % des normalen Niederschlags. Basis: beobachtet."
+     },
+     {
+      "schritt": "Wirkung auf die Pflanze",
+      "text": "Wassermangel in der Füllphase mindert Bohnengröße und Ertrag der laufenden Ernte."
+     },
+     {
+      "schritt": "Angebot",
+      "text": "Betroffene Regionen stehen für rund 29 % der Weltproduktion; gewichteter Angebotsrisiko-Wert 13,0. Marktpuffer: angespannt."
+     },
+     {
+      "schritt": "Weltmarkt",
+      "text": "Preis -0,0 % in 4 Wochen – noch keine deutliche Marktreaktion."
+     },
+     {
+      "schritt": "Einkaufspreis LEH",
+      "text": "Röster und Markenhersteller sichern Rohkaffee typischerweise 6–12 Monate ab. Preisforderungen an den Handel folgen dem Terminmarkt mit 3–9 Monaten Verzögerung; Eigenmarken-Kontrakte laufen oft halbjährlich."
+     }
+    ],
+    "gegenindikatoren": [
+     "Ohne Auffälligkeit: Matas de Minas (BR), Zentrales Hochland (VN), Lampung (ID), Sidama (ET).",
+     "Andere große Herkünfte (Vietnam, Kolumbien) melden normale Bedingungen und können Ausfälle teilweise ersetzen.",
+     "Hohe Lagerbestände bei Röstern oder steigende zertifizierte ICE-Bestände dämpfen den Preisimpuls.",
+     "Schwacher Real (BRL) erhöht Exportanreiz für brasilianische Bauern und wirkt preisdämpfend.",
+     "Frost-/Dürreschäden werden in ersten Meldungen häufig überschätzt – Feldberichte (CONAB, Kooperativen) abwarten."
+    ],
+    "massnahmen": [
+     "Absicherung bzw. Vorkauf der ungedeckten Mengen mit Einkaufsleitung entscheiden",
+     "Mischungs- und Herkunftsalternativen prüfen (z. B. Robusta-Anteil, andere Arabica-Herkünfte)",
+     "Preis- und Aktionsplanung im Regal für die nächsten 2–3 Quartale anpassen",
+     "K-003 Markenkaffee (Listung) (Marke C (fiktiv)): Preisbindung endet 31.01.2027 – Gespräch vorbereiten",
+     "K-001 Röstkaffee Eigenmarke 500 g (Rösterei A (fiktiv)): Preisbindung endet 31.03.2027 – Gespräch vorbereiten"
+    ],
+    "exposure": {
+     "beispieldaten": true,
+     "menge_gesamt_t": 6150,
+     "menge_im_wirkfenster_t": 5500,
+     "anteil_pct": 89,
+     "kontrakte": [
+      {
+       "id": "K-003",
+       "rohstoff": "kaffee",
+       "artikel": "Markenkaffee (Listung)",
+       "lieferant": "Marke C (fiktiv)",
+       "menge_t_jahr": 3100,
+       "preis_fix_bis": "2027-01-31",
+       "absicherung": "Jahresgespräch",
+       "monate_bis_ende": 1,
+       "abgelaufen": false
+      },
+      {
+       "id": "K-001",
+       "rohstoff": "kaffee",
+       "artikel": "Röstkaffee Eigenmarke 500 g",
+       "lieferant": "Rösterei A (fiktiv)",
+       "menge_t_jahr": 2400,
+       "preis_fix_bis": "2027-03-31",
+       "absicherung": "Festpreis",
+       "monate_bis_ende": 3,
+       "abgelaufen": false
+      }
+     ],
+     "wirkfenster_bis": "2027-10-01"
+    },
+    "signale": [
+     {
+      "regel": "duerre_fruchtfuellung_br",
+      "regel_name": "Dürre in der Kirschentwicklung (Brasilien)",
+      "region": "mogiana",
+      "region_name": "Alta Mogiana (BR)",
+      "gewicht": 4,
+      "metrik": "niederschlag_pct",
+      "einheit": "% vom Normal",
+      "wert": 38.0,
+      "wert_beobachtet": 25.0,
+      "stufe": 3,
+      "basis": "beobachtet",
+      "details": {
+       "ist_mm": 126.1,
+       "normal_mm": 329.4
+      }
+     },
+     {
+      "regel": "duerre_fruchtfuellung_br",
+      "regel_name": "Dürre in der Kirschentwicklung (Brasilien)",
+      "region": "sul_de_minas",
+      "region_name": "Sul de Minas (BR)",
+      "gewicht": 10,
+      "metrik": "niederschlag_pct",
+      "einheit": "% vom Normal",
+      "wert": 52.0,
+      "wert_beobachtet": 32.0,
+      "stufe": 2,
+      "basis": "beobachtet",
+      "details": {
+       "ist_mm": 170.0,
+       "normal_mm": 329.4
+      }
+     },
+     {
+      "regel": "duerre_fruchtfuellung_br",
+      "regel_name": "Dürre in der Kirschentwicklung (Brasilien)",
+      "region": "espirito_santo",
+      "region_name": "Espírito Santo (BR)",
+      "gewicht": 9,
+      "metrik": "niederschlag_pct",
+      "einheit": "% vom Normal",
+      "wert": 70.0,
+      "wert_beobachtet": 71.0,
+      "stufe": 1,
+      "basis": "Prognose",
+      "details": {
+       "ist_mm": 229.0,
+       "normal_mm": 329.4
+      }
+     },
+     {
+      "regel": "duerre_fruchtfuellung_br",
+      "regel_name": "Dürre in der Kirschentwicklung (Brasilien)",
+      "region": "cerrado",
+      "region_name": "Cerrado Mineiro (BR)",
+      "gewicht": 6,
+      "metrik": "niederschlag_pct",
+      "einheit": "% vom Normal",
+      "wert": 67.0,
+      "wert_beobachtet": 59.0,
+      "stufe": 1,
+      "basis": "beobachtet",
+      "details": {
+       "ist_mm": 221.3,
+       "normal_mm": 329.4
+      }
+     }
+    ],
+    "quellen": [
+     {
+      "name": "USDA FAS – Coffee: World Markets and Trade",
+      "url": "https://www.fas.usda.gov/data/coffee-world-markets-and-trade"
+     },
+     {
+      "name": "CONAB – Safra de Café",
+      "url": "https://www.conab.gov.br/info-agro/safras/cafe"
+     },
+     {
+      "name": "International Coffee Organization",
+      "url": "https://ico.org/"
+     },
+     {
+      "name": "GEOGLAM Crop Monitor",
+      "url": "https://www.cropmonitor.org/"
+     }
+    ]
+   },
+   "meldungen": [
+    {
+     "titel": "DEMO – Dürrewarnung Südost-Brasilien",
+     "link": "https://www.gdacs.org/",
+     "typ": "DR",
+     "stufe": "Orange",
+     "lat": -20.5,
+     "lon": -45.5,
+     "datum": "2026-12-12",
+     "naechste_region": "Sul de Minas (BR)",
+     "entfernung_km": 117
+    }
+   ],
+   "exposure_beispiel": true
+  },
+  {
+   "id": "olivenoel",
+   "name": "Olivenöl",
+   "untertitel": "Extra Vergine & Raffiniert",
+   "farbe_slot": 2,
+   "ampel": 3,
+   "ampel_label": "Kritisch",
+   "angebotsrisiko": 29.6,
+   "puffer": {
+    "stufe": "normal",
+    "stand": "Annahme – mit IOC-Bilanzen und AICA-Bestandsmeldungen (Spanien) monatlich prüfen"
+   },
+   "weitergabe": {
+    "boerse": "keine Börse – Erzeugerpreise reagieren über Wochen",
+    "ek_monate": [
+     1,
+     4
+    ],
+    "text": "Abfüller kaufen überwiegend spot oder kurzfristig. Erntesignale schlagen innerhalb von 1–4 Monaten auf die Einkaufspreise durch – der Informationsvorsprung ist hier größer als bei Kaffee."
+   },
+   "kalender": [
+    {
+     "region_gruppe": "Mittelmeerraum",
+     "phasen": [
+      {
+       "monate": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+       ],
+       "phase": "Ernte & Winterregen",
+       "risiko": "Fehlender Winterregen leert die Bodenwasserspeicher für das Folgejahr"
+      },
+      {
+       "monate": [
+        4,
+        5,
+        6
+       ],
+       "phase": "Blüte & Fruchtansatz",
+       "risiko": "Hitze über ~34 °C lässt Blüten vertrocknen"
+      },
+      {
+       "monate": [
+        7,
+        8,
+        9
+       ],
+       "phase": "Fruchtentwicklung & Ölbildung",
+       "risiko": "Extreme Hitze und Dürre mindern Fruchtgröße und Ölgehalt"
+      }
+     ]
+    }
+   ],
+   "aktive_regeln": [
+    {
+     "id": "duerre_halbjahr",
+     "name": "Langanhaltende Dürre (6 Monate)"
+    },
+    {
+     "id": "frost_winter",
+     "name": "Starkfrost im Winter"
+    }
+   ],
+   "regionen": [
+    {
+     "id": "jaen",
+     "name": "Jaén (ES)",
+     "land": "ES",
+     "lat": 37.77,
+     "lon": -3.79,
+     "gewicht": 20,
+     "stufe": 3,
+     "stufe_label": "Kritisch",
+     "signale": [
+      {
+       "regel": "duerre_halbjahr",
+       "regel_name": "Langanhaltende Dürre (6 Monate)",
+       "region": "jaen",
+       "region_name": "Jaén (ES)",
+       "gewicht": 20,
+       "metrik": "niederschlag_pct",
+       "einheit": "% vom Normal",
+       "wert": 41.0,
+       "wert_beobachtet": 40.0,
+       "stufe": 3,
+       "basis": "beobachtet",
+       "details": {
+        "ist_mm": 83.2,
+        "normal_mm": 202.5
+       }
+      }
+     ],
+     "messungen": [
+      {
+       "regel": "duerre_halbjahr",
+       "name": "Langanhaltende Dürre (6 Monate)",
+       "wert": 41.0,
+       "einheit": "% vom Normal",
+       "stufe": 3,
+       "hinweis": null
+      },
+      {
+       "regel": "frost_winter",
+       "name": "Starkfrost im Winter",
+       "wert": 2.1,
+       "einheit": "°C",
+       "stufe": 0,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "cordoba",
+     "name": "Córdoba (ES)",
+     "land": "ES",
+     "lat": 37.88,
+     "lon": -4.78,
+     "gewicht": 9,
+     "stufe": 3,
+     "stufe_label": "Kritisch",
+     "signale": [
+      {
+       "regel": "duerre_halbjahr",
+       "regel_name": "Langanhaltende Dürre (6 Monate)",
+       "region": "cordoba",
+       "region_name": "Córdoba (ES)",
+       "gewicht": 9,
+       "metrik": "niederschlag_pct",
+       "einheit": "% vom Normal",
+       "wert": 39.0,
+       "wert_beobachtet": 41.0,
+       "stufe": 3,
+       "basis": "beobachtet",
+       "details": {
+        "ist_mm": 78.0,
+        "normal_mm": 202.5
+       }
+      }
+     ],
+     "messungen": [
+      {
+       "regel": "duerre_halbjahr",
+       "name": "Langanhaltende Dürre (6 Monate)",
+       "wert": 39.0,
+       "einheit": "% vom Normal",
+       "stufe": 3,
+       "hinweis": null
+      },
+      {
+       "regel": "frost_winter",
+       "name": "Starkfrost im Winter",
+       "wert": 1.0,
+       "einheit": "°C",
+       "stufe": 0,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "sevilla",
+     "name": "Sevilla/Granada (ES)",
+     "land": "ES",
+     "lat": 37.3,
+     "lon": -4.9,
+     "gewicht": 6,
+     "stufe": 0,
+     "stufe_label": "Unauffällig",
+     "signale": [],
+     "messungen": [
+      {
+       "regel": "duerre_halbjahr",
+       "name": "Langanhaltende Dürre (6 Monate)",
+       "wert": 88.0,
+       "einheit": "% vom Normal",
+       "stufe": 0,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "la_mancha",
+     "name": "Castilla-La Mancha (ES)",
+     "land": "ES",
+     "lat": 38.98,
+     "lon": -3.93,
+     "gewicht": 4,
+     "stufe": 0,
+     "stufe_label": "Unauffällig",
+     "signale": [],
+     "messungen": [
+      {
+       "regel": "duerre_halbjahr",
+       "name": "Langanhaltende Dürre (6 Monate)",
+       "wert": 112.0,
+       "einheit": "% vom Normal",
+       "stufe": 0,
+       "hinweis": null
+      },
+      {
+       "regel": "frost_winter",
+       "name": "Starkfrost im Winter",
+       "wert": 1.9,
+       "einheit": "°C",
+       "stufe": 0,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "extremadura",
+     "name": "Extremadura (ES)",
+     "land": "ES",
+     "lat": 38.88,
+     "lon": -6.97,
+     "gewicht": 3,
+     "stufe": 1,
+     "stufe_label": "Beobachten",
+     "signale": [
+      {
+       "regel": "duerre_halbjahr",
+       "regel_name": "Langanhaltende Dürre (6 Monate)",
+       "region": "extremadura",
+       "region_name": "Extremadura (ES)",
+       "gewicht": 3,
+       "metrik": "niederschlag_pct",
+       "einheit": "% vom Normal",
+       "wert": 70.0,
+       "wert_beobachtet": 71.0,
+       "stufe": 1,
+       "basis": "beobachtet",
+       "details": {
+        "ist_mm": 142.5,
+        "normal_mm": 202.5
+       }
+      }
+     ],
+     "messungen": [
+      {
+       "regel": "duerre_halbjahr",
+       "name": "Langanhaltende Dürre (6 Monate)",
+       "wert": 70.0,
+       "einheit": "% vom Normal",
+       "stufe": 1,
+       "hinweis": null
+      },
+      {
+       "regel": "frost_winter",
+       "name": "Starkfrost im Winter",
+       "wert": 2.0,
+       "einheit": "°C",
+       "stufe": 0,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "alentejo",
+     "name": "Alentejo (PT)",
+     "land": "PT",
+     "lat": 38.57,
+     "lon": -7.91,
+     "gewicht": 4,
+     "stufe": 0,
+     "stufe_label": "Unauffällig",
+     "signale": [],
+     "messungen": [
+      {
+       "regel": "duerre_halbjahr",
+       "name": "Langanhaltende Dürre (6 Monate)",
+       "wert": 99.0,
+       "einheit": "% vom Normal",
+       "stufe": 0,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "puglia",
+     "name": "Apulien (IT)",
+     "land": "IT",
+     "lat": 41.12,
+     "lon": 16.87,
+     "gewicht": 6,
+     "stufe": 0,
+     "stufe_label": "Unauffällig",
+     "signale": [],
+     "messungen": [
+      {
+       "regel": "duerre_halbjahr",
+       "name": "Langanhaltende Dürre (6 Monate)",
+       "wert": 90.0,
+       "einheit": "% vom Normal",
+       "stufe": 0,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "peloponnes",
+     "name": "Peloponnes (GR)",
+     "land": "GR",
+     "lat": 37.04,
+     "lon": 22.11,
+     "gewicht": 5,
+     "stufe": 0,
+     "stufe_label": "Unauffällig",
+     "signale": [],
+     "messungen": [
+      {
+       "regel": "duerre_halbjahr",
+       "name": "Langanhaltende Dürre (6 Monate)",
+       "wert": 109.0,
+       "einheit": "% vom Normal",
+       "stufe": 0,
+       "hinweis": null
+      },
+      {
+       "regel": "frost_winter",
+       "name": "Starkfrost im Winter",
+       "wert": 1.0,
+       "einheit": "°C",
+       "stufe": 0,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "kreta",
+     "name": "Kreta (GR)",
+     "land": "GR",
+     "lat": 35.24,
+     "lon": 25.13,
+     "gewicht": 4,
+     "stufe": 0,
+     "stufe_label": "Unauffällig",
+     "signale": [],
+     "messungen": [
+      {
+       "regel": "duerre_halbjahr",
+       "name": "Langanhaltende Dürre (6 Monate)",
+       "wert": 115.0,
+       "einheit": "% vom Normal",
+       "stufe": 0,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "sfax",
+     "name": "Sfax (TN)",
+     "land": "TN",
+     "lat": 34.74,
+     "lon": 10.76,
+     "gewicht": 7,
+     "stufe": 0,
+     "stufe_label": "Unauffällig",
+     "signale": [],
+     "messungen": [
+      {
+       "regel": "duerre_halbjahr",
+       "name": "Langanhaltende Dürre (6 Monate)",
+       "wert": 97.0,
+       "einheit": "% vom Normal",
+       "stufe": 0,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "aydin",
+     "name": "Aydın (TR)",
+     "land": "TR",
+     "lat": 37.84,
+     "lon": 27.84,
+     "gewicht": 6,
+     "stufe": 0,
+     "stufe_label": "Unauffällig",
+     "signale": [],
+     "messungen": [
+      {
+       "regel": "duerre_halbjahr",
+       "name": "Langanhaltende Dürre (6 Monate)",
+       "wert": 87.0,
+       "einheit": "% vom Normal",
+       "stufe": 0,
+       "hinweis": null
+      },
+      {
+       "regel": "frost_winter",
+       "name": "Starkfrost im Winter",
+       "wert": 0.7,
+       "einheit": "°C",
+       "stufe": 0,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    },
+    {
+     "id": "meknes",
+     "name": "Fès-Meknès (MA)",
+     "land": "MA",
+     "lat": 33.9,
+     "lon": -5.55,
+     "gewicht": 3,
+     "stufe": 0,
+     "stufe_label": "Unauffällig",
+     "signale": [],
+     "messungen": [
+      {
+       "regel": "duerre_halbjahr",
+       "name": "Langanhaltende Dürre (6 Monate)",
+       "wert": 103.0,
+       "einheit": "% vom Normal",
+       "stufe": 0,
+       "hinweis": null
+      }
+     ],
+     "daten": true
+    }
+   ],
+   "markt": {
+    "referenz": "olivenoel",
+    "reihen": [
+     {
+      "id": "olivenoel",
+      "name": "Olivenöl (Weltmarkt)",
+      "einheit": "USD/t",
+      "kennzahlen": {
+       "aufloesung": "Monat",
+       "stand": "2026-11-01",
+       "wert": 4832.25,
+       "veraenderung_kurz": -1.4,
+       "veraenderung_mittel": 2.2,
+       "label_kurz": "1 Monat",
+       "label_mittel": "3 Monaten",
+       "jahr_min": 4523.92,
+       "jahr_max": 4901.15,
+       "veraenderung_mittel_eur": 2.5
+      },
+      "quelle": "IMF Primary Commodity Prices via FRED"
+     }
+    ],
+    "hinweis": "Kein liquider Terminmarkt. Tagesnahe Erzeugerpreise liefert Poolred (Jaén) – Anbindung als Ausbaustufe vorgesehen."
+   },
+   "hypothese": {
+    "rohstoff": "olivenoel",
+    "titel": "Olivenöl: Aufwärtsrisiko für Einkaufspreise – Langanhaltende Dürre (6 Monate)",
+    "haupt_regel": "duerre_halbjahr",
+    "stufe": 3,
+    "stufe_label": "Kritisch",
+    "kernaussage": "Langanhaltende Dürre (6 Monate) in 3 Region(en). Erwartete Richtung Weltmarkt: steigend, indikativ moderat bis deutlich (ca. 8–20 %). Einkaufspreise voraussichtlich betroffen zwischen Januar 2027 und April 2027.",
+    "richtung": "steigend",
+    "ausmass": "moderat bis deutlich (ca. 8–20 %)",
+    "ausmass_hinweis": "Indikative Größenordnung als Regelannahme (Ampel × Marktpuffer) – mit Backtests kalibrieren.",
+    "zeitfenster": {
+     "boerse": "keine Börse – Erzeugerpreise reagieren über Wochen",
+     "ek_von": "2027-01-01",
+     "ek_bis": "2027-04-01",
+     "ek_text": "Januar 2027 – April 2027"
+    },
+    "konfidenz": "hoch",
+    "konfidenz_gruende": [
+     "kritische Schwelle gerissen",
+     "durch Messwerte bestätigt",
+     "3 Regionen betroffen"
+    ],
+    "eingepreist": {
+     "status": "offen",
+     "text": "Preis +2,2 % in 3 Monaten – noch keine deutliche Marktreaktion."
+    },
+    "kausalkette": [
+     {
+      "schritt": "Ereignis",
+      "text": "Jaén (ES): 41 % des normalen Niederschlags; Córdoba (ES): 39 % des normalen Niederschlags; Extremadura (ES): 70 % des normalen Niederschlags. Basis: beobachtet."
+     },
+     {
+      "schritt": "Wirkung auf die Pflanze",
+      "text": "Leere Bodenwasserspeicher – vor allem in nicht bewässerten Hainen (in Andalusien die Mehrheit) – senken Blüte, Fruchtansatz und Ölausbeute."
+     },
+     {
+      "schritt": "Angebot",
+      "text": "Betroffene Regionen stehen für rund 32 % der Weltproduktion; gewichteter Angebotsrisiko-Wert 29,6. Marktpuffer: normal."
+     },
+     {
+      "schritt": "Weltmarkt",
+      "text": "Preis +2,2 % in 3 Monaten – noch keine deutliche Marktreaktion."
+     },
+     {
+      "schritt": "Einkaufspreis LEH",
+      "text": "Abfüller kaufen überwiegend spot oder kurzfristig. Erntesignale schlagen innerhalb von 1–4 Monaten auf die Einkaufspreise durch – der Informationsvorsprung ist hier größer als bei Kaffee."
+     }
+    ],
+    "gegenindikatoren": [
+     "Ohne Auffälligkeit: Sevilla/Granada (ES), Apulien (IT), Peloponnes (GR), Sfax (TN), Aydın (TR).",
+     "Hohe Übertragsbestände aus dem Vorjahr (AICA-Meldungen) puffern eine schwache Ernte.",
+     "Gute Ernten in Tunesien, der Türkei oder Griechenland gleichen spanische Ausfälle teilweise aus.",
+     "Späte Herbstregen können Fruchtgröße und Ölgehalt noch deutlich verbessern.",
+     "Hohe Regalpreise drücken die Nachfrage (Wechsel zu anderen Speiseölen) und dämpfen Preisspitzen."
+    ],
+    "massnahmen": [
+     "Mengen für die nächsten 6–12 Monate sichern, ggf. mit Preisgleitklausel",
+     "Sortimentsstrategie anpassen: Packungsgrößen, Preiseinstiegsartikel, Alternativen (Raps-, Sonnenblumenöl)",
+     "Kommunikation an Kunden zu Preisentwicklung vorbereiten",
+     "O-002 Olivenöl Feinkost (Listung) (Marke E (fiktiv)): Preisbindung endet 31.12.2026 – Gespräch vorbereiten",
+     "O-001 Natives Olivenöl extra EM 750 ml (Abfüller D (fiktiv)): Preisbindung endet 28.02.2027 – Gespräch vorbereiten"
+    ],
+    "exposure": {
+     "beispieldaten": true,
+     "menge_gesamt_t": 2220,
+     "menge_im_wirkfenster_t": 2220,
+     "anteil_pct": 100,
+     "kontrakte": [
+      {
+       "id": "O-002",
+       "rohstoff": "olivenoel",
+       "artikel": "Olivenöl Feinkost (Listung)",
+       "lieferant": "Marke E (fiktiv)",
+       "menge_t_jahr": 420,
+       "preis_fix_bis": "2026-12-31",
+       "absicherung": "Quartalspreis",
+       "monate_bis_ende": 0,
+       "abgelaufen": false
+      },
+      {
+       "id": "O-001",
+       "rohstoff": "olivenoel",
+       "artikel": "Natives Olivenöl extra EM 750 ml",
+       "lieferant": "Abfüller D (fiktiv)",
+       "menge_t_jahr": 1800,
+       "preis_fix_bis": "2027-02-28",
+       "absicherung": "Festpreis",
+       "monate_bis_ende": 2,
+       "abgelaufen": false
+      }
+     ],
+     "wirkfenster_bis": "2027-05-01"
+    },
+    "signale": [
+     {
+      "regel": "duerre_halbjahr",
+      "regel_name": "Langanhaltende Dürre (6 Monate)",
+      "region": "jaen",
+      "region_name": "Jaén (ES)",
+      "gewicht": 20,
+      "metrik": "niederschlag_pct",
+      "einheit": "% vom Normal",
+      "wert": 41.0,
+      "wert_beobachtet": 40.0,
+      "stufe": 3,
+      "basis": "beobachtet",
+      "details": {
+       "ist_mm": 83.2,
+       "normal_mm": 202.5
+      }
+     },
+     {
+      "regel": "duerre_halbjahr",
+      "regel_name": "Langanhaltende Dürre (6 Monate)",
+      "region": "cordoba",
+      "region_name": "Córdoba (ES)",
+      "gewicht": 9,
+      "metrik": "niederschlag_pct",
+      "einheit": "% vom Normal",
+      "wert": 39.0,
+      "wert_beobachtet": 41.0,
+      "stufe": 3,
+      "basis": "beobachtet",
+      "details": {
+       "ist_mm": 78.0,
+       "normal_mm": 202.5
+      }
+     },
+     {
+      "regel": "duerre_halbjahr",
+      "regel_name": "Langanhaltende Dürre (6 Monate)",
+      "region": "extremadura",
+      "region_name": "Extremadura (ES)",
+      "gewicht": 3,
+      "metrik": "niederschlag_pct",
+      "einheit": "% vom Normal",
+      "wert": 70.0,
+      "wert_beobachtet": 71.0,
+      "stufe": 1,
+      "basis": "beobachtet",
+      "details": {
+       "ist_mm": 142.5,
+       "normal_mm": 202.5
+      }
+     }
+    ],
+    "quellen": [
+     {
+      "name": "International Olive Council – Weltbilanzen",
+      "url": "https://www.internationaloliveoil.org/what-we-do/economic-affairs-promotion-unit/"
+     },
+     {
+      "name": "Poolred – Erzeugerpreise Spanien",
+      "url": "https://www.poolred.com/"
+     },
+     {
+      "name": "AICA – Mercado del aceite (Spanien)",
+      "url": "https://www.aica.gob.es/"
+     },
+     {
+      "name": "GEOGLAM Crop Monitor",
+      "url": "https://www.cropmonitor.org/"
+     }
+    ]
+   },
+   "meldungen": [],
+   "exposure_beispiel": true
+  }
+ ],
+ "erstellt": "2026-12-11T23:14+00:00",
+ "stichtag": "2026-12-12",
+ "demo": true,
+ "enso": {
+  "phase": "la_nina",
+  "label": "La Niña",
+  "anomalie": -0.6,
+  "saison": "DEMO",
+  "verlauf": [
+   {
+    "saison": "JFM",
+    "jahr": 2026,
+    "anomalie": -0.1
+   },
+   {
+    "saison": "FMA",
+    "jahr": 2026,
+    "anomalie": 0.0
+   },
+   {
+    "saison": "MAM",
+    "jahr": 2026,
+    "anomalie": 0.1
+   },
+   {
+    "saison": "AMJ",
+    "jahr": 2026,
+    "anomalie": 0.0
+   },
+   {
+    "saison": "MJJ",
+    "jahr": 2026,
+    "anomalie": -0.1
+   },
+   {
+    "saison": "JJA",
+    "jahr": 2026,
+    "anomalie": -0.3
+   },
+   {
+    "saison": "JAS",
+    "jahr": 2026,
+    "anomalie": -0.4
+   },
+   {
+    "saison": "ASO",
+    "jahr": 2026,
+    "anomalie": -0.5
+   },
+   {
+    "saison": "SON",
+    "jahr": 2026,
+    "anomalie": -0.6
+   }
+  ]
+ },
+ "quellen_status": [
+  {
+   "name": "DEMO-Modus",
+   "ok": true,
+   "hinweis": "synthetische Wetter-, Markt- und Ereignisdaten"
+  }
+ ],
+ "beispiel_beschaffung": true
+}

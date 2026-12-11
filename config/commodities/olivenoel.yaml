@@ -1,0 +1,116 @@
+# Commodity Card: Olivenöl
+# --------------------------------------------------------------------------
+# Gegenentwurf zu Kaffee: keine liquide Börse, Spanien dominiert.
+# Gewichte = grober Anteil an der Weltproduktion in einem Normaljahr (in %).
+# Fachliche Startwerte – bitte mit IOC-/AICA-Daten und Backtests nachschärfen.
+# --------------------------------------------------------------------------
+id: olivenoel
+name: Olivenöl
+untertitel: Extra Vergine & Raffiniert
+farbe_slot: 2
+
+regionen:
+  - {id: jaen,        name: "Jaén (ES)",               land: ES, lat: 37.77, lon: -3.79, gewicht: 20}
+  - {id: cordoba,     name: "Córdoba (ES)",            land: ES, lat: 37.88, lon: -4.78, gewicht: 9}
+  - {id: sevilla,     name: "Sevilla/Granada (ES)",    land: ES, lat: 37.30, lon: -4.90, gewicht: 6}
+  - {id: la_mancha,   name: "Castilla-La Mancha (ES)", land: ES, lat: 38.98, lon: -3.93, gewicht: 4}
+  - {id: extremadura, name: "Extremadura (ES)",        land: ES, lat: 38.88, lon: -6.97, gewicht: 3}
+  - {id: alentejo,    name: "Alentejo (PT)",           land: PT, lat: 38.57, lon: -7.91, gewicht: 4}
+  - {id: puglia,      name: "Apulien (IT)",            land: IT, lat: 41.12, lon: 16.87, gewicht: 6}
+  - {id: peloponnes,  name: "Peloponnes (GR)",         land: GR, lat: 37.04, lon: 22.11, gewicht: 5}
+  - {id: kreta,       name: "Kreta (GR)",              land: GR, lat: 35.24, lon: 25.13, gewicht: 4}
+  - {id: sfax,        name: "Sfax (TN)",               land: TN, lat: 34.74, lon: 10.76, gewicht: 7}
+  - {id: aydin,       name: "Aydın (TR)",              land: TR, lat: 37.84, lon: 27.84, gewicht: 6}
+  - {id: meknes,      name: "Fès-Meknès (MA)",         land: MA, lat: 33.90, lon: -5.55, gewicht: 3}
+
+kalender:
+  - {region_gruppe: "Mittelmeerraum", phasen: [
+      {monate: [10, 11, 12, 1, 2, 3], phase: "Ernte & Winterregen", risiko: "Fehlender Winterregen leert die Bodenwasserspeicher für das Folgejahr"},
+      {monate: [4, 5, 6], phase: "Blüte & Fruchtansatz", risiko: "Hitze über ~34 °C lässt Blüten vertrocknen"},
+      {monate: [7, 8, 9], phase: "Fruchtentwicklung & Ölbildung", risiko: "Extreme Hitze und Dürre mindern Fruchtgröße und Ölgehalt"}]}
+
+regeln:
+  - id: duerre_halbjahr
+    name: Langanhaltende Dürre (6 Monate)
+    regionen: [jaen, cordoba, sevilla, la_mancha, extremadura, alentejo, puglia, peloponnes, kreta, sfax, aydin, meknes]
+    monate: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    metrik: niederschlag_pct
+    fenster: {vergangen_tage: 180, prognose_tage: 10}
+    richtung: unter
+    schwellen: {1: 75, 2: 60, 3: 45}
+    min_normal_mm: 120
+    wirkung: "Leere Bodenwasserspeicher – vor allem in nicht bewässerten Hainen (in Andalusien die Mehrheit) – senken Blüte, Fruchtansatz und Ölausbeute."
+    erntejahr: kommende_ernte
+
+  - id: hitze_bluete
+    name: Hitze in der Blüte
+    regionen: [jaen, cordoba, sevilla, la_mancha, extremadura, alentejo, puglia, peloponnes, kreta, sfax, aydin, meknes]
+    monate: [4, 5, 6]
+    metrik: tage_tmax_ab
+    grenze: 34
+    fenster: {vergangen_tage: 14, prognose_tage: 10}
+    richtung: ueber
+    schwellen: {1: 2, 2: 4, 3: 7}
+    wirkung: "Hitze während Blüte und Fruchtansatz lässt Blüten vertrocknen – 2023 eine Hauptursache der Missernte in Spanien."
+    erntejahr: kommende_ernte
+
+  - id: hitze_sommer
+    name: Extreme Sommerhitze
+    regionen: [jaen, cordoba, sevilla, la_mancha, extremadura, alentejo, puglia, peloponnes, kreta, sfax, aydin, meknes]
+    monate: [7, 8, 9]
+    metrik: tage_tmax_ab
+    grenze: 40
+    fenster: {vergangen_tage: 21, prognose_tage: 10}
+    richtung: ueber
+    schwellen: {1: 3, 2: 6, 3: 10}
+    wirkung: "Hitze über 40 °C in Kombination mit Dürre führt zu Fruchtfall und geringerem Ölgehalt."
+    erntejahr: kommende_ernte
+
+  - id: frost_winter
+    name: Starkfrost im Winter
+    regionen: [jaen, cordoba, la_mancha, extremadura, aydin, peloponnes]
+    monate: [12, 1, 2]
+    metrik: min_tmin
+    fenster: {vergangen_tage: 7, prognose_tage: 10}
+    richtung: unter
+    schwellen: {1: -4.0, 2: -7.0, 3: -10.0}
+    wirkung: "Starker Frost schädigt Triebe und noch nicht geerntete Früchte; ab etwa –10 °C auch Baumschäden."
+    erntejahr: laufende_ernte
+
+enso:
+  el_nino: {verstaerkt: [], text: "ENSO hat im Mittelmeerraum nur schwachen Einfluss."}
+  la_nina: {verstaerkt: [], text: "ENSO hat im Mittelmeerraum nur schwachen Einfluss."}
+
+markt:
+  referenz: olivenoel
+  reihen:
+    - {id: olivenoel, name: "Olivenöl (Weltmarkt)", einheit: "USD/t", fred: POLVOILUSDM, quelle_monat: "IMF Primary Commodity Prices via FRED"}
+  waehrungen: [USD]
+  eingepreist_ab_pct_60t: 12
+  hinweis: "Kein liquider Terminmarkt. Tagesnahe Erzeugerpreise liefert Poolred (Jaén) – Anbindung als Ausbaustufe vorgesehen."
+
+puffer:
+  stufe: normal
+  stand: "Annahme – mit IOC-Bilanzen und AICA-Bestandsmeldungen (Spanien) monatlich prüfen"
+
+weitergabe:
+  boerse: "keine Börse – Erzeugerpreise reagieren über Wochen"
+  ek_monate: [1, 4]
+  text: "Abfüller kaufen überwiegend spot oder kurzfristig. Erntesignale schlagen innerhalb von 1–4 Monaten auf die Einkaufspreise durch – der Informationsvorsprung ist hier größer als bei Kaffee."
+
+gegenindikatoren:
+  - "Hohe Übertragsbestände aus dem Vorjahr (AICA-Meldungen) puffern eine schwache Ernte."
+  - "Gute Ernten in Tunesien, der Türkei oder Griechenland gleichen spanische Ausfälle teilweise aus."
+  - "Späte Herbstregen können Fruchtgröße und Ölgehalt noch deutlich verbessern."
+  - "Hohe Regalpreise drücken die Nachfrage (Wechsel zu anderen Speiseölen) und dämpfen Preisspitzen."
+
+massnahmen:
+  1: ["Ernteschätzungen (AICA, Junta de Andalucía) und Poolred-Preise verfolgen", "Bestände der Lieferanten erfragen"]
+  2: ["Kontrakte für die kommende Kampagne früh verhandeln, bevor Ernteschätzungen veröffentlicht werden", "Herkunftsalternativen (Tunesien, Türkei, Griechenland) qualifizieren", "Mischungen (z. B. Anteil raffiniertes Olivenöl) prüfen"]
+  3: ["Mengen für die nächsten 6–12 Monate sichern, ggf. mit Preisgleitklausel", "Sortimentsstrategie anpassen: Packungsgrößen, Preiseinstiegsartikel, Alternativen (Raps-, Sonnenblumenöl)", "Kommunikation an Kunden zu Preisentwicklung vorbereiten"]
+
+quellen:
+  - {name: "International Olive Council – Weltbilanzen", url: "https://www.internationaloliveoil.org/what-we-do/economic-affairs-promotion-unit/"}
+  - {name: "Poolred – Erzeugerpreise Spanien", url: "https://www.poolred.com/"}
+  - {name: "AICA – Mercado del aceite (Spanien)", url: "https://www.aica.gob.es/"}
+  - {name: "GEOGLAM Crop Monitor", url: "https://www.cropmonitor.org/"}

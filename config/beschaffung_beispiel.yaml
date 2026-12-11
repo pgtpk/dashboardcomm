@@ -1,0 +1,11 @@
+# ==========================================================================
+#  FIKTIVE BEISPIELDATEN – keine echten Kontrakte, Mengen oder Lieferanten.
+#  Ersetzen durch einen Export aus dem Einkaufssystem (gleiche Struktur).
+# ==========================================================================
+beispieldaten: true
+kontrakte:
+  - {id: K-001, rohstoff: kaffee,    artikel: "Röstkaffee Eigenmarke 500 g",      lieferant: "Rösterei A (fiktiv)",  menge_t_jahr: 2400, preis_fix_bis: "2027-03-31", absicherung: "Festpreis"}
+  - {id: K-002, rohstoff: kaffee,    artikel: "Kaffeepads Eigenmarke",            lieferant: "Rösterei B (fiktiv)",  menge_t_jahr: 650,  preis_fix_bis: "2027-12-31", absicherung: "Festpreis"}
+  - {id: K-003, rohstoff: kaffee,    artikel: "Markenkaffee (Listung)",           lieferant: "Marke C (fiktiv)",     menge_t_jahr: 3100, preis_fix_bis: "2027-01-31", absicherung: "Jahresgespräch"}
+  - {id: O-001, rohstoff: olivenoel, artikel: "Natives Olivenöl extra EM 750 ml", lieferant: "Abfüller D (fiktiv)",  menge_t_jahr: 1800, preis_fix_bis: "2027-02-28", absicherung: "Festpreis"}
+  - {id: O-002, rohstoff: olivenoel, artikel: "Olivenöl Feinkost (Listung)",      lieferant: "Marke E (fiktiv)",     menge_t_jahr: 420,  preis_fix_bis: "2026-12-31", absicherung: "Quartalspreis"}
