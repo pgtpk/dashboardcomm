@@ -9,80 +9,116 @@
 </head>
 <body>
 <div class="viz-root">
-  <header class="kopf">
-    <div>
-      <h1>Agrar-Frühwarnsystem</h1>
-      <p class="sub">Naturereignisse mit Wirkung auf Beschaffungspreise im deutschen Lebensmitteleinzelhandel</p>
-    </div>
-    <div class="meta" id="meta"></div>
-  </header>
-  <div id="banner"></div>
+  <div class="seite">
+    <header class="kopfzeile">
+      <span class="marke">Agrar-Frühwarnsystem <span class="trenner">|</span> Beschaffungsrisiken Lebensmitteleinzelhandel</span>
+      <span class="stand" id="stand"></span>
+    </header>
+    <div id="banner"></div>
 
-  <section class="kacheln" id="kacheln" aria-label="Lage je Rohstoff"></section>
-
-  <section class="raster">
-    <div class="panel karte-panel">
-      <div class="panel-kopf">
-        <h2>Lagekarte</h2>
-        <div class="filter" id="filter" role="group" aria-label="Rohstoff wählen"></div>
+    <!-- Executive Summary -->
+    <section class="summary" aria-labelledby="headline">
+      <p class="kicker">Lagebild</p>
+      <h1 id="headline" class="headline"></h1>
+      <div class="summary-raster">
+        <div>
+          <h2 class="block-titel">Kernbotschaften</h2>
+          <ol class="botschaften" id="botschaften"></ol>
+        </div>
+        <aside class="handlung">
+          <h2 class="block-titel">Nächste Fristen</h2>
+          <div id="handlung"></div>
+        </aside>
       </div>
-      <div id="karte" role="img" aria-label="Weltkarte der Anbauregionen mit Signalstufen"></div>
-      <div class="legende" id="legende"></div>
-    </div>
-    <div class="panel">
-      <div class="panel-kopf"><h2>Hypothesen</h2><span class="hinweis">regelbasiert · täglich aktualisiert</span></div>
-      <div id="hypothesen"></div>
-    </div>
-  </section>
+    </section>
 
-  <section class="raster">
-    <div class="panel">
-      <div class="panel-kopf">
-        <h2 id="preis-titel">Weltmarktpreis</h2>
-        <div class="filter" id="zeitraum" role="group" aria-label="Zeitraum"></div>
+    <figure class="exhibit" id="ex-uebersicht">
+      <figcaption><span class="nr"></span><h2 class="aussage" id="uebersicht-titel"></h2>
+        <p class="unter">Bewertung je Rohstoff zum Stichtag · Zeile anklicken für die Detailanalyse</p></figcaption>
+      <div class="tabelle-wrap"><table class="matrix" id="uebersicht"></table></div>
+      <p class="fussnote" id="uebersicht-fussnote"></p>
+    </figure>
+
+    <div class="detail-kopf">
+      <h2 class="abschnitt" id="detail-titel">Detailanalyse</h2>
+      <div class="umschalter" id="umschalter" role="group" aria-label="Rohstoff wählen"></div>
+    </div>
+
+    <figure class="exhibit">
+      <figcaption><span class="nr"></span><h2 class="aussage" id="hyp-titel"></h2>
+        <p class="unter" id="hyp-unter"></p></figcaption>
+      <div id="hypothese"></div>
+    </figure>
+
+    <div class="zwei">
+      <figure class="exhibit">
+        <figcaption><span class="nr"></span><h2 class="aussage" id="karte-titel"></h2>
+          <p class="unter">Anbauregionen nach Signalstufe · Kreisfläche ≈ Anteil an der Weltproduktion</p></figcaption>
+        <div id="karte" role="img" aria-label="Karte der Anbauregionen mit Signalstufen"></div>
+        <div class="legende" id="legende"></div>
+        <p class="fussnote">Quelle: Open-Meteo (ERA5-Reanalyse, Prognosemodelle), GDACS; Kartengrundlage © OpenStreetMap, © CARTO</p>
+      </figure>
+      <figure class="exhibit">
+        <figcaption><span class="nr"></span><h2 class="aussage" id="preis-titel"></h2>
+          <p class="unter" id="preis-unter"></p></figcaption>
+        <div class="steuer"><div class="umschalter klein" id="zeitraum" role="group" aria-label="Zeitraum"></div></div>
+        <div class="chart-box"><canvas id="preis-chart" role="img" aria-label="Preisverlauf"></canvas></div>
+        <p class="fussnote" id="preis-quelle"></p>
+      </figure>
+    </div>
+
+    <figure class="exhibit">
+      <figcaption><span class="nr"></span><h2 class="aussage" id="regionen-titel"></h2>
+        <p class="unter" id="regionen-unter"></p></figcaption>
+      <div class="tabelle-wrap"><table class="matrix" id="regionen"></table></div>
+      <p class="fussnote">Messfenster je Regel aus Beobachtung plus 10-Tage-Prognose; Niederschlag in % der Klimanormale 2001–2025 (ERA5). Quelle: Open-Meteo</p>
+    </figure>
+
+    <div class="zwei">
+      <figure class="exhibit">
+        <figcaption><span class="nr"></span><h2 class="aussage" id="kalender-titel"></h2>
+          <p class="unter">Phänologischer Kalender · markiert: aktueller Monat</p></figcaption>
+        <div id="kalender"></div>
+        <p class="fussnote">Quelle: Commodity Cards (config/commodities), fachliche Annahmen</p>
+      </figure>
+      <figure class="exhibit" id="ex-exposure">
+        <figcaption><span class="nr"></span><h2 class="aussage" id="exposure-titel"></h2>
+          <p class="unter" id="exposure-unter"></p></figcaption>
+        <div id="exposure"></div>
+      </figure>
+    </div>
+
+    <h2 class="abschnitt">Lernschleife</h2>
+    <div class="zwei">
+      <figure class="exhibit">
+        <figcaption><span class="nr"></span><h2 class="aussage" id="bilanz-titel"></h2>
+          <p class="unter">Hypothesen vs. spätere Entwicklung des Weltmarktpreises</p></figcaption>
+        <div id="bilanz"></div>
+      </figure>
+      <figure class="exhibit">
+        <figcaption><span class="nr"></span><h2 class="aussage" id="backtest-titel"></h2>
+          <p class="unter">Rückrechnung historischer Ereignisse mit den heutigen Regeln</p></figcaption>
+        <div id="backtest"></div>
+      </figure>
+    </div>
+
+    <h2 class="abschnitt">Anhang</h2>
+    <div class="zwei anhang">
+      <div>
+        <h3 class="block-titel">Methodik</h3>
+        <p>Wettersignale werden je Anbauregion nur in den verwundbaren Phasen der Pflanze bewertet, gegen die Klimanormale
+          verglichen und mit dem Anteil der Region an der Weltproduktion gewichtet. Ob der Weltmarkt bereits reagiert hat,
+          zeigt die jüngste Preisveränderung. Größenordnung, Zeitfenster und Maßnahmen folgen festen Regeln der Commodity Cards.</p>
+        <p>Alle Aussagen sind Arbeitshypothesen für die Beschaffung – keine Preisprognose und keine Handelsempfehlung.</p>
+        <h3 class="block-titel">Klimakontext</h3>
+        <div id="enso"></div>
       </div>
-      <div class="chart-box"><canvas id="preis-chart" aria-label="Preisverlauf"></canvas></div>
-      <p class="quelle" id="preis-quelle"></p>
+      <div>
+        <h3 class="block-titel">Datenquellen und Status</h3>
+        <ul class="quellen" id="quellen"></ul>
+      </div>
     </div>
-    <div class="panel">
-      <div class="panel-kopf"><h2>Phänologischer Kalender</h2><span class="hinweis">Wann ist die Pflanze verwundbar?</span></div>
-      <div id="kalender"></div>
-    </div>
-  </section>
-
-  <section class="panel">
-    <div class="panel-kopf"><h2>Regionen &amp; Messwerte</h2><span class="hinweis" id="regionen-hinweis"></span></div>
-    <div class="tabelle-wrap"><table id="regionen"></table></div>
-  </section>
-
-  <section class="raster">
-    <div class="panel">
-      <div class="panel-kopf"><h2>Trefferbilanz</h2><span class="hinweis">Hypothesen vs. spätere Preisentwicklung</span></div>
-      <div id="bilanz"></div>
-    </div>
-    <div class="panel">
-      <div class="panel-kopf"><h2>Backtest historischer Ereignisse</h2></div>
-      <div id="backtest"></div>
-    </div>
-  </section>
-
-  <section class="raster">
-    <div class="panel">
-      <div class="panel-kopf"><h2>Kontext: ENSO</h2></div>
-      <div id="enso"></div>
-    </div>
-    <div class="panel">
-      <div class="panel-kopf"><h2>Datenquellen</h2></div>
-      <ul class="quellen-liste" id="quellen"></ul>
-    </div>
-  </section>
-
-  <footer class="fuss">
-    <p><strong>Methodik:</strong> Wetter-Signale werden je Anbauregion gegen die Klimanormale 2001–2025 (ERA5) und die
-      verwundbaren Phasen der Pflanze bewertet und mit dem Produktionsanteil gewichtet. Hypothesen, Größenordnungen und
-      Zeitfenster folgen festen Regeln aus den Commodity Cards (<code>config/commodities</code>) und sind Arbeitshypothesen für
-      die Beschaffung, keine Preisprognose und keine Handelsempfehlung.</p>
-  </footer>
+  </div>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>

@@ -13,6 +13,7 @@ from datetime import date, datetime, timedelta, timezone
 
 from . import config, sources
 from .hypotheses import aktualisiere_log, erzeuge_hypothese, markt_kennzahlen
+from .lagebild import erstelle_lagebild
 from .signals import STUFEN, bewerte_rohstoff
 
 LOG_PFAD = config.DATA_DIR / "hypothesen_log.json"
@@ -120,20 +121,27 @@ def auswerten(karten, daten: dict, heute: date, beschaffung: dict, log: list[dic
     usd = daten["fx"].get("USD")
     for karte in karten:
         bew = bewerte_rohstoff(karte, daten["wetter"].get(karte["id"], {}), daten["klima"].get(karte["id"], {}), heute)
-        reihen_out = []
+        # Öffentlicher Modus: Futures-Tageskurse fließen nur in die interne
+        # Bewertung ("eingepreist?") ein, veröffentlicht werden IMF-Monatswerte.
+        oeff = config.oeffentlich()
+        reihen_out, kz_intern = [], {}
         for reihe in karte["markt"]["reihen"]:
             roh = daten["preise"][karte["id"]][reihe["id"]]
-            kz = markt_kennzahlen(roh, heute, usd)
+            anzeige = {"tag": None, "monat": roh.get("monat")} if oeff else roh
+            kz_intern[reihe["id"]] = markt_kennzahlen(roh, heute, usd)
             reihen_out.append({"id": reihe["id"], "name": reihe["name"], "einheit": reihe["einheit"],
-                               "kennzahlen": kz,
-                               "quelle": reihe.get("quelle_tag") if roh.get("tag") else reihe.get("quelle_monat")})
+                               "kennzahlen": markt_kennzahlen(anzeige, heute, usd),
+                               "quelle": reihe.get("quelle_tag") if anzeige.get("tag") else reihe.get("quelle_monat")})
             preis_export.setdefault(karte["id"], {})[reihe["id"]] = {
                 "name": reihe["name"], "einheit": reihe["einheit"],
-                "tag": _reihe_json(roh.get("tag")), "monat": _reihe_json(roh.get("monat"))}
+                "tag": _reihe_json(anzeige.get("tag")), "monat": _reihe_json(anzeige.get("monat"))}
         ref_id = karte["markt"]["referenz"]
-        markt = {"referenz_reihe": daten["preise"][karte["id"]][ref_id],
-                 "referenz_kennzahlen": next(r["kennzahlen"] for r in reihen_out if r["id"] == ref_id)}
-        markt_alle[karte["id"]] = markt
+        roh_ref = daten["preise"][karte["id"]][ref_id]
+        markt = {"referenz_reihe": roh_ref, "referenz_kennzahlen": kz_intern[ref_id]}
+        markt_log = markt if not oeff else {
+            "referenz_reihe": {"tag": None, "monat": roh_ref.get("monat")},
+            "referenz_kennzahlen": next(r["kennzahlen"] for r in reihen_out if r["id"] == ref_id)}
+        markt_alle[karte["id"]] = markt_log
 
         hyp = erzeuge_hypothese(karte, bew, markt, daten["enso"], beschaffung, heute)
         if hyp:
@@ -206,7 +214,9 @@ def main(argv=None) -> int:
         "enso": daten["enso"],
         "quellen_status": status.eintraege,
         "beispiel_beschaffung": bool(beschaffung.get("beispieldaten")),
+        "veroeffentlichung": "oeffentlich" if config.oeffentlich() else "intern",
     })
+    lage["lagebild"] = erstelle_lagebild(lage)
     schreiben(lage, preise, log, args.demo)
     for r in lage["rohstoffe"]:
         print(f"{r['name']}: Ampel {r['ampel_label']} (Risiko {r['angebotsrisiko']}), "

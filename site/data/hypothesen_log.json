@@ -13,8 +13,8 @@
   "eingepreist_bei_erstellung": "offen",
   "referenz": {
    "wert": 222.48,
-   "stand": "2026-12-11",
-   "aufloesung": "Tag"
+   "stand": "2026-11-01",
+   "aufloesung": "Monat"
   },
   "auswertung": {},
   "status": "offen"

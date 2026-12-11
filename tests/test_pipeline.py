@@ -118,3 +118,29 @@ def test_demo_lauf(tmp_path, monkeypatch):
     monkeypatch.setattr(config, "DATA_DIR", tmp_path / "data")
     assert run.main(["--demo", "--datum", "2026-12-12"]) == 0
     assert (tmp_path / "site" / "lage.json").exists()
+
+
+def test_oeffentlicher_modus_ohne_tageskurse_und_mit_lagebild(tmp_path, monkeypatch):
+    import json
+    from pipeline import run
+    monkeypatch.setattr(config, "SITE_DATA_DIR", tmp_path / "site")
+    monkeypatch.setattr(config, "DATA_DIR", tmp_path / "data")
+    monkeypatch.setattr(config, "VEROEFFENTLICHUNG", "oeffentlich")
+    assert run.main(["--demo", "--datum", "2026-12-12"]) == 0
+    preise = json.loads((tmp_path / "site" / "preise.json").read_text())
+    assert all(r["tag"] is None for k in preise.values() for r in k.values())
+    lage = json.loads((tmp_path / "site" / "lage.json").read_text())
+    lb = lage["lagebild"]
+    assert lb["headline"] and len(lb["kernbotschaften"]) >= 2
+    assert set(lb["rohstoffe"]) == {"kaffee", "olivenoel"}
+
+
+def test_echte_beschaffung_wird_oeffentlich_ignoriert(tmp_path, monkeypatch):
+    echt = tmp_path / "beschaffung.yaml"
+    echt.write_text("kontrakte: [{id: GEHEIM, rohstoff: kaffee, menge_t_jahr: 1, preis_fix_bis: '2027-01-01'}]\n")
+    monkeypatch.setattr(config, "CONFIG_DIR", tmp_path)
+    (tmp_path / "beschaffung_beispiel.yaml").write_text("beispieldaten: true\nkontrakte: []\n")
+    monkeypatch.setattr(config, "VEROEFFENTLICHUNG", "oeffentlich")
+    assert config.lade_beschaffung()["beispieldaten"] is True
+    monkeypatch.setattr(config, "VEROEFFENTLICHUNG", "intern")
+    assert config.lade_beschaffung()["kontrakte"][0]["id"] == "GEHEIM"

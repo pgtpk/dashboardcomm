@@ -480,36 +480,36 @@
       "name": "Arabica",
       "einheit": "US-Cent/lb",
       "kennzahlen": {
-       "aufloesung": "Tag",
-       "stand": "2026-12-11",
+       "aufloesung": "Monat",
+       "stand": "2026-11-01",
        "wert": 222.48,
-       "veraenderung_kurz": -0.0,
-       "veraenderung_mittel": -3.2,
-       "label_kurz": "4 Wochen",
+       "veraenderung_kurz": 7.0,
+       "veraenderung_mittel": -2.9,
+       "label_kurz": "1 Monat",
        "label_mittel": "3 Monaten",
-       "jahr_min": 200.41,
-       "jahr_max": 238.03,
-       "veraenderung_mittel_eur": -1.4
+       "jahr_min": 207.98,
+       "jahr_max": 232.04,
+       "veraenderung_mittel_eur": -2.6
       },
-      "quelle": "ICE Coffee C (KC), Tagesschluss (inoffizielle Yahoo-Schnittstelle)"
+      "quelle": "IMF Primary Commodity Prices via FRED"
      },
      {
       "id": "robusta",
       "name": "Robusta",
       "einheit": "US-Cent/lb",
       "kennzahlen": {
-       "aufloesung": "Tag",
-       "stand": "2026-12-11",
-       "wert": 341.93,
-       "veraenderung_kurz": 13.5,
-       "veraenderung_mittel": 16.4,
-       "label_kurz": "4 Wochen",
+       "aufloesung": "Monat",
+       "stand": "2026-11-01",
+       "wert": 305.38,
+       "veraenderung_kurz": 1.6,
+       "veraenderung_mittel": 3.6,
+       "label_kurz": "1 Monat",
        "label_mittel": "3 Monaten",
-       "jahr_min": 253.15,
-       "jahr_max": 341.93,
-       "veraenderung_mittel_eur": 18.6
+       "jahr_min": 249.68,
+       "jahr_max": 305.38,
+       "veraenderung_mittel_eur": 3.9
       },
-      "quelle": "ICE Robusta (RC), Tagesschluss (inoffizielle Yahoo-Schnittstelle)"
+      "quelle": "IMF Primary Commodity Prices via FRED"
      }
     ],
     "hinweis": null
@@ -573,8 +573,8 @@
      "Absicherung bzw. Vorkauf der ungedeckten Mengen mit Einkaufsleitung entscheiden",
      "Mischungs- und Herkunftsalternativen prüfen (z. B. Robusta-Anteil, andere Arabica-Herkünfte)",
      "Preis- und Aktionsplanung im Regal für die nächsten 2–3 Quartale anpassen",
-     "K-003 Markenkaffee (Listung) (Marke C (fiktiv)): Preisbindung endet 31.01.2027 – Gespräch vorbereiten",
-     "K-001 Röstkaffee Eigenmarke 500 g (Rösterei A (fiktiv)): Preisbindung endet 31.03.2027 – Gespräch vorbereiten"
+     "K-003 Markenkaffee (Listung), Marke C (fiktiv): Preisbindung endet 31.01.2027 – Gespräch vorbereiten",
+     "K-001 Röstkaffee Eigenmarke 500 g, Rösterei A (fiktiv): Preisbindung endet 31.03.2027 – Gespräch vorbereiten"
     ],
     "exposure": {
      "beispieldaten": true,
@@ -1229,8 +1229,8 @@
      "Mengen für die nächsten 6–12 Monate sichern, ggf. mit Preisgleitklausel",
      "Sortimentsstrategie anpassen: Packungsgrößen, Preiseinstiegsartikel, Alternativen (Raps-, Sonnenblumenöl)",
      "Kommunikation an Kunden zu Preisentwicklung vorbereiten",
-     "O-002 Olivenöl Feinkost (Listung) (Marke E (fiktiv)): Preisbindung endet 31.12.2026 – Gespräch vorbereiten",
-     "O-001 Natives Olivenöl extra EM 750 ml (Abfüller D (fiktiv)): Preisbindung endet 28.02.2027 – Gespräch vorbereiten"
+     "O-002 Olivenöl Feinkost (Listung), Marke E (fiktiv): Preisbindung endet 31.12.2026 – Gespräch vorbereiten",
+     "O-001 Natives Olivenöl extra EM 750 ml, Abfüller D (fiktiv): Preisbindung endet 28.02.2027 – Gespräch vorbereiten"
     ],
     "exposure": {
      "beispieldaten": true,
@@ -1339,7 +1339,7 @@
    "exposure_beispiel": true
   }
  ],
- "erstellt": "2026-12-11T23:14+00:00",
+ "erstellt": "2026-12-11T23:44+00:00",
  "stichtag": "2026-12-12",
  "demo": true,
  "enso": {
@@ -1402,5 +1402,77 @@
    "hinweis": "synthetische Wetter-, Markt- und Ereignisdaten"
   }
  ],
- "beispiel_beschaffung": true
+ "beispiel_beschaffung": true,
+ "veroeffentlichung": "oeffentlich",
+ "lagebild": {
+  "headline": "Wetterextreme erhöhen das Einkaufspreisrisiko für Olivenöl und Kaffee – 4 Kontrakte im Wirkfenster jetzt verhandeln",
+  "kernbotschaften": [
+   {
+    "rohstoff": "olivenoel",
+    "stufe": 3,
+    "text": "**Olivenöl:** Langanhaltende Dürre (6 Monate) in 3 Regionen mit rund 32 % der Weltproduktion. Der Weltmarkt hat noch nicht reagiert; Einkaufspreise voraussichtlich Januar 2027 – April 2027 betroffen (Konfidenz hoch)."
+   },
+   {
+    "rohstoff": "kaffee",
+    "stufe": 3,
+    "text": "**Kaffee:** Dürre in der Kirschentwicklung (Brasilien) in 4 Regionen mit rund 29 % der Weltproduktion. Der Weltmarkt hat noch nicht reagiert; Einkaufspreise voraussichtlich März 2027 – September 2027 betroffen (Konfidenz hoch)."
+   },
+   {
+    "rohstoff": null,
+    "stufe": null,
+    "text": "**Klimakontext:** La Niña (ONI −0,6) – passende Regeln werden mit höherer Konfidenz bewertet."
+   }
+  ],
+  "handlungsbedarf": [
+   {
+    "rohstoff": "Olivenöl",
+    "frist": "2026-12-31",
+    "abgelaufen": false,
+    "text": "O-002 Olivenöl Feinkost (Listung)",
+    "lieferant": "Marke E (fiktiv)",
+    "menge_t": 420
+   },
+   {
+    "rohstoff": "Kaffee",
+    "frist": "2027-01-31",
+    "abgelaufen": false,
+    "text": "K-003 Markenkaffee (Listung)",
+    "lieferant": "Marke C (fiktiv)",
+    "menge_t": 3100
+   },
+   {
+    "rohstoff": "Olivenöl",
+    "frist": "2027-02-28",
+    "abgelaufen": false,
+    "text": "O-001 Natives Olivenöl extra EM 750 ml",
+    "lieferant": "Abfüller D (fiktiv)",
+    "menge_t": 1800
+   },
+   {
+    "rohstoff": "Kaffee",
+    "frist": "2027-03-31",
+    "abgelaufen": false,
+    "text": "K-001 Röstkaffee Eigenmarke 500 g",
+    "lieferant": "Rösterei A (fiktiv)",
+    "menge_t": 2400
+   }
+  ],
+  "uebersicht_titel": "2 von 2 Rohstoffen mit erhöhtem Einkaufspreisrisiko",
+  "rohstoffe": {
+   "olivenoel": {
+    "karte": "3 von 12 Anbauregionen zeigen Signale – betroffen sind rund 32 % der Weltproduktion",
+    "preis": "Weltmarktpreis hat noch nicht reagiert (+2,2 % in 3 Monaten) – das Zeitfenster für Verhandlungen ist offen",
+    "regionen": "Signale konzentrieren sich auf Spanien; die übrigen Herkünfte sind unauffällig",
+    "kalender": "Im Dezember verwundbar: Ernte & Winterregen",
+    "exposure": "2.220 t (100 %) des Einkaufsvolumens verlieren im Wirkfenster ihre Preisbindung – erste Frist 31.12.2026"
+   },
+   "kaffee": {
+    "karte": "4 von 12 Anbauregionen zeigen Signale – betroffen sind rund 29 % der Weltproduktion",
+    "preis": "Weltmarktpreis hat noch nicht reagiert (-2,9 % in 3 Monaten) – das Zeitfenster für Verhandlungen ist offen",
+    "regionen": "Signale konzentrieren sich auf Brasilien; die übrigen Herkünfte sind unauffällig",
+    "kalender": "Im Dezember verwundbar: Kirschentwicklung (Brasilien Arabica), Ernte (Vietnam Robusta) und Zwei Ernten (Haupt- & Mitaca) (Kolumbien)",
+    "exposure": "5.500 t (89 %) des Einkaufsvolumens verlieren im Wirkfenster ihre Preisbindung – erste Frist 31.01.2027"
+   }
+  }
+ }
 }

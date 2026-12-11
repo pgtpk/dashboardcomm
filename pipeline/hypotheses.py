@@ -193,7 +193,7 @@ def erzeuge_hypothese(karte: dict, bewertung: dict, markt: dict, enso: dict | No
     for k in exp["kontrakte"][:4]:
         ende = date.fromisoformat(k["preis_fix_bis"]).strftime("%d.%m.%Y")
         zusatz = "bereits ausgelaufen" if k["abgelaufen"] else f"Preisbindung endet {ende}"
-        massnahmen.append(f"{k['id']} {k['artikel']} ({k['lieferant']}): {zusatz} – Gespräch vorbereiten")
+        massnahmen.append(f"{k['id']} {k['artikel']}, {k['lieferant']}: {zusatz} – Gespräch vorbereiten")
 
     weitere = [g[0]["regel_name"] for rid, g in gruppen.items() if rid != haupt_id]
     titel = f"{karte['name']}: Aufwärtsrisiko für Einkaufspreise – {regel['name']}"

@@ -39,6 +39,7 @@ pipeline/climatology.py         Klimanormale je Region (einmalig, Ergebnis in da
 pipeline/signals.py             Regel-Engine → Signale, Angebotsrisiko, Ampel
 pipeline/hypotheses.py          Markt-Check, Exposure, Hypothese, Trefferbilanz
 pipeline/backtest.py            Historische Fälle (Frost 2021, Dürre 2014, Olivenöl 2022/23, Kontrollfall)
+pipeline/lagebild.py            Headline, Kernbotschaften und Aussage-Titel
 pipeline/run.py                 Täglicher Lauf → site/data/*.json
 site/                           Statisches Dashboard (Leaflet, Chart.js)
 data/                           Versionierte Klimanormale und Hypothesen-Log
@@ -61,18 +62,26 @@ data/                           Versionierte Klimanormale und Hypothesen-Log
 - **Trefferbilanz:** Jede Hypothese wird mit Referenzpreis protokolliert und nach 30/90/180 Tagen
   ausgewertet (bestätigt ≥ +3 % nach 90 Tagen, widerlegt ≤ −3 %).
 
-## Echte Beschaffungsdaten
+## Öffentlicher und interner Betrieb
 
-Struktur wie `config/beschaffung_beispiel.yaml`, ohne `beispieldaten: true`. **Nicht committen.**
-Stattdessen als Secret hinterlegen:
+Das Repo ist öffentlich. Der Workflow läuft deshalb fest im Modus `VEROEFFENTLICHUNG=oeffentlich`:
 
-```bash
-base64 -w0 beschaffung.yaml   # Ausgabe als Repository-Secret BESCHAFFUNG_YAML_B64 speichern
-```
+- **Keine echten Beschaffungsdaten:** Eine vorhandene `config/beschaffung.yaml` wird ignoriert;
+  Exposure und Fristen zeigen immer die fiktiven Beispieldaten.
+- **Keine Futures-Tageskurse:** Die ICE-Tageskurse fließen nur in die Bewertung „schon eingepreist?“ ein.
+  Veröffentlicht werden ausschließlich IMF-Monatswerte; auch die Trefferbilanz rechnet mit ihnen.
 
-Achtung: Das Dashboard zeigt Exposure-Daten an. Bei öffentlich erreichbarer Pages-Seite würden
-Kontrakte und Mengen sichtbar. Für echte Daten daher Zugriffsschutz einplanen (Enterprise-Pages,
-internes Hosting) oder die Exposure-Anzeige nur intern betreiben.
+Für den Einsatz mit echten Kontrakten den Code in einer **privaten Kopie** mit
+`VEROEFFENTLICHUNG=intern` betreiben und das Dashboard nur geschützt hosten (Intranet, Login).
+Struktur der Kontraktdatei wie `config/beschaffung_beispiel.yaml`, ohne `beispieldaten: true`.
+
+## Aufbau des Dashboards
+
+Gegliedert wie eine Beratungsvorlage: **Lagebild** (Headline, Kernbotschaften, nächste Fristen) →
+**Risikoübersicht** über alle Rohstoffe → **Detailanalyse** je Rohstoff (Kausalkette, Karte, Preis,
+Regionen, Kalender, Exposure) → **Lernschleife** (Trefferbilanz, Backtest) → **Anhang**.
+Jede Abbildung trägt einen Aussage-Titel, der täglich aus den Daten abgeleitet wird
+(`pipeline/lagebild.py`).
 
 ## Datenquellen und Lizenzen
 
@@ -80,7 +89,7 @@ internes Hosting) oder die Exposure-Anzeige nur intern betreiben.
 |---|---|---|
 | [Open-Meteo](https://open-meteo.com/) | ERA5-Archiv, Wetterprognose | Kostenlos nur **nicht-kommerziell** (CC BY 4.0). Für Beratungs-/Kundeneinsatz ein Abo abschließen und den Key als Secret `OPEN_METEO_API_KEY` hinterlegen – der Code nutzt ihn automatisch. |
 | [FRED](https://fred.stlouisfed.org/) / IMF | Monatspreise Arabica, Robusta, Olivenöl | ca. 1 Monat Verzug |
-| Yahoo Finance | Tagesschluss ICE-Futures (KC, RC) | inoffizielle Schnittstelle; bei Ausfall Rückfall auf Monatswerte. Für den Produktiveinsatz einen lizenzierten Datenanbieter nutzen. |
+| Yahoo Finance | Tagesschluss ICE-Futures (KC, RC) | inoffizielle Schnittstelle, nur intern für „eingepreist?“ genutzt und nicht veröffentlicht; bei Ausfall Rückfall auf Monatswerte. Für den Produktiveinsatz einen lizenzierten Datenanbieter nutzen. |
 | [EZB](https://data.ecb.europa.eu/) | Referenzkurse EUR/USD, EUR/BRL | |
 | [NOAA CPC](https://www.cpc.ncep.noaa.gov/) | ENSO (Oceanic Niño Index) | |
 | [GDACS](https://www.gdacs.org/) | Katastrophenmeldungen (Dürre, Zyklone, Fluten, Brände) | Anzeige im Umkreis von 400 km |
