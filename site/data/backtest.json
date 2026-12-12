@@ -1,0 +1,704 @@
+{
+ "demo": false,
+ "faelle": [
+  {
+   "id": "kaffee-frost-2021",
+   "rohstoff": "kaffee",
+   "stichtag": "2021-07-22",
+   "titel": "Frost in Minas Gerais, Juli 2021",
+   "beschreibung": "Schwerster Frost in den brasilianischen Arabica-Gebieten seit 1994 (20. Juli 2021).",
+   "ampel": 0,
+   "ampel_label": "Unauffällig",
+   "angebotsrisiko": 0.0,
+   "signale": [],
+   "hypothese": null,
+   "preis": {
+    "referenz_monat": "2021-06-01",
+    "referenz": 192.0645454545455,
+    "veraenderung": {
+     "1": 6.5,
+     "3": 17.4,
+     "6": 39.7,
+     "12": 42.5
+    },
+    "reihe": [
+     [
+      "2020-12-01",
+      157.9526086956522
+     ],
+     [
+      "2021-01-01",
+      160.8195238095238
+     ],
+     [
+      "2021-02-01",
+      166.429
+     ],
+     [
+      "2021-03-01",
+      167.0508695652174
+     ],
+     [
+      "2021-04-01",
+      168.6486363636364
+     ],
+     [
+      "2021-05-01",
+      186.46285714285713
+     ],
+     [
+      "2021-06-01",
+      192.0645454545455
+     ],
+     [
+      "2021-07-01",
+      204.50090909090912
+     ],
+     [
+      "2021-08-01",
+      216.4345454545455
+     ],
+     [
+      "2021-09-01",
+      225.5368181818182
+     ],
+     [
+      "2021-10-01",
+      241.07333333333327
+     ],
+     [
+      "2021-11-01",
+      258.9781818181818
+     ],
+     [
+      "2021-12-01",
+      268.3291304347826
+     ],
+     [
+      "2022-01-01",
+      271.0814285714286
+     ],
+     [
+      "2022-02-01",
+      279.8335
+     ],
+     [
+      "2022-03-01",
+      258.9934782608696
+     ],
+     [
+      "2022-04-01",
+      265.397619047619
+     ],
+     [
+      "2022-05-01",
+      260.4495454545455
+     ],
+     [
+      "2022-06-01",
+      273.7636363636364
+     ],
+     [
+      "2022-07-01",
+      255.90666666666672
+     ],
+     [
+      "2022-08-01",
+      268.4834782608696
+     ],
+     [
+      "2022-09-01",
+      267.49227272727273
+     ]
+    ],
+    "einheit": "US-Cent/lb",
+    "name": "Arabica"
+   },
+   "abdeckung": "12/12"
+  },
+  {
+   "id": "kaffee-duerre-2014",
+   "rohstoff": "kaffee",
+   "stichtag": "2014-02-10",
+   "titel": "Dürre in der Regenzeit, Jan/Feb 2014",
+   "beschreibung": "Ausbleibender Regen in der Kirschentwicklung im Südosten Brasiliens.",
+   "ampel": 3,
+   "ampel_label": "Kritisch",
+   "angebotsrisiko": 13.6,
+   "signale": [
+    {
+     "regel_name": "Dürre in der Kirschentwicklung (Brasilien)",
+     "region_name": "Sul de Minas (BR)",
+     "wert": 34.0,
+     "einheit": "% vom Normal",
+     "stufe": 3
+    },
+    {
+     "regel_name": "Dürre in der Kirschentwicklung (Brasilien)",
+     "region_name": "Alta Mogiana (BR)",
+     "wert": 42.0,
+     "einheit": "% vom Normal",
+     "stufe": 2
+    },
+    {
+     "regel_name": "Dürre in der Kirschentwicklung (Brasilien)",
+     "region_name": "Cerrado Mineiro (BR)",
+     "wert": 57.0,
+     "einheit": "% vom Normal",
+     "stufe": 1
+    }
+   ],
+   "hypothese": {
+    "titel": "Kaffee: Aufwärtsrisiko für Einkaufspreise – Dürre in der Kirschentwicklung (Brasilien)",
+    "kernaussage": "Dürre in der Kirschentwicklung (Brasilien) in 3 Region(en). Erwartete Richtung Weltmarkt: steigend, indikativ deutlich (> 15 %). Einkaufspreise voraussichtlich betroffen zwischen Mai 2014 und November 2014.",
+    "ausmass": "deutlich (> 15 %)",
+    "konfidenz": "hoch"
+   },
+   "preis": {
+    "referenz_monat": "2014-01-01",
+    "referenz": 132.5182608695652,
+    "veraenderung": {
+     "1": 31.0,
+     "3": 68.7,
+     "6": 48.6,
+     "12": 43.1
+    },
+    "reihe": [
+     [
+      "2013-07-01",
+      138.3873913043478
+     ],
+     [
+      "2013-08-01",
+      135.1540909090909
+     ],
+     [
+      "2013-09-01",
+      132.2814285714286
+     ],
+     [
+      "2013-10-01",
+      128.6986956521739
+     ],
+     [
+      "2013-11-01",
+      122.0180952380952
+     ],
+     [
+      "2013-12-01",
+      125.7354545454545
+     ],
+     [
+      "2014-01-01",
+      132.5182608695652
+     ],
+     [
+      "2014-02-01",
+      173.6435
+     ],
+     [
+      "2014-03-01",
+      214.08666666666673
+     ],
+     [
+      "2014-04-01",
+      223.4940909090909
+     ],
+     [
+      "2014-05-01",
+      214.2027272727273
+     ],
+     [
+      "2014-06-01",
+      197.8909523809524
+     ],
+     [
+      "2014-07-01",
+      196.89521739130433
+     ],
+     [
+      "2014-08-01",
+      212.96523809523808
+     ],
+     [
+      "2014-09-01",
+      210.5263636363636
+     ],
+     [
+      "2014-10-01",
+      225.285652173913
+     ],
+     [
+      "2014-11-01",
+      209.376
+     ],
+     [
+      "2014-12-01",
+      193.38608695652167
+     ],
+     [
+      "2015-01-01",
+      189.6263636363636
+     ],
+     [
+      "2015-02-01",
+      178.8885
+     ],
+     [
+      "2015-03-01",
+      160.7359090909091
+     ],
+     [
+      "2015-04-01",
+      163.9977272727273
+     ]
+    ],
+    "einheit": "US-Cent/lb",
+    "name": "Arabica"
+   },
+   "abdeckung": "12/12"
+  },
+  {
+   "id": "oliven-hitze-2023",
+   "rohstoff": "olivenoel",
+   "stichtag": "2023-05-10",
+   "titel": "Dürre und Aprilhitze in Spanien, 2023",
+   "beschreibung": "Zweites Dürrejahr in Folge, Hitzewelle Ende April während der Blüte.",
+   "ampel": 3,
+   "ampel_label": "Kritisch",
+   "angebotsrisiko": 20.6,
+   "signale": [
+    {
+     "regel_name": "Langanhaltende Dürre (6 Monate)",
+     "region_name": "Jaén (ES)",
+     "wert": 46.0,
+     "einheit": "% vom Normal",
+     "stufe": 2
+    },
+    {
+     "regel_name": "Hitze in der Blüte",
+     "region_name": "Córdoba (ES)",
+     "wert": 4.0,
+     "einheit": "Tage ≥ 34 °C",
+     "stufe": 2
+    },
+    {
+     "regel_name": "Langanhaltende Dürre (6 Monate)",
+     "region_name": "Sevilla/Granada (ES)",
+     "wert": 70.0,
+     "einheit": "% vom Normal",
+     "stufe": 1
+    },
+    {
+     "regel_name": "Langanhaltende Dürre (6 Monate)",
+     "region_name": "Castilla-La Mancha (ES)",
+     "wert": 63.0,
+     "einheit": "% vom Normal",
+     "stufe": 1
+    },
+    {
+     "regel_name": "Hitze in der Blüte",
+     "region_name": "Extremadura (ES)",
+     "wert": 2.0,
+     "einheit": "Tage ≥ 34 °C",
+     "stufe": 1
+    },
+    {
+     "regel_name": "Hitze in der Blüte",
+     "region_name": "Fès-Meknès (MA)",
+     "wert": 3.0,
+     "einheit": "Tage ≥ 34 °C",
+     "stufe": 1
+    }
+   ],
+   "hypothese": {
+    "titel": "Olivenöl: Aufwärtsrisiko für Einkaufspreise – Langanhaltende Dürre (6 Monate)",
+    "kernaussage": "Langanhaltende Dürre (6 Monate) in 3 Region(en). Erwartete Richtung Weltmarkt: steigend, indikativ moderat bis deutlich (ca. 8–20 %). Einkaufspreise voraussichtlich betroffen zwischen Juni 2023 und September 2023.",
+    "ausmass": "moderat bis deutlich (ca. 8–20 %)",
+    "konfidenz": "mittel"
+   },
+   "preis": {
+    "referenz_monat": "2023-04-01",
+    "referenz": 6269.6321431,
+    "veraenderung": {
+     "1": 7.3,
+     "3": 37.2,
+     "6": 45.9,
+     "12": 44.7
+    },
+    "reihe": [
+     [
+      "2022-10-01",
+      4777.175330190476
+     ],
+     [
+      "2022-11-01",
+      5145.091441136364
+     ],
+     [
+      "2022-12-01",
+      5792.367543
+     ],
+     [
+      "2023-01-01",
+      5893.296774636364
+     ],
+     [
+      "2023-02-01",
+      5895.82131535
+     ],
+     [
+      "2023-03-01",
+      5989.731269217391
+     ],
+     [
+      "2023-04-01",
+      6269.6321431
+     ],
+     [
+      "2023-05-01",
+      6727.532049717391
+     ],
+     [
+      "2023-06-01",
+      7235.789694159091
+     ],
+     [
+      "2023-07-01",
+      8599.038156119048
+     ],
+     [
+      "2023-08-01",
+      9034.554858326088
+     ],
+     [
+      "2023-09-01",
+      9364.941141309524
+     ],
+     [
+      "2023-10-01",
+      9145.115741568183
+     ],
+     [
+      "2023-11-01",
+      8891.228564454545
+     ],
+     [
+      "2023-12-01",
+      9468.7285600714
+     ],
+     [
+      "2024-01-01",
+      10281.36925719565
+     ],
+     [
+      "2024-02-01",
+      10067.17198240476
+     ],
+     [
+      "2024-03-01",
+      9915.865634309524
+     ],
+     [
+      "2024-04-01",
+      9069.792685545455
+     ],
+     [
+      "2024-05-01",
+      9127.833069
+     ],
+     [
+      "2024-06-01",
+      9157.497892775
+     ],
+     [
+      "2024-07-01",
+      8856.581933782609
+     ]
+    ],
+    "einheit": "USD/t",
+    "name": "Olivenöl (Weltmarkt)"
+   },
+   "abdeckung": "12/12"
+  },
+  {
+   "id": "oliven-sommer-2022",
+   "rohstoff": "olivenoel",
+   "stichtag": "2022-07-25",
+   "titel": "Hitzesommer und Dürre in Spanien, 2022",
+   "beschreibung": "Rekordhitze im Juli 2022 bei bereits trockenen Böden.",
+   "ampel": 3,
+   "ampel_label": "Kritisch",
+   "angebotsrisiko": 17.0,
+   "signale": [
+    {
+     "regel_name": "Extreme Sommerhitze",
+     "region_name": "Córdoba (ES)",
+     "wert": 16.0,
+     "einheit": "Tage ≥ 40 °C",
+     "stufe": 3
+    },
+    {
+     "regel_name": "Extreme Sommerhitze",
+     "region_name": "Extremadura (ES)",
+     "wert": 11.0,
+     "einheit": "Tage ≥ 40 °C",
+     "stufe": 3
+    },
+    {
+     "regel_name": "Extreme Sommerhitze",
+     "region_name": "Fès-Meknès (MA)",
+     "wert": 16.0,
+     "einheit": "Tage ≥ 40 °C",
+     "stufe": 3
+    },
+    {
+     "regel_name": "Extreme Sommerhitze",
+     "region_name": "Sevilla/Granada (ES)",
+     "wert": 3.0,
+     "einheit": "Tage ≥ 40 °C",
+     "stufe": 1
+    },
+    {
+     "regel_name": "Extreme Sommerhitze",
+     "region_name": "Alentejo (PT)",
+     "wert": 5.0,
+     "einheit": "Tage ≥ 40 °C",
+     "stufe": 1
+    }
+   ],
+   "hypothese": {
+    "titel": "Olivenöl: Aufwärtsrisiko für Einkaufspreise – Extreme Sommerhitze",
+    "kernaussage": "Extreme Sommerhitze in 5 Region(en). Erwartete Richtung Weltmarkt: steigend, indikativ moderat bis deutlich (ca. 8–20 %). Einkaufspreise voraussichtlich betroffen zwischen August 2022 und November 2022.",
+    "ausmass": "moderat bis deutlich (ca. 8–20 %)",
+    "konfidenz": "hoch"
+   },
+   "preis": {
+    "referenz_monat": "2022-06-01",
+    "referenz": 4030.654475477273,
+    "veraenderung": {
+     "1": 0.9,
+     "3": 7.1,
+     "6": 43.7,
+     "12": 79.5
+    },
+    "reihe": [
+     [
+      "2021-12-01",
+      4124.928600347826
+     ],
+     [
+      "2022-01-01",
+      4250.125721642857
+     ],
+     [
+      "2022-02-01",
+      4233.020082
+     ],
+     [
+      "2022-03-01",
+      4398.573457478261
+     ],
+     [
+      "2022-04-01",
+      4284.608483714286
+     ],
+     [
+      "2022-05-01",
+      4098.475979090909
+     ],
+     [
+      "2022-06-01",
+      4030.654475477273
+     ],
+     [
+      "2022-07-01",
+      4065.024497166667
+     ],
+     [
+      "2022-08-01",
+      4247.087650673913
+     ],
+     [
+      "2022-09-01",
+      4316.417289840909
+     ],
+     [
+      "2022-10-01",
+      4777.175330190476
+     ],
+     [
+      "2022-11-01",
+      5145.091441136364
+     ],
+     [
+      "2022-12-01",
+      5792.367543
+     ],
+     [
+      "2023-01-01",
+      5893.296774636364
+     ],
+     [
+      "2023-02-01",
+      5895.82131535
+     ],
+     [
+      "2023-03-01",
+      5989.731269217391
+     ],
+     [
+      "2023-04-01",
+      6269.6321431
+     ],
+     [
+      "2023-05-01",
+      6727.532049717391
+     ],
+     [
+      "2023-06-01",
+      7235.789694159091
+     ],
+     [
+      "2023-07-01",
+      8599.038156119048
+     ],
+     [
+      "2023-08-01",
+      9034.554858326088
+     ],
+     [
+      "2023-09-01",
+      9364.941141309524
+     ]
+    ],
+    "einheit": "USD/t",
+    "name": "Olivenöl (Weltmarkt)"
+   },
+   "abdeckung": "12/12"
+  },
+  {
+   "id": "kaffee-kontrolle-2019",
+   "rohstoff": "kaffee",
+   "stichtag": "2019-07-15",
+   "titel": "Kontrollfall: ruhiger Winter in Brasilien 2019",
+   "beschreibung": "Kein relevantes Frostereignis – prüft, ob das System Fehlalarme erzeugt.",
+   "ampel": 0,
+   "ampel_label": "Unauffällig",
+   "angebotsrisiko": 0.6,
+   "signale": [
+    {
+     "regel_name": "Trockenheit Ostafrika / Indonesien",
+     "region_name": "Westliches Hochland (HN)",
+     "wert": 59.0,
+     "einheit": "% vom Normal",
+     "stufe": 1
+    }
+   ],
+   "hypothese": null,
+   "preis": {
+    "referenz_monat": "2019-06-01",
+    "referenz": 129.7235,
+    "veraenderung": {
+     "1": 4.4,
+     "3": -0.6,
+     "6": 20.3,
+     "12": 9.1
+    },
+    "reihe": [
+     [
+      "2018-12-01",
+      127.0585714285714
+     ],
+     [
+      "2019-01-01",
+      128.3573913043478
+     ],
+     [
+      "2019-02-01",
+      128.454
+     ],
+     [
+      "2019-03-01",
+      123.8885714285714
+     ],
+     [
+      "2019-04-01",
+      120.9904545454545
+     ],
+     [
+      "2019-05-01",
+      120.5491304347826
+     ],
+     [
+      "2019-06-01",
+      129.7235
+     ],
+     [
+      "2019-07-01",
+      135.4704347826087
+     ],
+     [
+      "2019-08-01",
+      126.2795454545455
+     ],
+     [
+      "2019-09-01",
+      128.8942857142857
+     ],
+     [
+      "2019-10-01",
+      127.0513043478261
+     ],
+     [
+      "2019-11-01",
+      140.9814285714286
+     ],
+     [
+      "2019-12-01",
+      156.0290909090909
+     ],
+     [
+      "2020-01-01",
+      142.9365217391304
+     ],
+     [
+      "2020-02-01",
+      135.5005
+     ],
+     [
+      "2020-03-01",
+      148.3272727272727
+     ],
+     [
+      "2020-04-01",
+      154.6304545454545
+     ],
+     [
+      "2020-05-01",
+      149.9161904761905
+     ],
+     [
+      "2020-06-01",
+      141.52
+     ],
+     [
+      "2020-07-01",
+      146.7808695652174
+     ],
+     [
+      "2020-08-01",
+      163.0714285714286
+     ],
+     [
+      "2020-09-01",
+      166.5645454545455
+     ]
+    ],
+    "einheit": "US-Cent/lb",
+    "name": "Arabica"
+   },
+   "abdeckung": "12/12"
+  }
+ ]
+}

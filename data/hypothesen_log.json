@@ -1,0 +1,22 @@
+[
+ {
+  "id": "olivenoel-20261212-duerre_halbjahr",
+  "rohstoff": "olivenoel",
+  "haupt_regel": "duerre_halbjahr",
+  "titel": "Olivenöl: Aufwärtsrisiko für Einkaufspreise – Langanhaltende Dürre (6 Monate)",
+  "erstellt": "2026-12-12",
+  "zuletzt_gesehen": "2026-12-12",
+  "tage_aktiv": 1,
+  "stufe_max": 3,
+  "konfidenz": "mittel",
+  "richtung": "steigend",
+  "eingepreist_bei_erstellung": "offen",
+  "referenz": {
+   "wert": 6146.64264,
+   "stand": "2026-10-01",
+   "aufloesung": "Monat"
+  },
+  "auswertung": {},
+  "status": "offen"
+ }
+]
