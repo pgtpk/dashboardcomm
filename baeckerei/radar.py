@@ -9,6 +9,7 @@ from collections import Counter
 
 def kette(rec: dict) -> str:
     name = rec.get("b") or rec.get("n") or ""
+    name = re.sub(r"['’`´]s\b", "s", name)
     name = re.sub(r"(?i)\b(bäckerei|baeckerei|backshop|backstube|konditorei|café|cafe|die|gmbh|& co\.? kg|kg)\b", " ", name)
     name = re.sub(r"[^\wäöüÄÖÜß\- ]", " ", name)
     return re.sub(r"\s+", " ", name).strip().title()

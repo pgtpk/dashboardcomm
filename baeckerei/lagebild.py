@@ -32,8 +32,10 @@ def erstelle(lage: dict) -> dict:
     elif luecke is not None and luecke <= -1:
         teile.append(f"Die Brotpreise sind stärker gestiegen als die Kosten ({de(vpi, plus=True)} % gegenüber "
                      f"{de(vj['prozent'], plus=True)} %)")
-    else:
+    elif luecke is not None:
         teile.append(f"Kosten und Brotpreise laufen im Gleichschritt ({de(vj['prozent'], plus=True)} % zum Vorjahr)")
+    else:
+        teile.append(f"Bäckereien brauchen {de(vj['prozent'])} % höhere Preise als vor einem Jahr")
     if aus and aus["cent_broetchen"] >= 0.5:
         haupt = max(aus["beitraege"], key=aus["beitraege"].get)
         teile.append(f"ab {monat_text(aus['ziel']).split()[0]} fehlen weitere {de(aus['cent_broetchen'])} Cent "

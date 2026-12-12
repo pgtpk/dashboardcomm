@@ -171,7 +171,7 @@ def auswerten(roh: dict, heute: date, vorher_osm: dict | None) -> dict:
         "fruehindikatoren": frueh,
         "backtest": bt,
         "fristen": fr.kalender(fr_cfg["fristen"], heute),
-        "gesetzesradar": fr.gesetzesradar(roh["bgbl"], fr_cfg["stichwoerter"]),
+        "gesetzesradar": fr.gesetzesradar(roh["bgbl"], fr_cfg["stichwoerter"], heute),
         "radar": radar_out,
         "mindestlohn": kb["mindestlohn"],
     }

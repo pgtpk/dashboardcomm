@@ -26,14 +26,15 @@ def monate(von: str, bis: str) -> list[str]:
     return out
 
 
-def _ffill(werte: dict, liste: list[str], bis_letzte: bool = True) -> dict:
-    """Lücken vorwärts füllen, aber nicht über die letzte Beobachtung hinaus."""
+def _ffill(werte: dict, liste: list[str], max_luecke: int = 3) -> dict:
+    """Lücken vorwärts füllen, höchstens max_luecke Monate über die letzte Beobachtung hinaus."""
     out, last = {}, None
     ende = max(werte) if werte else None
+    grenze = ym_plus(ende, max_luecke) if ende else None
     for m in liste:
         if m in werte:
             last = werte[m]
-        if last is not None and (not bis_letzte or (ende and m <= ende)):
+        if last is not None and m <= grenze:
             out[m] = last
     return out
 

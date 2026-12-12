@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bäckerei-Monitor Nord · Kosten, Fristen, Standorte</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="viz-root">
+  <div class="seite">
+    <header class="kopfzeile">
+      <span class="marke">Bäckerei-Monitor Nord <span class="trenner">|</span> Hamburg · Bremen · Niedersachsen · Schleswig-Holstein · Mecklenburg-Vorpommern</span>
+      <span class="stand" id="stand"></span>
+    </header>
+    <div id="banner"></div>
+
+    <section class="summary" aria-labelledby="headline">
+      <p class="kicker">Lagebild</p>
+      <h1 id="headline" class="headline"></h1>
+      <div class="summary-raster">
+        <div>
+          <h2 class="block-titel">Kernbotschaften</h2>
+          <ol class="botschaften" id="botschaften"></ol>
+        </div>
+        <aside class="handlung">
+          <h2 class="block-titel">Nächste Fristen</h2>
+          <div id="fristen-kurz"></div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="detail-kopf">
+      <h2 class="abschnitt">Kosten und Preisbedarf</h2>
+      <div class="typen">
+        <div class="umschalter" id="typen" role="group" aria-label="Betriebstyp"></div>
+      </div>
+    </div>
+
+    <figure class="exhibit">
+      <figcaption><span class="nr"></span><h2 class="aussage" id="kosten-titel"></h2>
+        <p class="unter" id="kosten-unter"></p></figcaption>
+      <div class="tabelle-wrap"><table class="matrix" id="kosten"></table></div>
+      <p class="fussnote">Beitrag = Kostenanteil × Preisveränderung, umgerechnet in Prozentpunkte Preisbedarf. Anteile sind Annahmen je Betriebstyp (siehe Anhang). Ampel nach Veränderung zum Vorjahr: unter 2 % · ab 2 % · ab 5 % · ab 10 %.</p>
+    </figure>
+
+    <figure class="exhibit">
+      <figcaption><span class="nr"></span><h2 class="aussage" id="rechner-titel"></h2>
+        <p class="unter" id="rechner-unter"></p></figcaption>
+      <div class="steuer" style="justify-content:flex-start;gap:20px;flex-wrap:wrap">
+        <label class="eingabe">Ihr Brötchenpreis <input id="in-broetchen" type="number" step="0.01" min="0.1" inputmode="decimal"> €</label>
+        <label class="eingabe">Ihr Brotpreis <input id="in-brot" type="number" step="0.1" min="1" inputmode="decimal"> €/kg</label>
+      </div>
+      <div class="kennzahlen" id="rechner"></div>
+      <p class="fussnote" id="rechner-fuss"></p>
+    </figure>
+
+    <figure class="exhibit">
+      <figcaption><span class="nr"></span><h2 class="aussage" id="verlauf-titel"></h2>
+        <p class="unter">Preisbedarf der Betriebe und Verbraucherpreise für Brot, Veränderung gegenüber Januar 2021 in %</p></figcaption>
+      <div class="chart-box"><canvas id="verlauf-chart" role="img" aria-label="Preisbedarf und Brotpreise seit 2021"></canvas></div>
+      <p class="fussnote" id="verlauf-fuss"></p>
+    </figure>
+
+    <figure class="exhibit">
+      <figcaption><span class="nr"></span><h2 class="aussage" id="frueh-titel"></h2>
+        <p class="unter">Großhandels- und Erzeugerpreise der wichtigsten Rohstoffe, Wochen- bzw. Monatswerte der letzten drei Jahre</p></figcaption>
+      <div class="mini-raster" id="frueh"></div>
+      <p class="fussnote">Quelle: Europäische Kommission, Agri-food Data Portal (Deutschland; Zucker: EU-Durchschnitt).</p>
+    </figure>
+
+    <h2 class="abschnitt">Fristen und Gesetze</h2>
+    <div class="zwei">
+      <figure class="exhibit">
+        <figcaption><span class="nr"></span><h2 class="aussage" id="fristen-titel"></h2>
+          <p class="unter">Geprüfte Termine mit Bedeutung für Bäckereien</p></figcaption>
+        <div id="fristen"></div>
+      </figure>
+      <figure class="exhibit">
+        <figcaption><span class="nr"></span><h2 class="aussage" id="radar-gesetz-titel"></h2>
+          <p class="unter">Neue Verkündungen im Bundesgesetzblatt mit Bezug zu Bäckereien (Stichwortfilter)</p></figcaption>
+        <ul class="liste-klein" id="gesetze"></ul>
+        <p class="fussnote">Quelle: recht.bund.de (RSS). Treffer sind Hinweise, keine rechtliche Bewertung.</p>
+      </figure>
+    </div>
+
+    <h2 class="abschnitt">Standorte</h2>
+    <figure class="exhibit">
+      <figcaption><span class="nr"></span><h2 class="aussage" id="standort-titel"></h2>
+        <p class="unter">Bäckereien in OpenStreetMap · dunkel: Filialen der größten Ketten · hell: übrige</p></figcaption>
+      <div class="zwei">
+        <div><div id="karte" class="radar-karte" role="img" aria-label="Karte der Bäckereien in Norddeutschland"></div></div>
+        <div>
+          <div class="tabelle-wrap"><table class="matrix" id="laender"></table></div>
+          <h3 class="block-titel" style="margin-top:22px">Größte Filialisten</h3>
+          <div class="tabelle-wrap"><table class="matrix" id="ketten"></table></div>
+        </div>
+      </div>
+      <div id="veraenderungen"></div>
+      <p class="fussnote">Quelle: © OpenStreetMap-Mitwirkende, ODbL. Veränderungen können auch Kartierungsänderungen sein und sind vor Ort zu prüfen. Discounter: Aldi, Lidl, Netto, Penny, Norma, Kaufland.</p>
+    </figure>
+
+    <h2 class="abschnitt">Anhang</h2>
+    <div class="zwei anhang">
+      <div>
+        <h3 class="block-titel">Methodik</h3>
+        <p>Preisbedarf = Preiserhöhung, die eine Bäckerei braucht, um ihre Marge in Prozent vom Umsatz zu halten. Er ergibt sich aus den Kostenanteilen der Muster-GuV und der Preisentwicklung je Kostenblock. Der Ausblick friert alle Preise auf dem letzten Stand ein und rechnet nur bekannte Änderungen (Mindestlohn, Tarifannahme) bis Januar fort.</p>
+        <p>Kostenanteile, Brötchen- und Brotpreise sind Annahmen und werden mit Pilotbetrieben kalibriert. Alle Aussagen sind Arbeitsgrundlagen, keine Steuer- oder Rechtsberatung.</p>
+        <h3 class="block-titel">Muster-GuV (Anteil am Umsatz)</h3>
+        <div class="tabelle-wrap"><table class="matrix" id="guv"></table></div>
+      </div>
+      <div>
+        <h3 class="block-titel">Datenquellen und Status</h3>
+        <ul class="quellen" id="quellen"></ul>
+        <p class="fussnote">Eurostat und Europäische Kommission: Weiterverwendung mit Quellenangabe. OpenStreetMap: ODbL. Bundesgesetzblatt: recht.bund.de.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns@3.0.0/dist/chartjs-adapter-date-fns.bundle.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

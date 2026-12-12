@@ -16,6 +16,7 @@ import time
 import xml.etree.ElementTree as ET
 from collections import defaultdict
 from datetime import date, datetime
+from email.utils import parsedate_to_datetime
 
 import requests
 
@@ -59,7 +60,7 @@ EUROSTAT_REIHEN = {
     "ppi_strom":          {"ds": "sts_inpp_m", "filter": {"nace_r2": "D351"}, "name": "Erzeugerpreise Elektrizität"},
     "ppi_gas":            {"ds": "sts_inpp_m", "filter": {"nace_r2": "D352"}, "name": "Erzeugerpreise Gasversorgung"},
     "ppi_kraftstoff":     {"ds": "sts_inpp_m", "filter": {"nace_r2": "C192"}, "name": "Erzeugerpreise Mineralölerzeugnisse"},
-    "vpi_brot":           {"ds": "prc_fpmt_m", "filter": {}, "muss": [r"\bbread\b"], "stufe": r"HICP|consumer",
+    "vpi_brot":           {"ds": "prc_fpmt_m", "filter": {}, "muss": [r"bread|CP01113"], "stufe": r"HICP|consumer|CP0\d",
                            "name": "Verbraucherpreise Brot (HVPI)"},
 }
 
@@ -143,7 +144,13 @@ def fetch_eurostat(reihe_id: str, seit: str = "2018-01") -> dict:
         reihen = [r for r in parse_jsonstat(js) if not nace or nace in r["codes"].values()]
     best = max(reihen, key=lambda r: _punkte(r, spec), default=None)
     if not best or _punkte(best, spec) < 0:
-        raise RuntimeError(f"Eurostat {spec['ds']}: keine passende Reihe ({len(reihen)} geprüft)")
+        dims = defaultdict(set)
+        for r in reihen:
+            for d, c in r["codes"].items():
+                dims[d].add(f"{c}={r['labels'][d][:40]}")
+        probe = "; ".join(f"{d}: " + ", ".join(sorted(v)[:8]) for d, v in dims.items())
+        treffer = sorted({l for r in reihen for l in r["labels"].values() if re.search(r"read|bak", l, re.I)})[:6]
+        raise RuntimeError(f"Eurostat {spec['ds']}: keine passende Reihe ({len(reihen)} geprüft) · {probe} · Treffer: {treffer}")
     return {"id": reihe_id, "name": spec["name"], "quelle": f"Eurostat {spec['ds']}",
             "auswahl": best["labels"], "monat": best["werte"]}
 
@@ -188,6 +195,15 @@ def _datum(s: str) -> date | None:
     return None
 
 
+def einheit(u: str) -> str:
+    x = str(u or "").upper().replace(" ", "")
+    if "100KG" in x:
+        return "€/100 kg"
+    if x in ("TONNES", "TONNE", "T", "€/T") or "TONN" in x:
+        return "€/t"
+    return u or ""
+
+
 def _wochen_zu_monat(punkte: list[tuple[date, float]]) -> dict:
     m = defaultdict(list)
     for d, v in punkte:
@@ -204,14 +220,18 @@ def _gruppieren(rows: list[dict], felder: list[str], bevorzugt: str | None = Non
     if not gruppen:
         raise RuntimeError("keine Preise")
 
+    neueste = max(max(d for d, _, _ in v) for v in gruppen.values())
+
     def score(k):
         s = len(gruppen[k])
+        if (neueste - max(d for d, _, _ in gruppen[k])).days > 120:
+            s -= 50_000
         if bevorzugt and any(re.search(bevorzugt, x, re.I) for x in k):
             s += 10_000
         return s
     best = max(gruppen, key=score)
     pts = sorted(gruppen[best])
-    return {"auswahl": dict(zip(felder, best)), "einheit": pts[-1][2]}, [(d, p) for d, p, _ in pts]
+    return {"auswahl": dict(zip(felder, best)), "einheit": einheit(pts[-1][2])}, [(d, p) for d, p, _ in pts]
 
 
 def fetch_getreide(art: str, seit: date) -> dict:
@@ -260,7 +280,7 @@ def fetch_zucker(seit: date) -> dict:
     if not pts:
         raise RuntimeError("keine Zuckerpreise")
     return {"id": "zucker", "name": "Weißzucker (EU-Durchschnitt)", "quelle": "EU Agri-food Data Portal",
-            "einheit": rows[-1].get("unit", "€/t") if rows else "€/t",
+            "einheit": einheit(rows[-1].get("unit", "€/t")) if rows else "€/t",
             "monat": {k: round(sum(v) / len(v), 2) for k, v in sorted(pts.items())}}
 
 
@@ -319,6 +339,10 @@ def fetch_bgbl() -> list[dict]:
     out = []
     for item in root.iter("item"):
         f = {c.tag.split("}")[-1].lower(): (c.text or "").strip() for c in item}
-        out.append({"titel": f.get("title", ""), "link": f.get("link", ""), "datum": f.get("pubdate", ""),
+        try:
+            d = parsedate_to_datetime(f.get("pubdate", "")).date().isoformat()
+        except (TypeError, ValueError):
+            d = ""
+        out.append({"titel": f.get("title", ""), "link": f.get("link", ""), "datum": d,
                     "text": re.sub(r"<[^>]+>", " ", f.get("description", ""))[:400]})
     return out

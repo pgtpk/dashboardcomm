@@ -27,6 +27,7 @@ fristen:
     quelle: {name: "Zentralverband des Deutschen Handwerks", url: "https://www.zdh.de/ueber-uns/fachbereich-steuern-und-finanzen/elektronische-rechnung/"}
 
 # Stichwörter für den Gesetzesradar (Bundesgesetzblatt)
-stichwoerter: [Mindestlohn, Lebensmittel, Backwaren, Bäcker, Handwerk, Ladenschluss, Ladenöffnung, Umsatzsteuer,
-               Mehrweg, Verpackung, Kassen, Rechnung, Arbeitszeit, Geringfügig, Minijob, Energie, Strompreis, Gaspreis,
-               Netzentgelt, Entwaldung, Lieferkette, Hygiene, Allergen, Acrylamid, Tarif]
+stichwoerter: [Mindestlohn, Lebensmittel, Backwaren, Bäcker, Lebensmittelhandwerk, Ladenschluss, Ladenöffnung,
+               Umsatzsteuer, Mehrweg, Verpackung, Kassensicherung, E-Rechnung, Rechnungsstellung, Arbeitszeit,
+               Geringfügig, Minijob, Stromsteuer, Energiesteuer, Strompreis, Gaspreis, Netzentgelt, Entwaldung,
+               Lieferkette, Lebensmittelhygiene, Allergen, Acrylamid, Tarifvertrag, Tariftreue]

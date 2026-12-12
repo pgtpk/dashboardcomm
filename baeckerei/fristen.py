@@ -15,10 +15,16 @@ def kalender(fristen: list[dict], heute: date, horizont_tage: int = 550) -> list
     return sorted(out, key=lambda f: f["datum"])
 
 
-def gesetzesradar(eintraege: list[dict], stichwoerter: list[str]) -> list[dict]:
-    rx = re.compile("|".join(re.escape(s) for s in stichwoerter), re.I)
+def gesetzesradar(eintraege: list[dict], stichwoerter: list[str], heute: date | None = None, tage: int = 120) -> list[dict]:
+    rx = re.compile(r"\b(" + "|".join(re.escape(s) for s in stichwoerter) + r")", re.I)
     treffer = []
     for e in eintraege:
+        if heute and e.get("datum"):
+            try:
+                if (heute - date.fromisoformat(e["datum"])).days > tage:
+                    continue
+            except ValueError:
+                pass
         m = rx.findall(f"{e['titel']} {e['text']}")
         if m:
             treffer.append({**e, "stichwoerter": sorted({x.capitalize() for x in m})})
