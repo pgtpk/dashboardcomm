@@ -27,7 +27,7 @@ def erstelle(lage: dict) -> dict:
     # Headline
     teile = []
     if luecke is not None and luecke >= 1:
-        teile.append(f"Die Kosten laufen den Brotpreisen davon ({de(vj['prozent'], plus=True)} % Kosten, "
+        teile.append(f"Die Kosten steigen schneller als die Brotpreise ({de(vj['prozent'], plus=True)} % Kosten, "
                      f"{de(vpi, plus=True)} % Brotpreise)")
     elif luecke is not None and luecke <= -1:
         teile.append(f"Die Brotpreise sind stärker gestiegen als die Kosten ({de(vpi, plus=True)} % gegenüber "
@@ -58,6 +58,15 @@ def erstelle(lage: dict) -> dict:
                           f"{'teurer' if vpi >= 0 else 'billiger'} geworden (Verbraucherpreise Deutschland). "
                           + (f"Es bleibt eine Lücke von {de(luecke)} Prozentpunkten, die Betriebe aus der Marge tragen."
                              if luecke and luecke > 0.3 else "Die Preise decken die Kostensteigerung.")})
+    seit = f["verlauf"][-1]["preisbedarf"] if f.get("verlauf") else None
+    br = lage["brotpreis"].get("relativ_basis") or {}
+    br_jetzt = br.get(lage["stand"])
+    if seit is not None and br_jetzt is not None:
+        polster = br_jetzt - seit
+        b.append({"text": f"**Seit Januar 2021:** Kostendruck {de(seit, plus=True)} %, Brotpreise {de(br_jetzt, plus=True)} %. "
+                          + (f"Rechnerisch liegen die Preise {de(polster)} Prozentpunkte über dem Kostenanstieg der Muster-GuV – ein Polster, das die aktuelle Lücke noch trägt."
+                             if polster > 1 else f"Rechnerisch liegen die Preise {de(-polster)} Prozentpunkte unter dem Kostenanstieg der Muster-GuV – die Marge ist dauerhaft geschrumpft."
+                             if polster < -1 else "Preise und Kosten sind seitdem etwa gleich stark gestiegen.")})
     if aus:
         betroffen = max(lage["typen"], key=lambda t: t["ausblick"]["prozent"] if t["ausblick"] else 0)
         b.append({"text": f"**{monat_text(aus['ziel'])}:** Mindestlohn und Tarife erhöhen den Preisbedarf um "

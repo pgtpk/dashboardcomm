@@ -114,7 +114,7 @@ function renderRechner() {
     <div><span class="lbl">Preisbedarf zum Vorjahr</span><span class="wert">${pct(vj.prozent)}</span></div>
     <div><span class="lbl">Je Brötchen</span><span class="wert">+${zahl(cB, 1)} Cent</span></div>
     <div><span class="lbl">Je kg Brot</span><span class="wert">+${zahl(cK, 0)} Cent</span></div>
-    <div><span class="lbl">Brotpreise Verbraucher</span><span class="wert">${pct(vpi)}</span>${luecke != null ? `<span class="klein">${luecke > 0.3 ? `Lücke ${zahl(luecke, 1)} Pp.` : "Kosten gedeckt"}</span>` : ""}</div>
+    <div><span class="lbl">Brot & Backwaren (Verbraucher)</span><span class="wert">${pct(vpi)}</span>${luecke != null ? `<span class="klein">${luecke > 0.3 ? `Lücke ${zahl(luecke, 1)} Pp.` : "Kosten gedeckt"}</span>` : ""}</div>
     <div><span class="lbl">Ab ${aus ? mText(aus.ziel) : "–"} zusätzlich</span><span class="wert">${aus ? `${pct(aus.prozent)} · ${zahl(aB, 1)} Ct` : "–"}</span></div>`;
   $("rechner-fuss").textContent = `Grundlage: Muster-GuV „${t.name}“, Kostenentwicklung ${mText(vj.basis)} bis ${mText(vj.ziel)}. `
     + `Ausblick: Preise eingefroren, nur Mindestlohn (gesetzlich festgelegt) und Tarifannahme fortgeschrieben. `
@@ -169,7 +169,7 @@ function renderVerlauf() {
     + `Markiert: erster Monat über +5 % gegenüber Januar 2021.`;
   const ds = [
     { label: `Preisbedarf ${t.name}`, data: t.verlauf.map((p) => ({ x: p.monat + "-01", y: p.preisbedarf })), borderColor: css("--series-1"), backgroundColor: css("--series-1") },
-    { label: "Brotpreise Verbraucher", data: Object.entries(br).sort().map(([m, v]) => ({ x: m + "-01", y: v })), borderColor: css("--series-2"), backgroundColor: css("--series-2") },
+    { label: "Brot & Backwaren (Verbraucherpreise)", data: Object.entries(br).filter(([m]) => m >= (S.lage.backtest.basis || "2021-01")).sort().map(([m, v]) => ({ x: m + "-01", y: v })), borderColor: css("--series-2"), backgroundColor: css("--series-2") },
   ].map((d) => ({ ...d, borderWidth: 2, pointRadius: 0, pointHoverRadius: 5, pointHitRadius: 8, tension: 0.2 }));
   chart("verlauf-chart", {
     type: "line", data: { datasets: ds },
@@ -270,7 +270,7 @@ function renderAnhang() {
     ${B.map((b) => `<tr><td>${esc(b.name)}</td>${T.map((t) => `<td class="num">${zahl(t.anteile[b.id], 1)} %</td>`).join("")}</tr>`).join("")}
     <tr><td><strong>Marge</strong></td>${T.map((t) => `<td class="num"><strong>${zahl(100 - Object.values(t.anteile).reduce((a, b) => a + b, 0), 1)} %</strong></td>`).join("")}</tr>
     <tr><td>Brötchenpreis (Annahme)</td>${T.map((t) => `<td class="num">${zahl(t.broetchen_preis_eur, 2)} €</td>`).join("")}</tr></tbody>`;
-  $("quellen").innerHTML = S.lage.quellen_status.map((q) => `<li><span aria-label="${q.ok ? "verfügbar" : "Fehler"}">${q.ok ? "✓" : "✕"}</span><span>${esc(q.name)}</span><span class="klein">${esc(q.hinweis)}</span></li>`).join("");
+  $("quellen").innerHTML = S.lage.quellen_status.map((q) => `<li><span aria-label="${q.ok ? "verfügbar" : "Fehler"}">${q.ok ? "✓" : "✕"}</span><span>${esc(q.name)}</span><span class="klein">${esc(q.hinweis.length > 140 ? q.hinweis.slice(0, 137) + "…" : q.hinweis)}</span></li>`).join("");
 }
 
 function nummerieren() {
