@@ -1,0 +1,51 @@
+# Kostenblöcke und die öffentlichen Indikatoren, die ihre Preisentwicklung abbilden.
+# typ: eurostat | agrifood | mindestlohn | annahme
+bloecke:
+  mehl:
+    name: Mehl
+    indikator: {typ: eurostat, reihe: ppi_mehl}
+    fruehindikator: [weizen, roggen]
+  butter_fette:
+    name: Butter & Fette
+    indikator: {typ: agrifood, reihe: butter}
+  zucker:
+    name: Zucker
+    indikator: {typ: agrifood, reihe: zucker}
+  eier:
+    name: Eier
+    indikator: {typ: agrifood, reihe: eier}
+  sonstige_rohstoffe:
+    name: Sonstige Rohstoffe
+    indikator: {typ: eurostat, reihe: ppi_nahrungsmittel}
+  personal_mindestlohn:
+    name: Personal (Mindestlohn)
+    indikator: {typ: mindestlohn}
+  personal_tarif:
+    name: Personal (Tarif)
+    indikator: {typ: annahme, prozent_pro_jahr: 3.5}
+  strom:
+    name: Strom
+    indikator: {typ: eurostat, reihe: ppi_strom}
+  gas:
+    name: Gas
+    indikator: {typ: eurostat, reihe: ppi_gas}
+  kraftstoff:
+    name: Kraftstoff
+    indikator: {typ: eurostat, reihe: ppi_kraftstoff}
+  sonstiges:
+    name: Miete & Sonstiges
+    indikator: {typ: annahme, prozent_pro_jahr: 2.0}
+
+# Gesetzlicher Mindestlohn in Euro je Stunde (Geltung ab Monat)
+mindestlohn:
+  - {ab: "2019-01", eur: 9.19}
+  - {ab: "2020-01", eur: 9.35}
+  - {ab: "2021-01", eur: 9.50}
+  - {ab: "2021-07", eur: 9.60}
+  - {ab: "2022-01", eur: 9.82}
+  - {ab: "2022-07", eur: 10.45}
+  - {ab: "2022-10", eur: 12.00}
+  - {ab: "2024-01", eur: 12.41}
+  - {ab: "2025-01", eur: 12.82}
+  - {ab: "2026-01", eur: 13.90}
+  - {ab: "2027-01", eur: 14.60}

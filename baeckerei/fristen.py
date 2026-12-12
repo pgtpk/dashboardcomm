@@ -1,0 +1,25 @@
+"""Fristenkalender (kuratiert) und Gesetzesradar (Bundesgesetzblatt, Stichwortfilter)."""
+from __future__ import annotations
+
+import re
+from datetime import date
+
+
+def kalender(fristen: list[dict], heute: date, horizont_tage: int = 550) -> list[dict]:
+    out = []
+    for f in fristen:
+        d = date.fromisoformat(f["datum"])
+        tage = (d - heute).days
+        if -30 <= tage <= horizont_tage:
+            out.append({**f, "tage": tage, "status": "läuft" if tage < 0 else "bald" if tage <= 45 else "geplant"})
+    return sorted(out, key=lambda f: f["datum"])
+
+
+def gesetzesradar(eintraege: list[dict], stichwoerter: list[str]) -> list[dict]:
+    rx = re.compile("|".join(re.escape(s) for s in stichwoerter), re.I)
+    treffer = []
+    for e in eintraege:
+        m = rx.findall(f"{e['titel']} {e['text']}")
+        if m:
+            treffer.append({**e, "stichwoerter": sorted({x.capitalize() for x in m})})
+    return treffer

@@ -1,0 +1,32 @@
+# Fristenkalender – nur geprüfte Termine mit Quelle. Neue Einträge immer mit Link.
+fristen:
+  - datum: "2026-12-30"
+    thema: EU-Entwaldungsverordnung (EUDR) – große und mittlere Unternehmen
+    betrifft: Lieferanten von Kakao, Palmöl, Soja, Kaffee
+    bedeutung: "Bäckereien geben in der Regel keine eigene Sorgfaltserklärung ab (nur Erstinverkehrbringer). Mit Nachweisanfragen und Aufschlägen der Lieferanten rechnen."
+    quelle: {name: "EU Access2Markets", url: "https://trade.ec.europa.eu/access-to-markets/de/news/verzoegerung-bis-dezember-2026-und-weitere-entwicklungen-bei-der-umsetzung-der-eudr-verordnung"}
+  - datum: "2027-01-01"
+    thema: Mindestlohn steigt auf 14,60 Euro, Minijob-Grenze auf 633 Euro
+    betrifft: alle Betriebe, besonders Verkauf und Aushilfen
+    bedeutung: "+5,0 % für alle Stunden auf Mindestlohnniveau; Lohnabstand zu Tarifgruppen prüfen."
+    quelle: {name: "Bundesregierung", url: "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010"}
+  - datum: "2027-01-01"
+    thema: E-Rechnung – Ausstellungspflicht ab 800.000 Euro Vorjahresumsatz
+    betrifft: Bäckereien mit Geschäftskunden (Gastronomie, Kantinen, Hotels)
+    bedeutung: "Inländische B2B-Rechnungen nur noch elektronisch; Kassensystem und Warenwirtschaft prüfen. Das Handwerk fordert eine Verschiebung – Stand beobachten."
+    quelle: {name: "Zentralverband des Deutschen Handwerks", url: "https://www.zdh.de/ueber-uns/fachbereich-steuern-und-finanzen/elektronische-rechnung/"}
+  - datum: "2027-06-30"
+    thema: EUDR – Kleinst- und Kleinunternehmen
+    betrifft: kleine Betriebe, die regulierte Erzeugnisse selbst importieren
+    bedeutung: "Nur relevant bei Eigenimport (z. B. Kakao, Kaffee direkt aus Drittland)."
+    quelle: {name: "EU Access2Markets", url: "https://trade.ec.europa.eu/access-to-markets/de/news/verzoegerung-bis-dezember-2026-und-weitere-entwicklungen-bei-der-umsetzung-der-eudr-verordnung"}
+  - datum: "2028-01-01"
+    thema: E-Rechnung – Ausstellungspflicht für alle B2B-Umsätze
+    betrifft: alle Bäckereien mit Geschäftskunden
+    bedeutung: "Übergangsregel für kleinere Betriebe endet."
+    quelle: {name: "Zentralverband des Deutschen Handwerks", url: "https://www.zdh.de/ueber-uns/fachbereich-steuern-und-finanzen/elektronische-rechnung/"}
+
+# Stichwörter für den Gesetzesradar (Bundesgesetzblatt)
+stichwoerter: [Mindestlohn, Lebensmittel, Backwaren, Bäcker, Handwerk, Ladenschluss, Ladenöffnung, Umsatzsteuer,
+               Mehrweg, Verpackung, Kassen, Rechnung, Arbeitszeit, Geringfügig, Minijob, Energie, Strompreis, Gaspreis,
+               Netzentgelt, Entwaldung, Lieferkette, Hygiene, Allergen, Acrylamid, Tarif]

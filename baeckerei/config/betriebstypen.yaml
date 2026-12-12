@@ -1,0 +1,64 @@
+# Muster-GuV je Betriebstyp – Anteile am Umsatz in Prozent.
+# ANNAHMEN als Startwerte (Größenordnungen aus Branchenvergleichen), mit
+# Pilotbetrieben zu kalibrieren. Die Differenz zu 100 ist die Marge vor Steuern.
+#
+# Jeder Kostenblock verweist auf einen Indikator (siehe indikatoren in
+# kostenbloecke.yaml). Personal ist zweigeteilt: Stunden auf Mindestlohnniveau
+# (Verkauf, Minijobs) und tarifliche Stunden darüber.
+typen:
+  - id: filialist
+    name: Filialbäckerei
+    beschreibung: "10–30 Filialen, eigene Backstube, Belieferung per Lkw"
+    umsatz_mio: 6.0
+    broetchen_preis_eur: 0.55
+    brot_preis_eur_kg: 6.80
+    anteile:
+      mehl: 8.0
+      butter_fette: 4.5
+      zucker: 1.5
+      eier: 1.0
+      sonstige_rohstoffe: 9.0
+      personal_mindestlohn: 15.0
+      personal_tarif: 29.0
+      strom: 3.0
+      gas: 2.0
+      kraftstoff: 2.0
+      sonstiges: 19.0
+
+  - id: landbaeckerei
+    name: Landbäckerei
+    beschreibung: "1–3 Verkaufsstellen, Inhaberbetrieb"
+    umsatz_mio: 0.9
+    broetchen_preis_eur: 0.50
+    brot_preis_eur_kg: 6.20
+    anteile:
+      mehl: 10.0
+      butter_fette: 5.0
+      zucker: 1.5
+      eier: 1.0
+      sonstige_rohstoffe: 10.0
+      personal_mindestlohn: 12.0
+      personal_tarif: 30.0
+      strom: 3.5
+      gas: 2.5
+      kraftstoff: 1.0
+      sonstiges: 18.0
+
+  - id: kuestencafe
+    name: Café-Bäckerei an der Küste
+    beschreibung: "Saisongeschäft, Café-Anteil hoch, viele Aushilfen"
+    umsatz_mio: 1.8
+    broetchen_preis_eur: 0.60
+    brot_preis_eur_kg: 7.20
+    anteile:
+      mehl: 6.0
+      butter_fette: 6.0
+      zucker: 2.5
+      eier: 1.5
+      sonstige_rohstoffe: 11.0
+      personal_mindestlohn: 22.0
+      personal_tarif: 24.0
+      strom: 3.0
+      gas: 2.0
+      kraftstoff: 1.0
+      sonstiges: 17.0
