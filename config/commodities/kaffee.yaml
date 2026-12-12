@@ -156,7 +156,7 @@ markt:
   referenz: arabica
   reihen:
     - {id: arabica, name: "Arabica", einheit: "US-Cent/lb", fred: PCOFFOTMUSDM, yahoo: "KC=F", quelle_tag: "ICE Coffee C (KC), Tagesschluss (inoffizielle Yahoo-Schnittstelle)", quelle_monat: "IMF Primary Commodity Prices via FRED"}
-    - {id: robusta, name: "Robusta", einheit: "US-Cent/lb", fred: PCOFFROBUSDM, yahoo: "RC=F", quelle_tag: "ICE Robusta (RC), Tagesschluss (inoffizielle Yahoo-Schnittstelle)", quelle_monat: "IMF Primary Commodity Prices via FRED"}
+    - {id: robusta, name: "Robusta", einheit: "US-Cent/lb", fred: PCOFFROBUSDM, quelle_monat: "IMF Primary Commodity Prices via FRED"}
   waehrungen: [USD, BRL]
   eingepreist_ab_pct_20t: 8
 

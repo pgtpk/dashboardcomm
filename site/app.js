@@ -347,7 +347,7 @@ function renderLernschleife() {
     + (kontrolle ? (kontrolle.ampel >= 2 ? "; Kontrollfall mit Fehlalarm" : "; kein Fehlalarm im Kontrollfall") : "");
   $("backtest").innerHTML = `<table class="matrix"><thead><tr><th>Ereignis</th><th>Signal</th><th class="num">+3 M</th><th class="num">+6 M</th><th class="num">+12 M</th></tr></thead><tbody>
     ${bt.faelle.map((f) => { const v = f.preis.veraenderung || {};
-      return `<tr><td><strong>${esc(f.titel)}</strong><br><span class="klein">Stichtag ${datum(f.stichtag)} · ${f.signale.length} Signale</span></td><td>${status(f.ampel)}</td>
+      return `<tr><td><strong>${esc(f.titel)}</strong><br><span class="klein">Stichtag ${datum(f.stichtag)} · ${f.signale.length} Signale${(f.messungen || []).length ? " · gemessen: " + f.messungen.filter((m) => m.wert != null).slice(0, 3).map((m) => `${esc(m.region)} ${zahl(m.wert, m.einheit === "°C" ? 1 : 0)} ${esc(m.einheit)}`).join(", ") : ""}</span></td><td>${status(f.ampel)}</td>
       <td class="num">${pct(v["3"])}</td><td class="num">${pct(v["6"])}</td><td class="num">${pct(v["12"])}</td></tr>`; }).join("")}
     </tbody></table><p class="fussnote">Nur Messdaten bis zum Stichtag, ohne Prognose. Preisveränderung des IMF-Monatsmittels gegenüber dem Vormonat des Stichtags.</p>`;
 }

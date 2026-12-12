@@ -11,6 +11,7 @@ der Stichtagsmonat das Ereignis bereits enthält."""
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import sys
 from datetime import date, timedelta
@@ -81,17 +82,31 @@ def rechne_fall(fall: dict, karte: dict, klima: dict, monatspreise: list) -> dic
         "signale": [{k: s[k] for k in ("regel_name", "region_name", "wert", "einheit", "stufe")} for s in bew["signale"]],
         "hypothese": {k: hyp[k] for k in ("titel", "kernaussage", "ausmass", "konfidenz")} if hyp else None,
         "preis": preisverlauf(monatspreise, stichtag),
+        "messungen": sorted(
+            [{"region": r["name"], "gewicht": r["gewicht"], "regel": m["name"], "wert": m["wert"], "einheit": m["einheit"], "stufe": m["stufe"]}
+             for r in karte["regionen"] for m in bew["regionen"][r["id"]].get("messungen", [])],
+            key=lambda m: -m["gewicht"]),
         "abdeckung": f"{len(wetter)}/{len(karte['regionen'])}",
     }
+
+
+def konfig_hash() -> str:
+    h = hashlib.sha256()
+    for p in sorted((config.CONFIG_DIR / "commodities").glob("*.yaml")):
+        h.update(p.read_bytes())
+    h.update(json.dumps(FAELLE, sort_keys=True).encode())
+    return h.hexdigest()[:16]
 
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--wenn-fehlt", action="store_true")
     args = ap.parse_args(argv)
-    if args.wenn_fehlt and PFAD.exists() and not json.loads(PFAD.read_text()).get("demo"):
-        print("Backtest liegt vor – übersprungen.")
-        return 0
+    if args.wenn_fehlt and PFAD.exists():
+        alt = json.loads(PFAD.read_text())
+        if not alt.get("demo") and alt.get("konfig_hash") == konfig_hash():
+            print("Backtest aktuell (Regeln unverändert) – übersprungen.")
+            return 0
     klima_pfad = config.DATA_DIR / "klimanormale.json"
     if not klima_pfad.exists():
         print("Klimanormale fehlen – zuerst python -m pipeline.climatology", file=sys.stderr)
@@ -113,7 +128,7 @@ def main(argv=None) -> int:
         ergebnisse.append(erg)
         print(f"{fall['titel']}: {erg['ampel_label']}, Preis Δ {erg['preis']['veraenderung']}")
     PFAD.parent.mkdir(parents=True, exist_ok=True)
-    PFAD.write_text(json.dumps({"demo": False, "faelle": ergebnisse}, ensure_ascii=False, indent=1))
+    PFAD.write_text(json.dumps({"demo": False, "konfig_hash": konfig_hash(), "faelle": ergebnisse}, ensure_ascii=False, indent=1))
     return 0
 
 
