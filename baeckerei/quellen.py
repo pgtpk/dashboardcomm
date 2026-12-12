@@ -62,8 +62,8 @@ EUROSTAT_REIHEN = {
     "ppi_kraftstoff":     {"ds": "sts_inpp_m", "filter": {"nace_r2": "C192"}, "name": "Erzeugerpreise Mineralölerzeugnisse"},
     "vpi_brot":           {"ds": "prc_fpmt_m", "filter": {}, "muss": [r"bread|CP01113"], "dim_muss": {"indx": r"consumer|HICP"},
                            "name": "Verbraucherpreise Brot (HVPI)",
-                           "alternativen": [("prc_hicp_minr", {"coicop18": "CP011131", "unit": "I25"}),
-                                            ("prc_hicp_minr", {"coicop18": "CP011131"}),
+                           "alternativen": [("prc_hicp_minr", {"coicop18": "CP01113", "unit": "I25"}),
+                                            ("prc_hicp_minr", {"coicop18": "CP011131", "unit": "I25"}),
                                             ("prc_hicp_midx", {"coicop": "CP01113", "unit": "I15"})]},
 }
 
