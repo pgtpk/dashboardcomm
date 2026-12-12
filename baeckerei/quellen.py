@@ -61,7 +61,9 @@ EUROSTAT_REIHEN = {
     "ppi_gas":            {"ds": "sts_inpp_m", "filter": {"nace_r2": "D352"}, "name": "Erzeugerpreise Gasversorgung"},
     "ppi_kraftstoff":     {"ds": "sts_inpp_m", "filter": {"nace_r2": "C192"}, "name": "Erzeugerpreise Mineralölerzeugnisse"},
     "vpi_brot":           {"ds": "prc_fpmt_m", "filter": {}, "muss": [r"bread|CP01113"], "dim_muss": {"indx": r"consumer|HICP"},
-                           "name": "Verbraucherpreise Brot (HVPI)"},
+                           "name": "Verbraucherpreise Brot (HVPI)",
+                           "alternativen": [("prc_hicp_minr", {"coicop18": "CP011131"}), ("prc_hicp_midx", {"coicop18": "CP011131"}),
+                                            ("prc_hicp_midx", {"coicop": "CP01113"})]},
 }
 
 
@@ -130,30 +132,61 @@ def _punkte(r: dict, spec: dict) -> float:
     return p
 
 
+def _reihen_holen(ds: str, flt: dict, seit: str) -> list[dict]:
+    params = {"format": "JSON", "lang": "EN", "geo": "DE", "sinceTimePeriod": seit, **flt}
+    try:
+        return parse_jsonstat(_get(EUROSTAT + ds, params).json())
+    except Exception:
+        if not flt:
+            raise
+        js = _get(EUROSTAT + ds, {"format": "JSON", "lang": "EN", "geo": "DE", "sinceTimePeriod": seit}).json()
+        werte = set(flt.values())
+        return [r for r in parse_jsonstat(js) if werte & set(r["codes"].values())]
+
+
+def _als_index(r: dict) -> dict:
+    """Monatliche Veränderungsraten (%) zu einem Index verketten, sonst unverändert."""
+    unit = f"{r['codes'].get('unit', '')} {r['labels'].get('unit', '')}"
+    if re.search(r"RCH_M|monthly rate|month-on-month", unit, re.I):
+        idx, out = 100.0, {}
+        for m in sorted(r["werte"]):
+            idx *= 1 + r["werte"][m] / 100
+            out[m] = round(idx, 3)
+        return out
+    return r["werte"]
+
+
+def _diagnose(reihen: list[dict]) -> str:
+    dims = defaultdict(set)
+    for r in reihen:
+        for d, c in r["codes"].items():
+            dims[d].add(f"{c}={r['labels'][d][:30]}")
+    reihenfolge = sorted(dims, key=lambda d: (d != "indx", d != "unit", d))
+    return "; ".join(f"{d}: " + ", ".join(sorted(dims[d])[:10]) for d in reihenfolge)
+
+
 def fetch_eurostat(reihe_id: str, seit: str = "2018-01") -> dict:
     spec = EUROSTAT_REIHEN[reihe_id]
-    params = {"format": "JSON", "lang": "EN", "geo": "DE", "sinceTimePeriod": seit, **spec["filter"]}
-    try:
-        js = _get(EUROSTAT + spec["ds"], params).json()
-        reihen = parse_jsonstat(js)
-    except Exception:
-        if not spec["filter"]:
-            raise
-        # Filtername unbekannt → nur nach Land filtern und selbst auswählen
-        js = _get(EUROSTAT + spec["ds"], {"format": "JSON", "lang": "EN", "geo": "DE", "sinceTimePeriod": seit}).json()
-        nace = spec["filter"].get("nace_r2")
-        reihen = [r for r in parse_jsonstat(js) if not nace or nace in r["codes"].values()]
-    best = max(reihen, key=lambda r: _punkte(r, spec), default=None)
-    if not best or _punkte(best, spec) < 0:
-        dims = defaultdict(set)
-        for r in reihen:
-            for d, c in r["codes"].items():
-                dims[d].add(f"{c}={r['labels'][d][:40]}")
-        probe = "; ".join(f"{d}: " + ", ".join(sorted(v)[:8]) for d, v in dims.items())
-        treffer = sorted({l for r in reihen for l in r["labels"].values() if re.search(r"read|bak", l, re.I)})[:6]
-        raise RuntimeError(f"Eurostat {spec['ds']}: keine passende Reihe ({len(reihen)} geprüft) · {probe} · Treffer: {treffer}")
-    return {"id": reihe_id, "name": spec["name"], "quelle": f"Eurostat {spec['ds']}",
-            "auswahl": best["labels"], "monat": best["werte"]}
+    versuche = [(spec["ds"], spec["filter"])] + spec.get("alternativen", [])
+    diagnose = []
+    for ds, flt in versuche:
+        try:
+            reihen = _reihen_holen(ds, flt, seit)
+        except Exception as exc:
+            diagnose.append(f"{ds}: {str(exc)[:120]}")
+            continue
+        # Veränderungsraten nur akzeptieren, wenn keine Indexreihe existiert
+        def punkte(r):
+            p = _punkte(r, spec)
+            if p >= 0 and re.search(r"RCH_M|monthly rate", f"{r['codes'].get('unit', '')} {r['labels'].get('unit', '')}", re.I):
+                p += 25
+            return p
+        best = max(reihen, key=punkte, default=None)
+        if best and punkte(best) >= 0:
+            return {"id": reihe_id, "name": spec["name"], "quelle": f"Eurostat {ds}",
+                    "auswahl": best["labels"], "monat": _als_index(best)}
+        diagnose.append(f"{ds}: {len(reihen)} Reihen · {_diagnose(reihen)}")
+    raise RuntimeError("keine passende Reihe · " + " | ".join(diagnose))
 
 
 # --------------------------------------------------------------------------

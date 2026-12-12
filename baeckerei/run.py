@@ -36,7 +36,7 @@ class Status(list):
 
     def fehler(self, name, exc):
         print(f"⚠ {name}: {exc}", file=sys.stderr)
-        self.append({"name": name, "ok": False, "hinweis": str(exc)[:240]})
+        self.append({"name": name, "ok": False, "hinweis": str(exc)[:1500]})
 
 
 def daten_holen(heute: date, status: Status) -> dict:
