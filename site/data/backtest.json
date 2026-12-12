@@ -1,5 +1,6 @@
 {
  "demo": false,
+ "konfig_hash": "6661926af0bc33dc",
  "faelle": [
   {
    "id": "kaffee-frost-2021",
@@ -114,6 +115,88 @@
     "einheit": "US-Cent/lb",
     "name": "Arabica"
    },
+   "messungen": [
+    {
+     "region": "Sul de Minas (BR)",
+     "gewicht": 10,
+     "regel": "Frost in brasilianischen Arabica-Gebieten",
+     "wert": 4.3,
+     "einheit": "°C",
+     "stufe": 0
+    },
+    {
+     "region": "Cerrado Mineiro (BR)",
+     "gewicht": 6,
+     "regel": "Frost in brasilianischen Arabica-Gebieten",
+     "wert": 7.4,
+     "einheit": "°C",
+     "stufe": 0
+    },
+    {
+     "region": "Matas de Minas (BR)",
+     "gewicht": 6,
+     "regel": "Frost in brasilianischen Arabica-Gebieten",
+     "wert": 9.2,
+     "einheit": "°C",
+     "stufe": 0
+    },
+    {
+     "region": "Lampung (ID)",
+     "gewicht": 5,
+     "regel": "Trockenheit Ostafrika / Indonesien",
+     "wert": 90.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Sidama (ET)",
+     "gewicht": 5,
+     "regel": "Trockenheit Ostafrika / Indonesien",
+     "wert": 66.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Alta Mogiana (BR)",
+     "gewicht": 4,
+     "regel": "Frost in brasilianischen Arabica-Gebieten",
+     "wert": 5.3,
+     "einheit": "°C",
+     "stufe": 0
+    },
+    {
+     "region": "Huila (CO)",
+     "gewicht": 4,
+     "regel": "Anhaltende Nässe in Kolumbien",
+     "wert": 62.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Eje Cafetero (CO)",
+     "gewicht": 3,
+     "regel": "Anhaltende Nässe in Kolumbien",
+     "wert": 21.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Westliches Hochland (HN)",
+     "gewicht": 3,
+     "regel": "Trockenheit Ostafrika / Indonesien",
+     "wert": 67.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Zentral-Uganda (UG)",
+     "gewicht": 3,
+     "regel": "Trockenheit Ostafrika / Indonesien",
+     "wert": 77.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    }
+   ],
    "abdeckung": "12/12"
   },
   {
@@ -256,6 +339,104 @@
     "einheit": "US-Cent/lb",
     "name": "Arabica"
    },
+   "messungen": [
+    {
+     "region": "Zentrales Hochland (VN)",
+     "gewicht": 17,
+     "regel": "Trockenzeit-Dürre im Zentralen Hochland (Vietnam)",
+     "wert": 73.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Sul de Minas (BR)",
+     "gewicht": 10,
+     "regel": "Dürre in der Kirschentwicklung (Brasilien)",
+     "wert": 34.0,
+     "einheit": "% vom Normal",
+     "stufe": 3
+    },
+    {
+     "region": "Espírito Santo (BR)",
+     "gewicht": 9,
+     "regel": "Dürre in der Kirschentwicklung (Brasilien)",
+     "wert": 164.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Cerrado Mineiro (BR)",
+     "gewicht": 6,
+     "regel": "Dürre in der Kirschentwicklung (Brasilien)",
+     "wert": 57.0,
+     "einheit": "% vom Normal",
+     "stufe": 1
+    },
+    {
+     "region": "Matas de Minas (BR)",
+     "gewicht": 6,
+     "regel": "Dürre in der Kirschentwicklung (Brasilien)",
+     "wert": 72.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Lampung (ID)",
+     "gewicht": 5,
+     "regel": "Trockenheit Ostafrika / Indonesien",
+     "wert": 107.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Sidama (ET)",
+     "gewicht": 5,
+     "regel": "Trockenheit Ostafrika / Indonesien",
+     "wert": null,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Alta Mogiana (BR)",
+     "gewicht": 4,
+     "regel": "Dürre in der Kirschentwicklung (Brasilien)",
+     "wert": 42.0,
+     "einheit": "% vom Normal",
+     "stufe": 2
+    },
+    {
+     "region": "Huila (CO)",
+     "gewicht": 4,
+     "regel": "Anhaltende Nässe in Kolumbien",
+     "wert": 117.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Eje Cafetero (CO)",
+     "gewicht": 3,
+     "regel": "Anhaltende Nässe in Kolumbien",
+     "wert": 125.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Westliches Hochland (HN)",
+     "gewicht": 3,
+     "regel": "Trockenheit Ostafrika / Indonesien",
+     "wert": null,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Zentral-Uganda (UG)",
+     "gewicht": 3,
+     "regel": "Trockenheit Ostafrika / Indonesien",
+     "wert": 82.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    }
+   ],
    "abdeckung": "12/12"
   },
   {
@@ -419,6 +600,200 @@
     "einheit": "USD/t",
     "name": "Olivenöl (Weltmarkt)"
    },
+   "messungen": [
+    {
+     "region": "Jaén (ES)",
+     "gewicht": 20,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 46.0,
+     "einheit": "% vom Normal",
+     "stufe": 2
+    },
+    {
+     "region": "Jaén (ES)",
+     "gewicht": 20,
+     "regel": "Hitze in der Blüte",
+     "wert": 0.0,
+     "einheit": "Tage ≥ 34 °C",
+     "stufe": 0
+    },
+    {
+     "region": "Córdoba (ES)",
+     "gewicht": 9,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 80.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Córdoba (ES)",
+     "gewicht": 9,
+     "regel": "Hitze in der Blüte",
+     "wert": 4.0,
+     "einheit": "Tage ≥ 34 °C",
+     "stufe": 2
+    },
+    {
+     "region": "Sfax (TN)",
+     "gewicht": 7,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": null,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Sfax (TN)",
+     "gewicht": 7,
+     "regel": "Hitze in der Blüte",
+     "wert": 0.0,
+     "einheit": "Tage ≥ 34 °C",
+     "stufe": 0
+    },
+    {
+     "region": "Sevilla/Granada (ES)",
+     "gewicht": 6,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 70.0,
+     "einheit": "% vom Normal",
+     "stufe": 1
+    },
+    {
+     "region": "Sevilla/Granada (ES)",
+     "gewicht": 6,
+     "regel": "Hitze in der Blüte",
+     "wert": 0.0,
+     "einheit": "Tage ≥ 34 °C",
+     "stufe": 0
+    },
+    {
+     "region": "Apulien (IT)",
+     "gewicht": 6,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 112.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Apulien (IT)",
+     "gewicht": 6,
+     "regel": "Hitze in der Blüte",
+     "wert": 0.0,
+     "einheit": "Tage ≥ 34 °C",
+     "stufe": 0
+    },
+    {
+     "region": "Aydın (TR)",
+     "gewicht": 6,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 87.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Aydın (TR)",
+     "gewicht": 6,
+     "regel": "Hitze in der Blüte",
+     "wert": 0.0,
+     "einheit": "Tage ≥ 34 °C",
+     "stufe": 0
+    },
+    {
+     "region": "Peloponnes (GR)",
+     "gewicht": 5,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 98.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Peloponnes (GR)",
+     "gewicht": 5,
+     "regel": "Hitze in der Blüte",
+     "wert": 0.0,
+     "einheit": "Tage ≥ 34 °C",
+     "stufe": 0
+    },
+    {
+     "region": "Castilla-La Mancha (ES)",
+     "gewicht": 4,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 63.0,
+     "einheit": "% vom Normal",
+     "stufe": 1
+    },
+    {
+     "region": "Castilla-La Mancha (ES)",
+     "gewicht": 4,
+     "regel": "Hitze in der Blüte",
+     "wert": 1.0,
+     "einheit": "Tage ≥ 34 °C",
+     "stufe": 0
+    },
+    {
+     "region": "Alentejo (PT)",
+     "gewicht": 4,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 94.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Alentejo (PT)",
+     "gewicht": 4,
+     "regel": "Hitze in der Blüte",
+     "wert": 0.0,
+     "einheit": "Tage ≥ 34 °C",
+     "stufe": 0
+    },
+    {
+     "region": "Kreta (GR)",
+     "gewicht": 4,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 82.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Kreta (GR)",
+     "gewicht": 4,
+     "regel": "Hitze in der Blüte",
+     "wert": 0.0,
+     "einheit": "Tage ≥ 34 °C",
+     "stufe": 0
+    },
+    {
+     "region": "Extremadura (ES)",
+     "gewicht": 3,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 96.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Extremadura (ES)",
+     "gewicht": 3,
+     "regel": "Hitze in der Blüte",
+     "wert": 2.0,
+     "einheit": "Tage ≥ 34 °C",
+     "stufe": 1
+    },
+    {
+     "region": "Fès-Meknès (MA)",
+     "gewicht": 3,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 83.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Fès-Meknès (MA)",
+     "gewicht": 3,
+     "regel": "Hitze in der Blüte",
+     "wert": 3.0,
+     "einheit": "Tage ≥ 34 °C",
+     "stufe": 1
+    }
+   ],
    "abdeckung": "12/12"
   },
   {
@@ -575,6 +950,200 @@
     "einheit": "USD/t",
     "name": "Olivenöl (Weltmarkt)"
    },
+   "messungen": [
+    {
+     "region": "Jaén (ES)",
+     "gewicht": 20,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 114.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Jaén (ES)",
+     "gewicht": 20,
+     "regel": "Extreme Sommerhitze",
+     "wert": 0.0,
+     "einheit": "Tage ≥ 40 °C",
+     "stufe": 0
+    },
+    {
+     "region": "Córdoba (ES)",
+     "gewicht": 9,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 103.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Córdoba (ES)",
+     "gewicht": 9,
+     "regel": "Extreme Sommerhitze",
+     "wert": 16.0,
+     "einheit": "Tage ≥ 40 °C",
+     "stufe": 3
+    },
+    {
+     "region": "Sfax (TN)",
+     "gewicht": 7,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": null,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Sfax (TN)",
+     "gewicht": 7,
+     "regel": "Extreme Sommerhitze",
+     "wert": 0.0,
+     "einheit": "Tage ≥ 40 °C",
+     "stufe": 0
+    },
+    {
+     "region": "Sevilla/Granada (ES)",
+     "gewicht": 6,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 128.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Sevilla/Granada (ES)",
+     "gewicht": 6,
+     "regel": "Extreme Sommerhitze",
+     "wert": 3.0,
+     "einheit": "Tage ≥ 40 °C",
+     "stufe": 1
+    },
+    {
+     "region": "Apulien (IT)",
+     "gewicht": 6,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 105.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Apulien (IT)",
+     "gewicht": 6,
+     "regel": "Extreme Sommerhitze",
+     "wert": 0.0,
+     "einheit": "Tage ≥ 40 °C",
+     "stufe": 0
+    },
+    {
+     "region": "Aydın (TR)",
+     "gewicht": 6,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 78.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Aydın (TR)",
+     "gewicht": 6,
+     "regel": "Extreme Sommerhitze",
+     "wert": 1.0,
+     "einheit": "Tage ≥ 40 °C",
+     "stufe": 0
+    },
+    {
+     "region": "Peloponnes (GR)",
+     "gewicht": 5,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 80.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Peloponnes (GR)",
+     "gewicht": 5,
+     "regel": "Extreme Sommerhitze",
+     "wert": 0.0,
+     "einheit": "Tage ≥ 40 °C",
+     "stufe": 0
+    },
+    {
+     "region": "Castilla-La Mancha (ES)",
+     "gewicht": 4,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 84.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Castilla-La Mancha (ES)",
+     "gewicht": 4,
+     "regel": "Extreme Sommerhitze",
+     "wert": 2.0,
+     "einheit": "Tage ≥ 40 °C",
+     "stufe": 0
+    },
+    {
+     "region": "Alentejo (PT)",
+     "gewicht": 4,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 86.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Alentejo (PT)",
+     "gewicht": 4,
+     "regel": "Extreme Sommerhitze",
+     "wert": 5.0,
+     "einheit": "Tage ≥ 40 °C",
+     "stufe": 1
+    },
+    {
+     "region": "Kreta (GR)",
+     "gewicht": 4,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 127.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Kreta (GR)",
+     "gewicht": 4,
+     "regel": "Extreme Sommerhitze",
+     "wert": 0.0,
+     "einheit": "Tage ≥ 40 °C",
+     "stufe": 0
+    },
+    {
+     "region": "Extremadura (ES)",
+     "gewicht": 3,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 85.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Extremadura (ES)",
+     "gewicht": 3,
+     "regel": "Extreme Sommerhitze",
+     "wert": 11.0,
+     "einheit": "Tage ≥ 40 °C",
+     "stufe": 3
+    },
+    {
+     "region": "Fès-Meknès (MA)",
+     "gewicht": 3,
+     "regel": "Langanhaltende Dürre (6 Monate)",
+     "wert": 112.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Fès-Meknès (MA)",
+     "gewicht": 3,
+     "regel": "Extreme Sommerhitze",
+     "wert": 16.0,
+     "einheit": "Tage ≥ 40 °C",
+     "stufe": 3
+    }
+   ],
    "abdeckung": "12/12"
   },
   {
@@ -698,6 +1267,88 @@
     "einheit": "US-Cent/lb",
     "name": "Arabica"
    },
+   "messungen": [
+    {
+     "region": "Sul de Minas (BR)",
+     "gewicht": 10,
+     "regel": "Frost in brasilianischen Arabica-Gebieten",
+     "wert": 6.2,
+     "einheit": "°C",
+     "stufe": 0
+    },
+    {
+     "region": "Cerrado Mineiro (BR)",
+     "gewicht": 6,
+     "regel": "Frost in brasilianischen Arabica-Gebieten",
+     "wert": 9.5,
+     "einheit": "°C",
+     "stufe": 0
+    },
+    {
+     "region": "Matas de Minas (BR)",
+     "gewicht": 6,
+     "regel": "Frost in brasilianischen Arabica-Gebieten",
+     "wert": 7.8,
+     "einheit": "°C",
+     "stufe": 0
+    },
+    {
+     "region": "Lampung (ID)",
+     "gewicht": 5,
+     "regel": "Trockenheit Ostafrika / Indonesien",
+     "wert": 82.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Sidama (ET)",
+     "gewicht": 5,
+     "regel": "Trockenheit Ostafrika / Indonesien",
+     "wert": 133.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Alta Mogiana (BR)",
+     "gewicht": 4,
+     "regel": "Frost in brasilianischen Arabica-Gebieten",
+     "wert": 6.6,
+     "einheit": "°C",
+     "stufe": 0
+    },
+    {
+     "region": "Huila (CO)",
+     "gewicht": 4,
+     "regel": "Anhaltende Nässe in Kolumbien",
+     "wert": 53.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Eje Cafetero (CO)",
+     "gewicht": 3,
+     "regel": "Anhaltende Nässe in Kolumbien",
+     "wert": 20.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    },
+    {
+     "region": "Westliches Hochland (HN)",
+     "gewicht": 3,
+     "regel": "Trockenheit Ostafrika / Indonesien",
+     "wert": 59.0,
+     "einheit": "% vom Normal",
+     "stufe": 1
+    },
+    {
+     "region": "Zentral-Uganda (UG)",
+     "gewicht": 3,
+     "regel": "Trockenheit Ostafrika / Indonesien",
+     "wert": 134.0,
+     "einheit": "% vom Normal",
+     "stufe": 0
+    }
+   ],
    "abdeckung": "12/12"
   }
  ]
