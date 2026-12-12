@@ -188,6 +188,7 @@ def main(argv=None) -> int:
     status = Status()
     snap_pfad = DATA / "osm_snapshot.json"
     vorher = json.loads(snap_pfad.read_text()) if snap_pfad.exists() and not a.demo else None
+    vergleich = vorher if vorher and (heute - date.fromisoformat(vorher["datum"])).days >= 20 else None
     if a.demo:
         from .demo import demo_daten
         roh = demo_daten(heute)
@@ -195,7 +196,7 @@ def main(argv=None) -> int:
     else:
         roh = daten_holen(heute, status)
     try:
-        lage = auswerten(roh, heute, vorher)
+        lage = auswerten(roh, heute, vergleich)
     except Exception as exc:
         traceback.print_exc()
         status.fehler("Auswertung", exc)

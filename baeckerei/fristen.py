@@ -18,7 +18,10 @@ def kalender(fristen: list[dict], heute: date, horizont_tage: int = 550) -> list
 def gesetzesradar(eintraege: list[dict], stichwoerter: list[str], heute: date | None = None, tage: int = 120) -> list[dict]:
     rx = re.compile(r"\b(" + "|".join(re.escape(s) for s in stichwoerter) + r")", re.I)
     treffer = []
+    aus = re.compile(r"Schlüsselzahlen|Geltungsbereich|Meisterprüfung|Atomenergie", re.I)
     for e in eintraege:
+        if aus.search(e["titel"]):
+            continue
         if heute and e.get("datum"):
             try:
                 if (heute - date.fromisoformat(e["datum"])).days > tage:

@@ -60,7 +60,7 @@ EUROSTAT_REIHEN = {
     "ppi_strom":          {"ds": "sts_inpp_m", "filter": {"nace_r2": "D351"}, "name": "Erzeugerpreise Elektrizität"},
     "ppi_gas":            {"ds": "sts_inpp_m", "filter": {"nace_r2": "D352"}, "name": "Erzeugerpreise Gasversorgung"},
     "ppi_kraftstoff":     {"ds": "sts_inpp_m", "filter": {"nace_r2": "C192"}, "name": "Erzeugerpreise Mineralölerzeugnisse"},
-    "vpi_brot":           {"ds": "prc_fpmt_m", "filter": {}, "muss": [r"bread|CP01113"], "stufe": r"HICP|consumer|CP0\d",
+    "vpi_brot":           {"ds": "prc_fpmt_m", "filter": {}, "muss": [r"bread|CP01113"], "dim_muss": {"indx": r"consumer|HICP"},
                            "name": "Verbraucherpreise Brot (HVPI)"},
 }
 
@@ -112,8 +112,9 @@ def _punkte(r: dict, spec: dict) -> float:
     for rx in spec.get("muss", []):
         if not re.search(rx, txt, re.I):
             return -1
-    if spec.get("stufe") and not re.search(spec["stufe"], txt, re.I):
-        return -1
+    for dim, rx in spec.get("dim_muss", {}).items():
+        if dim in r["labels"] and not re.search(rx, f"{r['codes'][dim]} {r['labels'][dim]}", re.I):
+            return -1
     p = len(r["werte"]) / 1000
     unit = f"{r['codes'].get('unit', '')} {r['labels'].get('unit', '')}"
     if re.search(r"=\s*100|^I\d\d", unit):
