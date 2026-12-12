@@ -62,8 +62,9 @@ EUROSTAT_REIHEN = {
     "ppi_kraftstoff":     {"ds": "sts_inpp_m", "filter": {"nace_r2": "C192"}, "name": "Erzeugerpreise Mineralölerzeugnisse"},
     "vpi_brot":           {"ds": "prc_fpmt_m", "filter": {}, "muss": [r"bread|CP01113"], "dim_muss": {"indx": r"consumer|HICP"},
                            "name": "Verbraucherpreise Brot (HVPI)",
-                           "alternativen": [("prc_hicp_minr", {"coicop18": "CP011131"}), ("prc_hicp_midx", {"coicop18": "CP011131"}),
-                                            ("prc_hicp_midx", {"coicop": "CP01113"})]},
+                           "alternativen": [("prc_hicp_minr", {"coicop18": "CP011131", "unit": "I25"}),
+                                            ("prc_hicp_minr", {"coicop18": "CP011131"}),
+                                            ("prc_hicp_midx", {"coicop": "CP01113", "unit": "I15"})]},
 }
 
 
@@ -173,7 +174,7 @@ def fetch_eurostat(reihe_id: str, seit: str = "2018-01") -> dict:
         try:
             reihen = _reihen_holen(ds, flt, seit)
         except Exception as exc:
-            diagnose.append(f"{ds}: {str(exc)[:120]}")
+            diagnose.append(f"{ds} {flt}: {str(exc)[:300]}")
             continue
         # Veränderungsraten nur akzeptieren, wenn keine Indexreihe existiert
         def punkte(r):
@@ -184,7 +185,7 @@ def fetch_eurostat(reihe_id: str, seit: str = "2018-01") -> dict:
         best = max(reihen, key=punkte, default=None)
         if best and punkte(best) >= 0:
             return {"id": reihe_id, "name": spec["name"], "quelle": f"Eurostat {ds}",
-                    "auswahl": best["labels"], "monat": _als_index(best)}
+                    "auswahl": best["labels"], "monat": _als_index(best), "versuche": diagnose}
         diagnose.append(f"{ds}: {len(reihen)} Reihen · {_diagnose(reihen)}")
     raise RuntimeError("keine passende Reihe · " + " | ".join(diagnose))
 

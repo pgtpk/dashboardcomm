@@ -46,7 +46,8 @@ def daten_holen(heute: date, status: Status) -> dict:
         try:
             d = quellen.fetch_eurostat(rid)
             daten[rid] = d
-            status.ok(d["name"], f"Eurostat · bis {max(d['monat'])} · " + ", ".join(list(d["auswahl"].values())[:4]))
+            status.ok(d["name"], f"Eurostat · bis {max(d['monat'])} · " + ", ".join(list(d["auswahl"].values())[:4])
+                      + (" · übersprungen: " + " | ".join(d["versuche"])[:900] if d.get("versuche") else ""))
         except Exception as exc:
             status.fehler(quellen.EUROSTAT_REIHEN[rid]["name"], exc)
     for rid, fn in (("weizen", lambda: quellen.fetch_getreide("weizen", seit)),
