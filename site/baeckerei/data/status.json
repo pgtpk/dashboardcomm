@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-12T22:18+00:00",
+ "erstellt": "2026-12-12T22:24+00:00",
  "quellen_status": [
   {
    "name": "Erzeugerpreise Mahl- und Schälmühlen",
@@ -32,9 +32,9 @@
    "hinweis": "Eurostat · bis 2026-10 · Monthly, Producer prices, Manufacture of refined petroleum products, Unadjusted data (i.e. neither seasonally adjusted nor calendar adjusted data)"
   },
   {
-   "name": "Verbraucherpreise Brot (HVPI)",
+   "name": "Verbraucherpreise Brot und Backwaren (HVPI)",
    "ok": true,
-   "hinweis": "Eurostat · bis 2026-10 · Monthly, Index, 2025=100, Bread and bakery products (ND), Germany · übersprungen: prc_fpmt_m: 333 Reihen · indx: ACPI=Agricultural commodity price i, HICP=Harmonised index of consumer p, IPI=Import price index, PPI=Producer price index; unit: I25=Index, 2025=100, RCH_A=Annual rate of change, RCH_M=Monthly rate of change; coicop18: CP01111=Cereals (ND), CP011131=Bread, CP011139=Other bakery products, CP01115=Macaroni, noodles, couscous an, CP011221=Meat of bovine animals, fresh,, CP011222=Meat of pigs, fresh, chilled o, CP011223=Meat of goats, lambs and sheep, CP011224=Meat of poultry, fresh, chille, CP011225=Meat of hares and rabbits, fre, CP01122=Meat, fresh, chilled or frozen; freq: M=Monthly; geo: DE=Germany"
+   "hinweis": "Eurostat · bis 2026-10 · Monthly, Index, 2025=100, Bread and bakery products (ND), Germany"
   },
   {
    "name": "Brotweizen",
