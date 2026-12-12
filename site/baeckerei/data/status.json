@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-12T21:57+00:00",
+ "erstellt": "2026-12-12T22:01+00:00",
  "quellen_status": [
   {
    "name": "Erzeugerpreise Mahl- und Schälmühlen",
@@ -33,8 +33,8 @@
   },
   {
    "name": "Verbraucherpreise Brot (HVPI)",
-   "ok": true,
-   "hinweis": "Eurostat · bis 2026-10 · Monthly, Bread, Import price index, Index, 2025=100"
+   "ok": false,
+   "hinweis": "Eurostat prc_fpmt_m: keine passende Reihe (333 geprüft) · freq: M=Monthly; coicop18: CP01111=Cereals (ND), CP011131=Bread, CP011139=Other bakery products, CP01115=Macaroni, noodles, couscous and similar , CP011221=Meat of bovine animals, fr"
   },
   {
    "name": "Brotweizen",
