@@ -33,6 +33,7 @@ async function start() {
   renderFrueh();
   renderFristen();
   renderStandorte();
+  renderInsolvenzen();
   renderAnhang();
   renderTyp();
 }
@@ -261,6 +262,25 @@ function renderStandorte() {
       fillColor: kette ? css("--series-1") : css("--s0") }).bindTooltip(`${esc(n)} · ${esc(land)}`).addTo(S.karte);
   });
   setTimeout(() => S.karte.invalidateSize(), 60);
+}
+
+/* ---------- Insolvenzen ---------- */
+function renderInsolvenzen() {
+  const I = S.lage.insolvenzen;
+  if (!I) { $("insolvenz-titel").textContent = "Insolvenzradar folgt mit dem nächsten Lauf"; return; }
+  const laender = Object.entries(I.je_land_365 || {}).sort((a, b) => b[1] - a[1]);
+  $("insolvenz-titel").textContent = I.nord_365
+    ? `${I.nord_365} Bäckerei-Insolvenz${I.nord_365 > 1 ? "en" : ""} in Norddeutschland in den Medien in 12 Monaten`
+      + (laender.length > 1 ? ` – die meisten in ${laender[0][0]}` : laender.length ? ` – in ${laender[0][0]}` : "") + `; ${I.nord_90} davon in den letzten 90 Tagen`
+    : `Keine gemeldete Bäckerei-Insolvenz in Norddeutschland in 12 Monaten – bundesweit ${I.bund_90} in 90 Tagen`;
+  const zeile = (a) => `<tr><td class="num">${datum(a.datum)}</td><td><a href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.firma || a.titel)}</a>
+    ${a.firma ? `<br><span class="klein">${esc(a.titel)}</span>` : ""}</td><td>${esc(a.region || "")}<br><span class="klein">${esc(a.quelle)}${a.weitere_berichte ? ` · +${a.weitere_berichte} weitere Berichte` : ""}</span></td></tr>`;
+  $("insolvenz-nord").innerHTML = I.nord.length
+    ? `<thead><tr><th>Datum</th><th>Betrieb / Schlagzeile</th><th>Land · Quelle</th></tr></thead><tbody>${I.nord.slice(0, 15).map(zeile).join("")}</tbody>`
+    : `<tbody><tr><td class="leer">Keine Meldungen mit norddeutschem Ortsbezug.</td></tr></tbody>`;
+  $("insolvenz-bund").innerHTML = I.bundesweit.length
+    ? I.bundesweit.slice(0, 10).map((a) => `<li>${datum(a.datum)} · <a href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.titel)}</a> <span class="klein">${esc(a.quelle)}</span></li>`).join("")
+    : `<li class="klein">Keine weiteren Meldungen.</li>`;
 }
 
 /* ---------- Anhang ---------- */

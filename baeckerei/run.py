@@ -16,6 +16,7 @@ import yaml
 
 from . import fristen as fr
 from . import index as ix
+from . import insolvenzen as ins
 from . import lagebild, quellen, radar
 
 ROOT = Path(__file__).resolve().parent
@@ -71,7 +72,8 @@ def daten_holen(heute: date, status: Status) -> dict:
         status.ok("Bundesgesetzblatt (RSS)", f"{len(bgbl)} Einträge")
     except Exception as exc:
         status.fehler("Bundesgesetzblatt (RSS)", exc)
-    return {"reihen": daten, "osm": osm, "bgbl": bgbl}
+    news = ins.holen(status)
+    return {"reihen": daten, "osm": osm, "bgbl": bgbl, "news": news}
 
 
 def _yoy(reihe: dict, stand: str):
@@ -174,6 +176,7 @@ def auswerten(roh: dict, heute: date, vorher_osm: dict | None) -> dict:
         "gesetzesradar": fr.gesetzesradar(roh["bgbl"], fr_cfg["stichwoerter"], heute),
         "radar": radar_out,
         "mindestlohn": kb["mindestlohn"],
+        "insolvenzen": roh.get("ins_auswertung"),
     }
     lage["lagebild"] = lagebild.erstelle(lage)
     return lage
@@ -195,6 +198,10 @@ def main(argv=None) -> int:
         status.ok("DEMO-Modus", "synthetische Daten – nicht für Entscheidungen")
     else:
         roh = daten_holen(heute, status)
+    ins_pfad = DATA / "insolvenzen.json"
+    bestand = json.loads(ins_pfad.read_text()) if ins_pfad.exists() and not a.demo else []
+    alle_ins = ins.zusammenfuehren(bestand, ins.filtern(roh.get("news", [])), heute)
+    roh["ins_auswertung"] = ins.auswerten(alle_ins, heute)
     try:
         lage = auswerten(roh, heute, vergleich)
     except Exception as exc:
@@ -211,6 +218,8 @@ def main(argv=None) -> int:
     (SITE / "lage.json").write_text(json.dumps(lage, ensure_ascii=False, separators=(",", ":")))
     (SITE / "status.json").write_text(json.dumps({"erstellt": lage["erstellt"], "quellen_status": status},
                                                  ensure_ascii=False, indent=1))
+    if not a.demo:
+        ins_pfad.write_text(json.dumps(alle_ins, ensure_ascii=False, indent=0))
     if not a.demo and len(roh["osm"]) == len(quellen.LAENDER):
         # neuen Abzug nur speichern, wenn alle Länder vollständig sind; alten als Vergleich behalten,
         # bis er mindestens 25 Tage alt ist (monatlicher Vergleich)

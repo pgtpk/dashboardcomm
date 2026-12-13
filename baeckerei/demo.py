@@ -54,4 +54,8 @@ def demo_daten(heute: date) -> dict:
         osm[land] = {"land": land, "baeckereien": b, "supermaerkte": n // 3, "discounter": n // 6}
     bgbl = [{"titel": "DEMO: Verordnung zur Anpassung der Höhe des Mindestlohns", "link": "https://www.recht.bund.de",
              "datum": heute.isoformat(), "text": "Mindestlohn"}]
-    return {"reihen": reihen, "osm": osm, "bgbl": bgbl}
+    news = [{"titel": "DEMO: Bäckerei Beispiel aus Kiel ist insolvent", "link": "https://example.org", "datum": (heute - timedelta(days=12)).isoformat(),
+             "quelle": "Demo", "text": ""},
+            {"titel": "DEMO: Großbäckerei in Thüringen stellt Insolvenzantrag", "link": "https://example.org", "datum": (heute - timedelta(days=40)).isoformat(),
+             "quelle": "Demo", "text": ""}]
+    return {"reihen": reihen, "osm": osm, "bgbl": bgbl, "news": news}

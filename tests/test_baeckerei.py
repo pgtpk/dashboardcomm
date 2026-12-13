@@ -63,3 +63,19 @@ def test_demo_lauf(tmp_path, monkeypatch):
     monkeypatch.setattr(run, "DATA", tmp_path)
     assert run.main(["--demo", "--datum", "2026-12-12"]) == 0
     assert (tmp_path / "lage.json").exists()
+
+
+def test_insolvenzradar():
+    from baeckerei import insolvenzen as ins
+    art = [{"titel": "Mecklenburger Backstuben stellen Insolvenzantrag", "link": "a", "datum": "2026-05-02", "quelle": "NDR", "text": ""},
+           {"titel": "Bäckerei Müller aus Lübeck ist insolvent", "link": "b", "datum": "2026-11-20", "quelle": "LN", "text": ""},
+           {"titel": "Bäckerei Müller aus Lübeck ist insolvent - LN", "link": "c", "datum": "2026-11-21", "quelle": "LN", "text": ""},
+           {"titel": "Insolvenz bei Autozulieferer in Kiel", "link": "d", "datum": "2026-11-20", "quelle": "KN", "text": ""},
+           {"titel": "Großbäckerei in Bayern meldet Insolvenz", "link": "e", "datum": "2026-10-01", "quelle": "BR", "text": ""}]
+    t = ins.filtern(art)
+    assert len(t) == 4  # Autozulieferer fällt raus
+    alle = ins.zusammenfuehren([], t, date(2026, 12, 13))
+    a = ins.auswerten(alle, date(2026, 12, 13))
+    assert a["nord_365"] == 2 and a["je_land_365"] == {"Mecklenburg-Vorpommern": 1, "Schleswig-Holstein": 1}
+    assert ins.firma("Bäckerei Müller aus Lübeck ist insolvent") == "Bäckerei Müller"
+    assert len(a["bundesweit"]) == 1

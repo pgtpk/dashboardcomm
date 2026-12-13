@@ -81,6 +81,14 @@ def erstelle(lage: dict) -> dict:
     nf = next((x for x in lage["fristen"] if x["tage"] >= 0), None)
     if nf:
         b.append({"text": f"**Nächste Frist:** {nf['thema']} – in {nf['tage']} Tagen."})
+    iv = lage.get("insolvenzen")
+    if iv:
+        txt = (f"**Insolvenzen:** {iv['nord_90']} Bäckerei-Insolvenz{'en' if iv['nord_90'] != 1 else ''} in Norddeutschland "
+               f"in den letzten 90 Tagen in den Medien, {iv['bund_90']} bundesweit")
+        if iv["nord"]:
+            x = iv["nord"][0]
+            txt += f"; zuletzt {x.get('firma') or 'eine Bäckerei'} ({x['region']}, {x['datum'][8:10]}.{x['datum'][5:7]}.)"
+        b.append({"text": txt + "."})
     r = lage.get("radar")
     if r and r.get("summe"):
         txt = f"**Standorte:** {de(r['summe'], 0)} Bäckereien in Norddeutschland in OpenStreetMap erfasst"
