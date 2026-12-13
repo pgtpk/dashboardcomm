@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-13T07:21+00:00",
+ "erstellt": "2026-12-13T07:28+00:00",
  "quellen_status": [
   {
    "name": "Erzeugerpreise Mahl- und Schälmühlen",
@@ -63,18 +63,18 @@
   },
   {
    "name": "OpenStreetMap Hamburg",
-   "ok": true,
-   "hinweis": "618 Bäckereien"
+   "ok": false,
+   "hinweis": "Overpass: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "name": "OpenStreetMap Bremen",
-   "ok": true,
-   "hinweis": "288 Bäckereien"
+   "ok": false,
+   "hinweis": "Overpass: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "name": "OpenStreetMap Niedersachsen",
-   "ok": false,
-   "hinweis": "Overpass: Expecting value: line 1 column 1 (char 0)"
+   "ok": true,
+   "hinweis": "3444 Bäckereien"
   },
   {
    "name": "OpenStreetMap Schleswig-Holstein",
@@ -83,8 +83,8 @@
   },
   {
    "name": "OpenStreetMap Mecklenburg-Vorpommern",
-   "ok": false,
-   "hinweis": "Overpass: Expecting value: line 1 column 1 (char 0)"
+   "ok": true,
+   "hinweis": "632 Bäckereien"
   },
   {
    "name": "Bundesgesetzblatt (RSS)",
@@ -98,8 +98,8 @@
   },
   {
    "name": "Nachrichten: GDELT",
-   "ok": false,
-   "hinweis": "https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+   "ok": true,
+   "hinweis": "derzeit ausgelastet – Google News reicht als Hauptquelle"
   }
  ]
 }

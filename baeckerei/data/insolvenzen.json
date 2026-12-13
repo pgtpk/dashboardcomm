@@ -207,7 +207,7 @@
 "firma": "Bäckerei Michely",
 "erfasst": "2026-12-13",
 "duplikat": false,
-"weitere_berichte": 2
+"weitere_berichte": 4
 },
 {
 "titel": "Schließung steht bevor: Bekannte Bäckerei ist pleite",
@@ -318,7 +318,7 @@
 "firma": "Bäckerei Moos",
 "erfasst": "2026-12-13",
 "duplikat": false,
-"weitere_berichte": 4
+"weitere_berichte": 8
 },
 {
 "titel": "Bekannte Bäckereikette meldet Insolvenz an – Hunderte Jobs und 59 Filialen betroffen",
@@ -627,7 +627,7 @@
 "firma": "Bäckerei Tillmann",
 "erfasst": "2026-12-13",
 "duplikat": false,
-"weitere_berichte": 1
+"weitere_berichte": 2
 },
 {
 "titel": "Existiert seit 5 Generationen: Traditionsbäckerei meldet Insolvenz an",
@@ -826,7 +826,7 @@
 "firma": "Bäckerei Michely",
 "erfasst": "2026-12-13",
 "duplikat": false,
-"weitere_berichte": 3
+"weitere_berichte": 6
 },
 {
 "titel": "Schieflage: Bäckerei Michely stellt Insolvenzantrag",
@@ -1069,7 +1069,7 @@
 "firma": "Bäckerei Wahl",
 "erfasst": "2026-12-13",
 "duplikat": false,
-"weitere_berichte": 4
+"weitere_berichte": 8
 },
 {
 "titel": "Bäckerei Wahl meldet Insolvenz an und verkleinert Filialnetz",
@@ -1356,7 +1356,7 @@
 "firma": "Bäcker Lampe",
 "erfasst": "2026-12-13",
 "duplikat": false,
-"weitere_berichte": 1
+"weitere_berichte": 2
 },
 {
 "titel": "Binger Stamm-Bäckerei hat vorläufige Insolvenz angemeldet",
@@ -1717,6 +1717,18 @@
 "quelle": "shz",
 "text": " Nach Insolvenz: Am Bahnhof Klanxbüll zieht wieder ein Bäcker ein &nbsp;&nbsp; shz ",
 "region": null,
+"firma": null,
+"erfasst": "2026-12-13",
+"duplikat": false
+},
+{
+"titel": "Traditionsbäckerei aus Kupferberg meldet Insolvenz an",
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUldOSURqUUNkYXJxaE5LbE5vbW5zSkNybUczNGFLanRsMzBKRXRlZ1o3RGlPbzJvYXpiVE9uOS1zS3dsdGx5WXRLUEdLRjdtOC1uVHVnNDlEejloR3NoUkRNR1F3RzFUaWZROEtERDNBdWFQd0hJa2VJSmwxczhnTUF4bFZDc2VwOGwxc3R5RTlzWFAyVDJkNVlJUk1QVnFUNm1OMU5kZ3BxX0tweU83aGdtMGxWaUdwTGx2Yk4weTM1QUJHSU9tYzJB?oc=5",
+"datum": "2026-01-19",
+"quelle": "Fränkischer Tag",
+"text": " Traditionsbäckerei aus Kupferberg meldet Insolvenz an &nbsp;&nbsp; Fränkischer Tag ",
+"region": null,
+"ort": null,
 "firma": null,
 "erfasst": "2026-12-13",
 "duplikat": false
