@@ -330,11 +330,13 @@ DISCOUNTER = r"aldi|lidl|netto|penny|norma|kaufland"
 
 def _overpass(q: str) -> dict:
     last = None
-    for url in OVERPASS:
-        try:
-            return _get(url, method="POST", data={"data": q}, timeout=300, retries=2).json()
-        except Exception as exc:
-            last = exc
+    for versuch in range(2):
+        for url in OVERPASS:
+            try:
+                return _get(url, method="POST", data={"data": q}, timeout=300, retries=2).json()
+            except Exception as exc:  # leere Antwort = Server ausgelastet
+                last = exc
+                time.sleep(30)
     raise RuntimeError(f"Overpass: {last}")
 
 

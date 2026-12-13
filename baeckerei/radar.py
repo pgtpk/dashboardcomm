@@ -39,9 +39,11 @@ def auswerten(laender: dict, vorher: dict | None, max_liste: int = 60) -> dict:
         neu = [{"id": i, **alle[i]} for i in alle if i not in alt]
         weg = [{"id": i, **alt[i]} for i in alt if i not in alle]
     zaehlung.sort(key=lambda z: -z["baeckereien"])
+    gesamt_disc = None if any(z["discounter"] is None for z in zaehlung) else sum(z["discounter"] for z in zaehlung)
     return {
         "zaehlung": zaehlung,
         "summe": sum(z["baeckereien"] for z in zaehlung),
+        "discounter_summe": gesamt_disc,
         "ketten": top,
         "punkte": punkte,
         "vergleich_mit": vorher.get("datum") if vorher else None,

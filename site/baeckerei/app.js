@@ -243,6 +243,7 @@ function renderStandorte() {
   $("standort-titel").textContent = `${zahl(R.summe)} Bäckereien in Norddeutschland erfasst`
     + (k0 ? ` – ${k0.name} mit ${zahl(k0.filialen)} Einträgen größter Filialist` : "")
     + (R.vergleich_mit ? `; ${R.neu_anzahl} neu, ${R.weg_anzahl} entfernt seit ${datum(R.vergleich_mit)}` : "");
+  if (R.hinweis) $("veraenderungen").dataset.hinweis = R.hinweis;
   $("laender").innerHTML = `<thead><tr><th>Land</th><th class="num">Bäckereien</th><th class="num">Discounter</th><th class="num">Discounter je 10 Bäckereien</th></tr></thead><tbody>${R.zaehlung.map((z) => `<tr>
     <td><strong>${esc(z.land)}</strong></td><td class="num">${zahl(z.baeckereien)}</td><td class="num">${zahl(z.discounter)}</td><td class="num">${zahl(z.baeckereien ? (10 * z.discounter) / z.baeckereien : null, 1)}</td></tr>`).join("")}</tbody>`;
   $("ketten").innerHTML = `<thead><tr><th>Name laut OSM</th><th class="num">Einträge</th></tr></thead><tbody>${R.ketten.slice(0, 8).map((k) => `<tr><td>${esc(k.name)}</td><td class="num">${zahl(k.filialen)}</td></tr>`).join("")}</tbody>`;
@@ -250,7 +251,7 @@ function renderStandorte() {
   $("veraenderungen").innerHTML = R.vergleich_mit
     ? `<div class="zwei" style="margin-top:20px"><div><h3 class="block-titel">Neu seit ${datum(R.vergleich_mit)} (${R.neu_anzahl})</h3><ul class="liste-klein">${liste(R.neu) || '<li class="klein">keine</li>'}</ul></div>
        <div><h3 class="block-titel">Entfernt seit ${datum(R.vergleich_mit)} (${R.weg_anzahl})</h3><ul class="liste-klein">${liste(R.weg) || '<li class="klein">keine</li>'}</ul></div></div>`
-    : `<p class="leer" style="margin-top:14px">Neue und geschlossene Standorte erscheinen ab dem nächsten monatlichen Abgleich.</p>`;
+    : `<p class="leer" style="margin-top:14px">${R.hinweis ? esc(R.hinweis) + ". " : ""}Neue und geschlossene Standorte erscheinen ab dem nächsten monatlichen Abgleich.</p>`;
   const dunkel = matchMedia("(prefers-color-scheme: dark)").matches;
   S.karte = L.map("karte", { scrollWheelZoom: false, preferCanvas: true }).setView([53.4, 9.8], 7);
   L.tileLayer(`https://{s}.basemaps.cartocdn.com/${dunkel ? "dark_all" : "light_all"}/{z}/{x}/{y}{r}.png`, {

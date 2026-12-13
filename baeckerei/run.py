@@ -8,6 +8,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+import time
 import traceback
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -62,6 +63,7 @@ def daten_holen(heute: date, status: Status) -> dict:
             status.fehler({"weizen": "Brotweizen", "roggen": "Roggen", "butter": "Butter", "eier": "Eier",
                            "zucker": "Zucker"}[rid], exc)
     for iso, land in quellen.LAENDER.items():
+        time.sleep(8)
         try:
             osm[land] = quellen.fetch_osm_land(iso)
             status.ok(f"OpenStreetMap {land}", f"{len(osm[land]['baeckereien'])} Bäckereien")
@@ -86,7 +88,7 @@ def _ampel(v):
     return 3 if v >= 10 else 2 if v >= 5 else 1 if v >= 2 else 0
 
 
-def auswerten(roh: dict, heute: date, vorher_osm: dict | None) -> dict:
+def auswerten(roh: dict, heute: date, vorher_osm: dict | None, snapshot: dict | None = None) -> dict:
     kb, typen_cfg, fr_cfg = _yaml("kostenbloecke.yaml"), _yaml("betriebstypen.yaml"), _yaml("fristen.yaml")
     daten = roh["reihen"]
     pflicht = [r for r in ("ppi_mehl", "ppi_strom", "ppi_gas") if r in daten]
@@ -157,10 +159,17 @@ def auswerten(roh: dict, heute: date, vorher_osm: dict | None) -> dict:
         bt["aussage"] = (f"Der Kostendruck überschritt +5 % im {lagebild.monat_text(vl['kosten_ab'])}, die Brotpreise erst im "
                          f"{lagebild.monat_text(vl['brotpreis_ab'])} – {vl['vorlauf_monate']} Monate Vorlauf")
     radar_out = None
-    if len(roh["osm"]) == len(quellen.LAENDER):
-        radar_out = radar.auswerten(roh["osm"], vorher_osm)
-    elif vorher_osm:
-        radar_out = {"hinweis": "Aktueller OSM-Abruf unvollständig – letzter Stand wird angezeigt"}
+    osm = dict(roh["osm"])
+    ergaenzt = []
+    if snapshot:
+        for land in quellen.LAENDER.values():
+            if land not in osm and land in snapshot["laender"]:
+                osm[land] = {"land": land, "baeckereien": snapshot["laender"][land], "supermaerkte": None, "discounter": None}
+                ergaenzt.append(land)
+    if len(osm) == len(quellen.LAENDER):
+        radar_out = radar.auswerten(osm, vorher_osm if not ergaenzt else None)
+        if ergaenzt:
+            radar_out["hinweis"] = f"Abruf unvollständig – {', '.join(ergaenzt)} aus dem Abzug vom {snapshot['datum']}"
 
     lage = {
         "stand": stand, "ausblick_monat": jan,
@@ -200,10 +209,10 @@ def main(argv=None) -> int:
         roh = daten_holen(heute, status)
     ins_pfad = DATA / "insolvenzen.json"
     bestand = json.loads(ins_pfad.read_text()) if ins_pfad.exists() and not a.demo else []
-    alle_ins = ins.zusammenfuehren(bestand, ins.filtern(roh.get("news", [])), heute)
+    alle_ins = ins.zusammenfuehren(ins.filtern(bestand), ins.filtern(roh.get("news", [])), heute)
     roh["ins_auswertung"] = ins.auswerten(alle_ins, heute)
     try:
-        lage = auswerten(roh, heute, vergleich)
+        lage = auswerten(roh, heute, vergleich, vorher)
     except Exception as exc:
         traceback.print_exc()
         status.fehler("Auswertung", exc)
