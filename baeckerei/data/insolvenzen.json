@@ -8,7 +8,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckerei in Rheinland-Pfalz mit 80 Mitarbeitern insolvent",
@@ -19,7 +20,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Backwaren-Hersteller für SB-Theken der Supermärkte ist pleite",
@@ -30,7 +32,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckerei Millahn in Elmshorn: Insolvenzverfahren eröffnet – so geht es jetzt weiter",
@@ -41,7 +44,8 @@
 "region": "Schleswig-Holstein",
 "firma": "Bäckerei Millahn",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": "Elmshorn"
 },
 {
 "titel": "Bäckerei-Krise erfasst Großbetriebe: Supermarkt-Zulieferer Premium Brot ist insolvent",
@@ -52,7 +56,8 @@
 "region": null,
 "firma": "Premium Brot",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Produziert für Edeka: Deutscher Backwarenhersteller ist insolvent - T-Online",
@@ -63,7 +68,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Nach Insolvenz: Deutsche Traditionsbäckerei schließt alle Filialen vor Weihnachten",
@@ -74,7 +80,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Acht Filialen in Oppenheim betroffen: Bäckerei Reuther stellt Insolvenzantrag",
@@ -85,7 +92,8 @@
 "region": null,
 "firma": "Bäckerei Reuther",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "80 Mitarbeiter betroffen: Bäckerei-Kette in der Weihnachtszeit insolvent",
@@ -96,7 +104,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Traditionsbäckerei Reuther aus Rheinland-Pfalz meldet Insolvenz an - T-Online",
@@ -107,7 +116,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckerei-Kette macht nach Pleite dicht: Alle Filialen schließen",
@@ -118,7 +128,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Insolvenz eröffnet: Traditionsbäckerei aus Elmshorn kämpft jetzt um ihre Zukunft",
@@ -129,7 +140,8 @@
 "region": "Schleswig-Holstein",
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": "Elmshorn"
 },
 {
 "titel": "Bäckerei Anton kehrt nach Insolvenz zurück - Familienbetrieb setzt nun auf Catering",
@@ -140,7 +152,8 @@
 "region": null,
 "firma": "Bäckerei Anton",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "59 Filialen dicht – Bäckerei-Insolvenz erwischt Edeka und Rewe ebenfalls",
@@ -151,7 +164,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Insolvenz von Bäckerei Lampe: Weitere Filiale im Saalekreis geschlossen",
@@ -162,7 +176,8 @@
 "region": null,
 "firma": "Bäckerei Lampe",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Filialen auch bei Rewe und Edeka: Große Bäckerei mit 59 Standorten ist insolvent",
@@ -173,7 +188,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Etwa 100 Mitarbeiter und gut 50 Gläubiger: Bäckerei Michely in der Insolvenz",
@@ -184,7 +200,8 @@
 "region": null,
 "firma": "Bäckerei Michely",
 "erfasst": "2026-12-13",
-"duplikat": true
+"duplikat": true,
+"ort": null
 },
 {
 "titel": "Insolvenz: Insolvenzverfahren bei Bäckerei Michely eröffnet",
@@ -195,7 +212,8 @@
 "region": null,
 "firma": "Bäckerei Michely",
 "erfasst": "2026-12-13",
-"duplikat": true
+"duplikat": true,
+"ort": null
 },
 {
 "titel": "Bäckerei Michely: Insolvenzverfahren eröffnet – 1,2 Millionen Euro Schulden",
@@ -207,7 +225,8 @@
 "firma": "Bäckerei Michely",
 "erfasst": "2026-12-13",
 "duplikat": false,
-"weitere_berichte": 4
+"weitere_berichte": 6,
+"ort": null
 },
 {
 "titel": "Schließung steht bevor: Bekannte Bäckerei ist pleite",
@@ -218,7 +237,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Nach Insolvenz der Bäckerei Tillmann – was wird aus den Filialen am Sorpesee?",
@@ -229,7 +249,8 @@
 "region": null,
 "firma": "Bäckerei Tillmann",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Insolvenz: Für Bäckerei Gräf soll es weitergehen",
@@ -240,7 +261,8 @@
 "region": null,
 "firma": "Bäckerei Gräf",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "„Es geht weiter“: Die insolvente Bäckerei Gräf in Seukendorf hat einen Investor",
@@ -251,7 +273,8 @@
 "region": null,
 "firma": "Bäckerei Gräf",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Große Traditionsbäckerei beantragt Insolvenz: Hunderte Mitarbeiter betroffen",
@@ -262,7 +285,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Nach 40 Jahren: Traditionsbäckerei mit 59 Filialen meldet Insolvenz an - T-Online",
@@ -273,7 +297,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckerei Moos ist insolvent: 59 Filialen, auch bei Rewe und Edeka",
@@ -284,7 +309,8 @@
 "region": null,
 "firma": "Bäckerei Moos",
 "erfasst": "2026-12-13",
-"duplikat": true
+"duplikat": true,
+"ort": null
 },
 {
 "titel": "Cinnamood in Hamburg: Zimtschneckenbäckerei meldet Insolvenz an",
@@ -295,7 +321,8 @@
 "region": "Hamburg",
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Millahn-Insolvenz: Mehrere Interessenten für Elmshorner Traditionsbäcker",
@@ -306,7 +333,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckerei Moos droht Insolvenz: Das ist der Grund",
@@ -318,7 +346,8 @@
 "firma": "Bäckerei Moos",
 "erfasst": "2026-12-13",
 "duplikat": false,
-"weitere_berichte": 8
+"weitere_berichte": 12,
+"ort": null
 },
 {
 "titel": "Bekannte Bäckereikette meldet Insolvenz an – Hunderte Jobs und 59 Filialen betroffen",
@@ -329,7 +358,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckerei Moos: Schutzschirmverfahren wegen drohender Insolvenz",
@@ -340,7 +370,8 @@
 "region": null,
 "firma": "Bäckerei Moos",
 "erfasst": "2026-12-13",
-"duplikat": true
+"duplikat": true,
+"ort": null
 },
 {
 "titel": "Insolvenz: Bäckerei Moos aus Aßlar beantragt Sanierung in Eigenverwaltung",
@@ -351,7 +382,8 @@
 "region": null,
 "firma": "Bäckerei Moos",
 "erfasst": "2026-12-13",
-"duplikat": true
+"duplikat": true,
+"ort": null
 },
 {
 "titel": "Insolvenz beantragt: Große Bäckereikette aus Hessen mit Problemen – 500 Mitarbeiter bangen um Jobs",
@@ -362,7 +394,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Traditionsbäcker Lampe insolvent: Filial-Schließung in Weißenfels beschlossen",
@@ -373,7 +406,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckereien-Sterben geht weiter: Jetzt muss Moos aus Hessen mit 59 Filialen Insolvenz anmelden",
@@ -384,7 +418,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Exklusivbericht aus Aßlar: Bäckerei Moos steht vor Insolvenzverfahren",
@@ -395,7 +430,8 @@
 "region": null,
 "firma": "Bäckerei Moos",
 "erfasst": "2026-12-13",
-"duplikat": true
+"duplikat": true,
+"ort": null
 },
 {
 "titel": ":newstime - 480 Mitarbeiter betroffen: Große Bäckerei-Kette insolvent",
@@ -406,7 +442,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Große Bäckerei-Kette mit 59 Filialen und 480 Mitarbeitern insolvent",
@@ -417,7 +454,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckereisterben in Deutschland: Energie, Personal, Konkurrenz – warum Traditionsbetriebe insolvent gehen",
@@ -428,7 +466,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Insolvenz: Bäckerei Lampe schließt 15 Filialen",
@@ -439,7 +478,8 @@
 "region": null,
 "firma": "Bäckerei Lampe",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Nach 147 Jahren insolvent: Bäckerei-Kette schließt 15 Filialen und streicht zahlreiche Arbeitsplätze",
@@ -450,7 +490,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Nach Millahn-Insolvenz in Elmshorn: Darum rutschen Handwerksbäcker in die Krise",
@@ -461,7 +502,8 @@
 "region": "Schleswig-Holstein",
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": "Elmshorn"
 },
 {
 "titel": "Die Bäckerei Millahn ist insolvent: Was passiert jetzt mit den Dorf-Filialen bei Elmshorn?",
@@ -472,7 +514,8 @@
 "region": "Schleswig-Holstein",
 "firma": "Bäckerei Millahn",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": "Elmshorn"
 },
 {
 "titel": "Insolvenz bei Traditionsbäckerei im Kreis Neumarkt: Was passiert mit den sechs Standorten?",
@@ -483,7 +526,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Pleite-Bäckerei aus Elmshorn: Käufersuche bei Millahn macht Hoffnung für Weiterbetrieb",
@@ -494,7 +538,8 @@
 "region": "Schleswig-Holstein",
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": "Elmshorn"
 },
 {
 "titel": "Nächste große Familienbäckerei ist pleite",
@@ -505,7 +550,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Wie es nun weitergeht: Traditionsbäckerei aus Hamburger Umgebung insolvent - t-online – Hamburg",
@@ -516,7 +562,8 @@
 "region": "Hamburg",
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Traditionsbäckerei mit 12 Filialen pleite: Was jetzt aus der Kette wird",
@@ -527,7 +574,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Elmshorns Traditionsbäckerei Millahn ist pleite – aber es gibt wieder Hoffnung",
@@ -538,7 +586,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Insolvenz bei Bäckerei mit 11 Filialen: Traditionsbetrieb aus Elmshorn kämpft ums Überleben",
@@ -549,7 +598,8 @@
 "region": "Schleswig-Holstein",
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": "Elmshorn"
 },
 {
 "titel": "Insolvenz bei Bäckerei in Elmshorn: 66 Millahn-Mitarbeiter bangen um ihre Jobs",
@@ -560,7 +610,8 @@
 "region": "Schleswig-Holstein",
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": "Elmshorn"
 },
 {
 "titel": "Landkreis Kulmbach: So geht es der Bäckerei Dumler nach der Insolvenz",
@@ -571,7 +622,8 @@
 "region": null,
 "firma": "Bäckerei Dumler",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Schieflage: Genuss-Bäckerei Tillmann meldet Insolvenz an",
@@ -582,7 +634,8 @@
 "region": null,
 "firma": "Bäckerei Tillmann",
 "erfasst": "2026-12-13",
-"duplikat": true
+"duplikat": true,
+"ort": null
 },
 {
 "titel": "Nächste Bäckerei-Kette rutscht in die Insolvenz: Mehr als 100 Jobs in Gefahr - T-Online",
@@ -593,7 +646,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckerei-Krise geht weiter: Nächster Familienbetrieb zahlungsunfähig",
@@ -604,7 +658,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Nächste Bäckerei-Kette pleite: 8 Filialen und 105 Mitarbeiter betroffen",
@@ -615,7 +670,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckerei Tillmann aus Balve insolvent: 105 Mitarbeitende betroffen",
@@ -627,7 +683,8 @@
 "firma": "Bäckerei Tillmann",
 "erfasst": "2026-12-13",
 "duplikat": false,
-"weitere_berichte": 2
+"weitere_berichte": 3,
+"ort": null
 },
 {
 "titel": "Existiert seit 5 Generationen: Traditionsbäckerei meldet Insolvenz an",
@@ -638,7 +695,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Vier Filialen in Franken: Bäckerei ist insolvent – nach 263 Jahren",
@@ -649,7 +707,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Back-Handwerk in der Krise: Bäckerei-Kette nach 157 Jahren pleite",
@@ -660,7 +719,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Seukendorf: Traditionsbäckerei Gräf stellt Insolvenzantrag",
@@ -671,7 +731,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Familienbetrieb in fünfter Generation: Traditionsbäckerei ist insolvent - T-Online",
@@ -682,7 +743,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Insolvenz angemeldet: Traditionsbäckerei im Landkreis Neumarkt kämpft ums Überleben",
@@ -693,7 +755,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Neuer Bäcker im DLZ + Musikschule „Greifmusic“ insolvent + UBB und GFC sind Partner",
@@ -704,7 +767,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Gestiegene Kosten und Streit: Bäckerei Gräf aus Seukendorf meldet Insolvenz an",
@@ -715,7 +779,8 @@
 "region": null,
 "firma": "Bäckerei Gräf",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Traditionsbäcker vor dem Aus – Lupburger Bäckerei Maier GmbH stellt Insolvenzantrag",
@@ -726,7 +791,8 @@
 "region": null,
 "firma": "Bäckerei Maier GmbH",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckerei Michely stellt Insolvenzantrag: Rund 100 Beschäftigte betroffen",
@@ -737,7 +803,8 @@
 "region": null,
 "firma": "Bäckerei Michely",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Nach 23 Jahren: Bäckerei-Kette aus Norddeutschland ist insolvent – und steht exemplarisch für viele weitere",
@@ -748,7 +815,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckereikette ist insolvent: Rund 100 Jobs sind von der Insolvenz betroffen - T-Online",
@@ -759,7 +827,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Fast 100 Jobs in Gefahr: Beliebte Bäckerei rutscht in die Insolvenz",
@@ -770,7 +839,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Branchenkrise: Bäckerei Michely meldet Insolvenz – Mitarbeitende bangen um Zukunft",
@@ -781,7 +851,8 @@
 "region": null,
 "firma": "Bäckerei Michely",
 "erfasst": "2026-12-13",
-"duplikat": true
+"duplikat": true,
+"ort": null
 },
 {
 "titel": "Familienbäckerei aus dem Norden ist insolvent – 100 Mitarbeiter betroffen - t-online – Hamburg",
@@ -792,7 +863,8 @@
 "region": "Hamburg",
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckerei-Kette insolvent: So viele Jobs stehen auf der Kippe",
@@ -803,7 +875,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckerei Michely insolvent: Was wird aus den Filialen?",
@@ -814,7 +887,8 @@
 "region": null,
 "firma": "Bäckerei Michely",
 "erfasst": "2026-12-13",
-"duplikat": true
+"duplikat": true,
+"ort": null
 },
 {
 "titel": "Stuvenborn: Bäckerei Michely insolvent - 100 Jobs vorerst gesichert",
@@ -826,7 +900,8 @@
 "firma": "Bäckerei Michely",
 "erfasst": "2026-12-13",
 "duplikat": false,
-"weitere_berichte": 6
+"weitere_berichte": 9,
+"ort": null
 },
 {
 "titel": "Schieflage: Bäckerei Michely stellt Insolvenzantrag",
@@ -837,7 +912,8 @@
 "region": null,
 "firma": "Bäckerei Michely",
 "erfasst": "2026-12-13",
-"duplikat": true
+"duplikat": true,
+"ort": null
 },
 {
 "titel": "Insolvenz: Dietlinger Bäckerei Augenstein muss schließen - Wirtschaft - Pforzheimer-Zeitung - PZ-news.de",
@@ -848,7 +924,8 @@
 "region": null,
 "firma": "Bäckerei Augenstein",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Unternehmen für Bäckerei-Design ist insolvent: 138 Mitarbeiter betroffen",
@@ -859,7 +936,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "138 Mitarbeiter betroffen: Bäckerei-Ausstatter beantragt Insolvenz - T-Online",
@@ -870,7 +948,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "\"Badgasteiner Dorfbäckerei\" rutscht wieder in die Insolvenz",
@@ -881,7 +960,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Zweite Pleite einer ambitionierten Bäckerei",
@@ -892,7 +972,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Gute Nachrichten: Binger Stamm-Bäckerei nach Insolvenz gerettet und backt weiter",
@@ -903,7 +984,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "60 Bäckereien im letzten halben Jahr insolvent: Warum immer mehr Bäcker schließen",
@@ -914,7 +996,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Traditionsreiche deutsche Bäckereikette meldet nach über 120 Jahren Insolvenz an",
@@ -925,7 +1008,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Kunden mobilisieren Hilfe für insolvente Bäckerei Messing - Ist die Rettung möglich?",
@@ -936,7 +1020,8 @@
 "region": null,
 "firma": "Bäckerei Messing",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Nach Insolvenz: Traditionsbäckerei schließt Filialen – Mitarbeiter verlieren Jobs - T-Online",
@@ -947,7 +1032,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "1935 gegründet: Fränkische Bäckerei für immer dicht - Insolvenzverwalter erklärt Aus",
@@ -958,7 +1044,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Insolvenz: Sohn übernimmt Bäckerei Neff",
@@ -969,7 +1056,8 @@
 "region": null,
 "firma": "Bäckerei Neff",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "20 Jobs in Gefahr: Traditionsbäckerei meldet Insolvenz an",
@@ -980,7 +1068,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bio-Bäckerei im Saarland meldet Insolvenz an – wie geht es mit den Filialen weiter?",
@@ -991,7 +1080,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckerei in Königs Wusterhausen: Sechs „Wahl“-Filialen nach Insolvenz gefährdet",
@@ -1002,7 +1092,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckerei Wahl insolvent: Bäckersterben in Brandenburg? So ernst ist die Lage",
@@ -1013,7 +1104,8 @@
 "region": null,
 "firma": "Bäckerei Wahl",
 "erfasst": "2026-12-13",
-"duplikat": true
+"duplikat": true,
+"ort": null
 },
 {
 "titel": "Insolvenz Bäckerei Wahl: Was Beschäftigte jetzt wissen sollten und warum gerade jetzt ein Betriebsrat wichtig sein kann",
@@ -1024,7 +1116,8 @@
 "region": null,
 "firma": "Bäckerei Wahl",
 "erfasst": "2026-12-13",
-"duplikat": true
+"duplikat": true,
+"ort": null
 },
 {
 "titel": "54 Filialen, 400 Mitarbeiter – nächste Traditionsbäckerei meldet Insolvenz an",
@@ -1035,7 +1128,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckerei Wahl insolvent - Betrieb geht vorerst weiter",
@@ -1046,7 +1140,8 @@
 "region": null,
 "firma": "Bäckerei Wahl",
 "erfasst": "2026-12-13",
-"duplikat": true
+"duplikat": true,
+"ort": null
 },
 {
 "titel": "Deutsche Bäckereikette meldet Insolvenz an: Mehreren Filialen droht jetzt die Schließung",
@@ -1057,7 +1152,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckerei Wahl: Insolvenz, erste Filialen schließen",
@@ -1069,7 +1165,8 @@
 "firma": "Bäckerei Wahl",
 "erfasst": "2026-12-13",
 "duplikat": false,
-"weitere_berichte": 8
+"weitere_berichte": 12,
+"ort": null
 },
 {
 "titel": "Bäckerei Wahl meldet Insolvenz an und verkleinert Filialnetz",
@@ -1080,7 +1177,8 @@
 "region": null,
 "firma": "Bäckerei Wahl",
 "erfasst": "2026-12-13",
-"duplikat": true
+"duplikat": true,
+"ort": null
 },
 {
 "titel": "Mehrere Filialen in Berlin und Brandenburg schließen Bäckereikette Wahl meldet Insolvenz an",
@@ -1091,7 +1189,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Mehrere Filialen in Berlin und Brandenburg betroffen: Große Bäckerei-Kette insolvent",
@@ -1102,7 +1201,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Große Bäckerei-Kette ist insolvent: Zukunft für 400 Mitarbeiter und 50 Standorte ungewiss - T-Online",
@@ -1113,7 +1213,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckereien unter Druck: Bereits 63 Insolvenzen in diesem Jahr – das sind die Gründe",
@@ -1124,7 +1225,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Insolvenz-Welle bei Bäckereien: 40 Prozent mehr Pleiten – Schuld ist ein neuer Einkaufstrend",
@@ -1135,7 +1237,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Nach Insolvenz der Karlsruher Bäckerei Neff: Unternehmen sucht nach einem Investor - ka-news",
@@ -1146,7 +1249,8 @@
 "region": null,
 "firma": "Bäckerei Neff",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Zahl der Bäckerei-Insolvenzen um 40 Prozent gestiegen – OWL drohen weitere Schließungen",
@@ -1157,7 +1261,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Insolvenz bei Bäckereien: Zu hohe Kosten, Sparverhalten und Discounter machen sich bemerkbar",
@@ -1168,7 +1273,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Insolvenz: Bäckerei-Pleiten in Deutschland um 40 Prozent gestiegen",
@@ -1179,7 +1285,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckereien: Insolvenzen nehmen deutlich zu - Backstationen boomen",
@@ -1190,7 +1297,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Einzelhandel: Mehr Bäckereien in Deutschland melden Insolvenz an",
@@ -1201,7 +1309,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Strukturwandel: Zahl der Bäckerei-Insolvenzen deutlich gestiegen",
@@ -1212,7 +1321,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Weitere Bäckereien insolvent – doch es gibt auch Gewinner",
@@ -1223,7 +1333,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Traditions-Bäcker im Raum München insolvent – doch mehrere Filialen können gerettet werden",
@@ -1234,7 +1345,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Insolvente Bäckerei Hansen: Andresen rettet 75 von 120 Arbeitsplätzen",
@@ -1245,7 +1357,8 @@
 "region": null,
 "firma": "Bäckerei Hansen",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Nächste Bäckerei mit 44 Filialen muss Insolvenz anmelden",
@@ -1256,7 +1369,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Seit 1889 gebacken, nun Insolvenz: Diese Traditionsbäckerei ist am Ende",
@@ -1267,7 +1381,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Nach Insolvenz: „Bäcker Björn“ Weiermann wagt Neuanfang in Beckum",
@@ -1278,7 +1393,8 @@
 "region": null,
 "firma": "Bäcker Björn",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Traditionsbäckerei bei München insolvent: Zehn Filialen machen dicht – auch Backstube",
@@ -1289,7 +1405,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Insolvenz bei HBK: So geht es jetzt mit dem Traditionsbäcker aus Halberstadt weiter",
@@ -1300,7 +1417,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäcker Lampe in Insolvenz: Wie weiter mit 44 Filialen in Thüringen, Sachsen und Sachsen-Anhalt?",
@@ -1311,7 +1429,8 @@
 "region": null,
 "firma": "Bäcker Lampe",
 "erfasst": "2026-12-13",
-"duplikat": true
+"duplikat": true,
+"ort": null
 },
 {
 "titel": "Nach 147 Jahren: Deutsche Bäckereikette meldet Insolvenz an - 44 Filialen in Gefahr - T-Online",
@@ -1322,7 +1441,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Handwerk in der Krise: Bäckerei Lampe im vorläufigen Insolvenzverfahren - Jobs in Sangerhausen betroffen",
@@ -1333,7 +1453,8 @@
 "region": null,
 "firma": "Bäckerei Lampe",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Familienbäckerei in sechster Generation insolvent – drei ostdeutsche Bundesländer betroffen",
@@ -1344,7 +1465,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Traditionsbäckerei „Der Bäcker Lampe“ meldet Insolvenz an: Betrieb läuft vorerst weiter – 12 Filialen in Halle (Saale) betroffen",
@@ -1356,7 +1478,8 @@
 "firma": "Bäcker Lampe",
 "erfasst": "2026-12-13",
 "duplikat": false,
-"weitere_berichte": 2
+"weitere_berichte": 3,
+"ort": null
 },
 {
 "titel": "Binger Stamm-Bäckerei hat vorläufige Insolvenz angemeldet",
@@ -1367,7 +1490,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Nach Insolvenz von Traditionsbäckerei: Supermarkt-Tochter übernimmt zehn Filialen bei München",
@@ -1378,7 +1502,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Unternehmen aus Neukirchen-Vluyn: Biobäckerei Schomaker ist insolvent – so geht es weiter",
@@ -1389,7 +1514,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Insolvenz bei Karlsruher Traditionsbäcker: So ist die Lage bei Neff",
@@ -1400,7 +1526,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Filialen sind auch bei Rewe, Norma und Obi vertreten: Bäckereikette ist insolvent",
@@ -1411,7 +1538,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Neueröffnung: Nach Kayser-Insolvenz übernimmt neue Bäckerei an Frankfurter Straße - Come-on",
@@ -1422,7 +1550,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "⛵Positive Aussichten für insolvente Mecklenburger Backstuben & Übernachten wie im Märchenschloss",
@@ -1433,7 +1562,8 @@
 "region": "Mecklenburg-Vorpommern",
 "firma": "Mecklenburger Backstuben",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Traditionsbäckerei Keim & Brecht stellt Insolvenzantrag",
@@ -1444,7 +1574,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckerei-Kette mit 12 Filialen in Deutschland und 150 Mitarbeitern ist insolvent",
@@ -1455,7 +1586,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Mittelbiberach: Traditionsbäckerei Keim & Brecht stellt Insolvenzantrag",
@@ -1466,7 +1598,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Nach 96 Jahren: Älteste Filiale von insolventer Bäckerei Hansen Mürwik wird geschlossen",
@@ -1477,7 +1610,8 @@
 "region": null,
 "firma": "Bäckerei Hansen Mürwik",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "„Schwarz“ kassiert - Kellner sollen Bäcker in Konkurs getrieben haben",
@@ -1488,7 +1622,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Letzte Filialen schließen: Traditions-Bäckerei verschwindet nach Insolvenz aus Deutschland",
@@ -1499,7 +1634,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckerei in Rheinsberg: Landbäckerei Janke raus aus der Insolvenz, so geht es weiter",
@@ -1510,7 +1646,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Insolvenzwelle: Schon wieder eine große Bäckerei-Kette mit 35 Filialen pleite",
@@ -1521,7 +1658,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Regensburg: Traditionsbäckerei Schwarzer stellt Insolvenzantrag",
@@ -1532,7 +1670,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Ein Regensburger Original in Schieflage: Bäckerei Schwarzer stellt Insolvenzantrag",
@@ -1543,7 +1682,8 @@
 "region": null,
 "firma": "Bäckerei Schwarzer",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Großbäckerei ist insolvent: Verfahren in Eigenverantwortung soll „langfristige Lösung“ bringen",
@@ -1554,7 +1694,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Die nächste Bäckerei-Kette ist insolvent",
@@ -1565,7 +1706,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Der Tag: Insolvenz: Traditions-Bäckerei schließt alle Filialen - n-tv.de",
@@ -1576,7 +1718,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Insolvenz der Wodantaler Landbäckerei: Für diese Bäckerei-Filiale geht es weiter",
@@ -1587,7 +1730,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Karlsruher Traditions-Bäckerei Neff meldet Insolvenz an - ka-news",
@@ -1598,7 +1742,8 @@
 "region": null,
 "firma": "Bäckerei Neff",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "19 Standorte, 200 Mitarbeiter: Familiengeführte Traditionsbäckerei ist nach über 120 Jahren insolvent",
@@ -1609,7 +1754,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Zwei Filialen in Pforzheim: Traditionsbäckerei Neff aus Karlsruhe stellt Insolvenzantrag in Eigenverwaltung - PZ-news.de",
@@ -1620,7 +1766,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Mannheimer Brezelbäcker insolvent – wie es nun weitergeht",
@@ -1631,7 +1778,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Domstollenbäckerei in Halberstadt insolvent: Was Kunden jetzt wissen müssen",
@@ -1642,7 +1790,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckerei der Halberstädter Domstollen insolvent",
@@ -1653,7 +1802,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckerei-Kette mit 22 Filialen meldet Insolvenz an",
@@ -1664,7 +1814,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Erst Wurst, jetzt Brot: Insolvenz bei DDR-Bäckerei-Kette - 120 Arbeitsplätze betroffen",
@@ -1675,7 +1826,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Insolvenz: Großbäckerei HBK ist pleite – doch macht ein Unternehmen Hoffnung - T-Online",
@@ -1686,7 +1838,8 @@
 "region": null,
 "firma": "Großbäckerei HBK",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Insolvenz-Schock bei HBK: Traditionsbäckerei kämpft um Zukunft",
@@ -1697,7 +1850,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Mecklenburger Backstuben: Insolvenzverfahren verschoben – Löhne weiter gezahlt",
@@ -1708,7 +1862,8 @@
 "region": "Mecklenburg-Vorpommern",
 "firma": "Mecklenburger Backstuben",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Nach Insolvenz: Am Bahnhof Klanxbüll zieht wieder ein Bäcker ein",
@@ -1719,7 +1874,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Traditionsbäckerei aus Kupferberg meldet Insolvenz an",
@@ -1742,7 +1898,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Bäckerei Ebbinghoff ist insolvent: Filialen bleiben geöffnet",
@@ -1753,7 +1910,8 @@
 "region": null,
 "firma": "Bäckerei Ebbinghoff",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Insolvente Bäckerei Hansen Mürwik: Investoren wollen gesamten Betrieb bei Flensburg übernehmen",
@@ -1764,7 +1922,8 @@
 "region": "Schleswig-Holstein",
 "firma": "Bäckerei Hansen Mürwik",
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": "Flensburg"
 },
 {
 "titel": "Mit \"Bäckerboxen\" aus der Insolvenz: Wie ein Bäcker mit Automaten expandiert",
@@ -1775,7 +1934,8 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 },
 {
 "titel": "Rettung vor der Pleite: Erfolgreiche Bäckerboxen in Stapel",
@@ -1786,6 +1946,7 @@
 "region": null,
 "firma": null,
 "erfasst": "2026-12-13",
-"duplikat": false
+"duplikat": false,
+"ort": null
 }
 ]

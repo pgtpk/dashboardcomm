@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-13T07:28+00:00",
+ "erstellt": "2026-12-13T07:38+00:00",
  "quellen_status": [
   {
    "name": "Erzeugerpreise Mahl- und Schälmühlen",
@@ -63,13 +63,13 @@
   },
   {
    "name": "OpenStreetMap Hamburg",
-   "ok": false,
-   "hinweis": "Overpass: Expecting value: line 1 column 1 (char 0)"
+   "ok": true,
+   "hinweis": "618 Bäckereien"
   },
   {
    "name": "OpenStreetMap Bremen",
-   "ok": false,
-   "hinweis": "Overpass: Expecting value: line 1 column 1 (char 0)"
+   "ok": true,
+   "hinweis": "288 Bäckereien"
   },
   {
    "name": "OpenStreetMap Niedersachsen",
@@ -94,7 +94,7 @@
   {
    "name": "Nachrichten: Google News (RSS)",
    "ok": true,
-   "hinweis": "9/9 Abfragen, 474 Artikel"
+   "hinweis": "9/9 Abfragen, 473 Artikel"
   },
   {
    "name": "Nachrichten: GDELT",
