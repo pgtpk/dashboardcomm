@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-12T22:24+00:00",
+ "erstellt": "2026-12-13T07:21+00:00",
  "quellen_status": [
   {
    "name": "Erzeugerpreise Mahl- und Schälmühlen",
@@ -73,8 +73,8 @@
   },
   {
    "name": "OpenStreetMap Niedersachsen",
-   "ok": true,
-   "hinweis": "3444 Bäckereien"
+   "ok": false,
+   "hinweis": "Overpass: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "name": "OpenStreetMap Schleswig-Holstein",
@@ -83,13 +83,23 @@
   },
   {
    "name": "OpenStreetMap Mecklenburg-Vorpommern",
-   "ok": true,
-   "hinweis": "632 Bäckereien"
+   "ok": false,
+   "hinweis": "Overpass: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "name": "Bundesgesetzblatt (RSS)",
    "ok": true,
    "hinweis": "500 Einträge"
+  },
+  {
+   "name": "Nachrichten: Google News (RSS)",
+   "ok": true,
+   "hinweis": "9/9 Abfragen, 474 Artikel"
+  },
+  {
+   "name": "Nachrichten: GDELT",
+   "ok": false,
+   "hinweis": "https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
   }
  ]
 }
