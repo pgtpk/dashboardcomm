@@ -77,5 +77,6 @@ def test_insolvenzradar():
     alle = ins.zusammenfuehren([], t, date(2026, 12, 13))
     a = ins.auswerten(alle, date(2026, 12, 13))
     assert a["nord_365"] == 2 and a["je_land_365"] == {"Mecklenburg-Vorpommern": 1, "Schleswig-Holstein": 1}
+    assert {f["name"] for f in a["nord"]} == {"Mecklenburger Backstuben", "Bäckerei Müller"}
     assert ins.firma("Bäckerei Müller aus Lübeck ist insolvent") == "Bäckerei Müller"
     assert len(a["bundesweit"]) == 1

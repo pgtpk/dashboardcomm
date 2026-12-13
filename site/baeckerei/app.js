@@ -270,16 +270,19 @@ function renderInsolvenzen() {
   if (!I) { $("insolvenz-titel").textContent = "Insolvenzradar folgt mit dem nächsten Lauf"; return; }
   const laender = Object.entries(I.je_land_365 || {}).sort((a, b) => b[1] - a[1]);
   $("insolvenz-titel").textContent = I.nord_365
-    ? `${I.nord_365} Bäckerei-Insolvenz${I.nord_365 > 1 ? "en" : ""} in Norddeutschland in den Medien in 12 Monaten`
-      + (laender.length > 1 ? ` – die meisten in ${laender[0][0]}` : laender.length ? ` – in ${laender[0][0]}` : "") + `; ${I.nord_90} davon in den letzten 90 Tagen`
-    : `Keine gemeldete Bäckerei-Insolvenz in Norddeutschland in 12 Monaten – bundesweit ${I.bund_90} in 90 Tagen`;
-  const zeile = (a) => `<tr><td class="num">${datum(a.datum)}</td><td><a href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.firma || a.titel)}</a>
-    ${a.firma ? `<br><span class="klein">${esc(a.titel)}</span>` : ""}</td><td>${esc(a.region || "")}<br><span class="klein">${esc(a.quelle)}${a.weitere_berichte ? ` · +${a.weitere_berichte} weitere Berichte` : ""}</span></td></tr>`;
+    ? `${I.nord_365} ${I.nord_365 > 1 ? "Insolvenzfälle" : "Insolvenzfall"} bei Bäckereien in Norddeutschland in 12 Monaten`
+      + (laender.length > 1 ? ` – die meisten in ${laender[0][0]}` : laender.length ? ` – in ${laender[0][0]}` : "")
+      + `; ${I.nord_90} davon neu in den letzten 90 Tagen`
+    : `Kein gemeldeter Insolvenzfall in Norddeutschland in 12 Monaten – bundesweit ${I.bund_90} Meldungen in 90 Tagen`;
+  const zeile = (f) => `<tr><td class="num">${datum(f.letzte)}${f.erste !== f.letzte ? `<br><span class="klein">seit ${datum(f.erste)}</span>` : ""}</td>
+    <td><strong>${esc(f.name || (f.ort ? `Bäckerei in ${f.ort}` : "Bäckerei (ohne Namen)"))}</strong><br>
+    <a class="klein" href="${esc(f.link)}" target="_blank" rel="noopener">${esc(f.titel)}</a></td>
+    <td>${esc(f.region || "")}<br><span class="klein">${f.berichte} Bericht${f.berichte > 1 ? "e" : ""} · ${esc(f.quelle)}</span></td></tr>`;
   $("insolvenz-nord").innerHTML = I.nord.length
-    ? `<thead><tr><th>Datum</th><th>Betrieb / Schlagzeile</th><th>Land · Quelle</th></tr></thead><tbody>${I.nord.slice(0, 15).map(zeile).join("")}</tbody>`
+    ? `<thead><tr><th>Letzter Bericht</th><th>Betrieb · neueste Schlagzeile</th><th>Land · Berichte</th></tr></thead><tbody>${I.nord.slice(0, 12).map(zeile).join("")}</tbody>`
     : `<tbody><tr><td class="leer">Keine Meldungen mit norddeutschem Ortsbezug.</td></tr></tbody>`;
   $("insolvenz-bund").innerHTML = I.bundesweit.length
-    ? I.bundesweit.slice(0, 10).map((a) => `<li>${datum(a.datum)} · <a href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.titel)}</a> <span class="klein">${esc(a.quelle)}</span></li>`).join("")
+    ? I.bundesweit.slice(0, 10).map((f) => `<li>${datum(f.letzte)} · <a href="${esc(f.link)}" target="_blank" rel="noopener">${esc(f.titel)}</a> <span class="klein">${esc(f.quelle)}</span></li>`).join("")
     : `<li class="klein">Keine weiteren Meldungen.</li>`;
 }
 

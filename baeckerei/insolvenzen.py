@@ -44,13 +44,25 @@ ABFRAGEN = [
 ]
 
 
-def _region(text: str) -> str | None:
+LAND_NAMEN = {"hamburg", "bremen", "niedersachsen", "schleswig-holstein", "mecklenburg", "vorpommern", "mecklenburger"}
+
+
+def _ort(text: str) -> tuple[str | None, str | None]:
+    """(Land, Ort) – Städte haben Vorrang vor Ländernamen."""
     t = text.lower()
+    land_treffer = None
     for land, orte in LAENDER_ORTE.items():
         for o in orte:
             if re.search(rf"(?<![a-zäöüß]){re.escape(o)}(?![a-zäöüß])", t):
-                return land
-    return None
+                if o in LAND_NAMEN:
+                    land_treffer = land_treffer or land
+                else:
+                    return land, o.title()
+    return land_treffer, None
+
+
+def _region(text: str) -> str | None:
+    return _ort(text)[0]
 
 
 def firma(titel: str) -> str | None:
@@ -115,7 +127,11 @@ def filtern(artikel: list[dict]) -> list[dict]:
         t = a["titel"]
         if not (re.search(BAECKER, t, re.I) and re.search(INSOLVENZ, t, re.I)):
             continue
-        treffer.append({**a, "region": _region(f"{t} {a.get('text', '')}"), "firma": firma(t)})
+        land, ort = _ort(t)
+        if not land:
+            land, ort2 = _ort(f"{t} {a.get('text', '')}")
+            ort = ort or ort2
+        treffer.append({**a, "region": land, "ort": ort, "firma": firma(t)})
     return treffer
 
 
@@ -147,19 +163,79 @@ def zusammenfuehren(bestand: list[dict], neu: list[dict], heute: date, max_tage:
     return alle
 
 
+STOP = {"Bäckerei", "Backstube", "Backstuben", "Bäcker", "Konditorei", "Backhaus", "Großbäckerei", "Insolvenz", "Die", "Der", "Das"}
+
+
+def _schluessel(name: str) -> str:
+    teile = [w for w in re.split(r"[\s\-]+", name) if w and w not in STOP]
+    return (teile[0] if teile else name).lower()
+
+
+def faelle_bilden(artikel: list[dict]) -> list[dict]:
+    """Berichte zu Fällen bündeln: gleicher Firmenname (auch nur im Text erwähnt)
+    oder – ohne Namen – gleicher Ort innerhalb von 120 Tagen."""
+    namen = {}
+    for a in artikel:
+        if a.get("firma"):
+            namen.setdefault(_schluessel(a["firma"]), a["firma"])
+    faelle = []
+    for a in sorted(artikel, key=lambda a: a["datum"]):
+        key = next((k for k in namen if re.search(rf"(?<![a-zäöüß]){re.escape(k)}", a["titel"].lower())), None)
+        name = namen.get(key) if key else None
+        fall = None
+        for f in faelle:
+            if key and f["key"] == key:
+                fall = f
+            elif not key and a.get("ort") and f["ort"] == a.get("ort") and \
+                    (date.fromisoformat(a["datum"]) - date.fromisoformat(f["letzte"])).days <= 120:
+                fall = f
+            if fall:
+                break
+        if fall is None and key is None and a.get("ort"):
+            # ein späterer Bericht mit Namen am selben Ort übernimmt den Fall
+            pass
+        if fall is None:
+            fall = {"key": key or f"ort:{a.get('ort') or a['titel'][:40]}", "name": name, "ort": a.get("ort"),
+                    "region": a.get("region"), "erste": a["datum"], "letzte": a["datum"], "berichte": 0,
+                    "titel": a["titel"], "link": a["link"], "quelle": a["quelle"]}
+            faelle.append(fall)
+        fall["berichte"] += 1
+        fall["letzte"] = a["datum"]
+        fall["titel"], fall["link"], fall["quelle"] = a["titel"], a["link"], a["quelle"]
+        fall["name"] = fall["name"] or name
+        fall["ort"] = fall["ort"] or a.get("ort")
+        fall["region"] = fall["region"] or a.get("region")
+    # Ortsfälle ohne Namen mit einem Namensfall am selben Ort zusammenlegen
+    benannt = {f["ort"]: f for f in faelle if f["name"] and f["ort"]}
+    ergebnis = []
+    for f in faelle:
+        ziel = benannt.get(f["ort"]) if not f["name"] and f["ort"] else None
+        if ziel and abs((date.fromisoformat(f["erste"]) - date.fromisoformat(ziel["erste"])).days) <= 180:
+            ziel["berichte"] += f["berichte"]
+            ziel["erste"] = min(ziel["erste"], f["erste"])
+            if f["letzte"] > ziel["letzte"]:
+                ziel["letzte"], ziel["titel"], ziel["link"], ziel["quelle"] = f["letzte"], f["titel"], f["link"], f["quelle"]
+            continue
+        ergebnis.append(f)
+    return sorted(ergebnis, key=lambda f: f["letzte"], reverse=True)
+
+
 def auswerten(alle: list[dict], heute: date) -> dict:
-    faelle = [a for a in alle if not a.get("duplikat")]
-    nord = [a for a in faelle if a.get("region")]
-    def seit(tage, xs):
-        return [a for a in xs if (heute - date.fromisoformat(a["datum"])).days <= tage]
+    eindeutig = [a for a in alle if not a.get("duplikat")]
+    nord = faelle_bilden([a for a in eindeutig if a.get("region")])
+    bund = faelle_bilden([a for a in eindeutig if not a.get("region")])
+
+    def neu_seit(tage, xs):
+        return [f for f in xs if (heute - date.fromisoformat(f["erste"])).days <= tage]
     je_land = {}
-    for a in seit(365, nord):
-        je_land[a["region"]] = je_land.get(a["region"], 0) + 1
+    for f in neu_seit(365, nord):
+        je_land[f["region"]] = je_land.get(f["region"], 0) + 1
     return {
-        "nord": nord[:40],
-        "bundesweit": [a for a in faelle if not a.get("region")][:15],
-        "nord_30": len(seit(30, nord)), "nord_90": len(seit(90, nord)), "nord_365": len(seit(365, nord)),
-        "bund_90": len(seit(90, faelle)),
+        "nord": nord[:30],
+        "bundesweit": bund[:15],
+        "nord_30": len(neu_seit(30, nord)), "nord_90": len(neu_seit(90, nord)), "nord_365": len(neu_seit(365, nord)),
+        "bund_90": len(neu_seit(90, bund)) + len(neu_seit(90, nord)),
+        "berichte": len(eindeutig),
         "je_land_365": je_land,
         "erster_eintrag": min((a["datum"] for a in alle), default=None),
     }
@@ -184,5 +260,8 @@ def holen(status) -> list[dict]:
         artikel += g
         status.ok("Nachrichten: GDELT", f"{len(g)} Artikel (3 Monate)")
     except Exception as exc:
-        status.fehler("Nachrichten: GDELT", exc)
+        if "429" in str(exc):
+            status.ok("Nachrichten: GDELT", "derzeit ausgelastet – Google News reicht als Hauptquelle")
+        else:
+            status.fehler("Nachrichten: GDELT", exc)
     return artikel

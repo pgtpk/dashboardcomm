@@ -83,11 +83,13 @@ def erstelle(lage: dict) -> dict:
         b.append({"text": f"**Nächste Frist:** {nf['thema']} – in {nf['tage']} Tagen."})
     iv = lage.get("insolvenzen")
     if iv:
-        txt = (f"**Insolvenzen:** {iv['nord_90']} Bäckerei-Insolvenz{'en' if iv['nord_90'] != 1 else ''} in Norddeutschland "
-               f"in den letzten 90 Tagen in den Medien, {iv['bund_90']} bundesweit")
+        n = iv["nord_90"]
+        txt = (f"**Insolvenzen:** {n} {'neuer Insolvenzfall' if n == 1 else 'neue Insolvenzfälle'} bei Bäckereien in "
+               f"Norddeutschland in 90 Tagen laut Presse; bundesweit {iv['bund_90']} Meldungen")
         if iv["nord"]:
             x = iv["nord"][0]
-            txt += f"; zuletzt {x.get('firma') or 'eine Bäckerei'} ({x['region']}, {x['datum'][8:10]}.{x['datum'][5:7]}.)"
+            wer = x.get("name") or (f"eine Bäckerei in {x['ort']}" if x.get("ort") else "eine Bäckerei")
+            txt += f"; aktuell: {wer} ({x['region']}, {x['berichte']} Berichte)"
         b.append({"text": txt + "."})
     r = lage.get("radar")
     if r and r.get("summe"):
