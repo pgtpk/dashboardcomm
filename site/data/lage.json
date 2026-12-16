@@ -138,7 +138,7 @@
       {
        "regel": "duerre_fruchtfuellung_br",
        "name": "Dürre in der Kirschentwicklung (Brasilien)",
-       "wert": 125.0,
+       "wert": 119.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -161,7 +161,7 @@
       {
        "regel": "duerre_fruchtfuellung_br",
        "name": "Dürre in der Kirschentwicklung (Brasilien)",
-       "wert": 105.0,
+       "wert": 91.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -184,7 +184,7 @@
       {
        "regel": "duerre_fruchtfuellung_br",
        "name": "Dürre in der Kirschentwicklung (Brasilien)",
-       "wert": 108.0,
+       "wert": 103.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -207,7 +207,7 @@
       {
        "regel": "duerre_fruchtfuellung_br",
        "name": "Dürre in der Kirschentwicklung (Brasilien)",
-       "wert": 109.0,
+       "wert": 104.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -230,7 +230,7 @@
       {
        "regel": "duerre_fruchtfuellung_br",
        "name": "Dürre in der Kirschentwicklung (Brasilien)",
-       "wert": 95.0,
+       "wert": 88.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -253,7 +253,7 @@
       {
        "regel": "regen_ernte_vietnam",
        "name": "Starkregen zur Ernte (Vietnam)",
-       "wert": 87.0,
+       "wert": 95.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -276,7 +276,7 @@
       {
        "regel": "nass_kolumbien",
        "name": "Anhaltende Nässe in Kolumbien",
-       "wert": 42.0,
+       "wert": 40.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -299,7 +299,7 @@
       {
        "regel": "nass_kolumbien",
        "name": "Anhaltende Nässe in Kolumbien",
-       "wert": 23.0,
+       "wert": 22.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -322,7 +322,7 @@
       {
        "regel": "duerre_ostafrika_indonesien",
        "name": "Trockenheit Ostafrika / Indonesien",
-       "wert": 81.0,
+       "wert": 104.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -345,7 +345,7 @@
       {
        "regel": "duerre_ostafrika_indonesien",
        "name": "Trockenheit Ostafrika / Indonesien",
-       "wert": 75.0,
+       "wert": 71.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -368,7 +368,7 @@
       {
        "regel": "duerre_ostafrika_indonesien",
        "name": "Trockenheit Ostafrika / Indonesien",
-       "wert": 83.0,
+       "wert": 87.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -391,7 +391,7 @@
       {
        "regel": "duerre_ostafrika_indonesien",
        "name": "Trockenheit Ostafrika / Indonesien",
-       "wert": 124.0,
+       "wert": 98.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -465,7 +465,7 @@
    "farbe_slot": 2,
    "ampel": 3,
    "ampel_label": "Kritisch",
-   "angebotsrisiko": 14.6,
+   "angebotsrisiko": 13.8,
    "puffer": {
     "stufe": "normal",
     "stand": "Annahme – mit IOC-Bilanzen und AICA-Bestandsmeldungen (Spanien) monatlich prüfen"
@@ -544,13 +544,13 @@
        "gewicht": 20,
        "metrik": "niederschlag_pct",
        "einheit": "% vom Normal",
-       "wert": 49.0,
-       "wert_beobachtet": 45.0,
+       "wert": 57.0,
+       "wert_beobachtet": 44.0,
        "stufe": 2,
        "basis": "beobachtet",
        "details": {
-        "ist_mm": 112.8,
-        "normal_mm": 228.7
+        "ist_mm": 131.8,
+        "normal_mm": 231.8
        }
       }
      ],
@@ -558,7 +558,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 49.0,
+       "wert": 57.0,
        "einheit": "% vom Normal",
        "stufe": 2,
        "hinweis": null
@@ -588,7 +588,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 78.0,
+       "wert": 81.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -622,13 +622,13 @@
        "gewicht": 6,
        "metrik": "niederschlag_pct",
        "einheit": "% vom Normal",
-       "wert": 61.0,
+       "wert": 72.0,
        "wert_beobachtet": 56.0,
        "stufe": 1,
        "basis": "beobachtet",
        "details": {
-        "ist_mm": 132.7,
-        "normal_mm": 217.9
+        "ist_mm": 158.7,
+        "normal_mm": 221.3
        }
       }
      ],
@@ -636,7 +636,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 61.0,
+       "wert": 72.0,
        "einheit": "% vom Normal",
        "stufe": 1,
        "hinweis": null
@@ -651,27 +651,9 @@
      "lat": 38.98,
      "lon": -3.93,
      "gewicht": 4,
-     "stufe": 1,
-     "stufe_label": "Beobachten",
-     "signale": [
-      {
-       "regel": "frost_winter",
-       "regel_name": "Starkfrost im Winter",
-       "region": "la_mancha",
-       "region_name": "Castilla-La Mancha (ES)",
-       "gewicht": 4,
-       "metrik": "min_tmin",
-       "einheit": "°C",
-       "wert": -4.8,
-       "wert_beobachtet": -2.3,
-       "stufe": 1,
-       "basis": "Prognose",
-       "details": {
-        "datum": "2026-12-16",
-        "prognose": true
-       }
-      }
-     ],
+     "stufe": 0,
+     "stufe_label": "Unauffällig",
+     "signale": [],
      "messungen": [
       {
        "regel": "duerre_halbjahr",
@@ -684,9 +666,9 @@
       {
        "regel": "frost_winter",
        "name": "Starkfrost im Winter",
-       "wert": -4.8,
+       "wert": -3.7,
        "einheit": "°C",
-       "stufe": 1,
+       "stufe": 0,
        "hinweis": null
       }
      ],
@@ -706,7 +688,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 97.0,
+       "wert": 93.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -736,7 +718,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 114.0,
+       "wert": 106.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -758,7 +740,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 78.0,
+       "wert": 84.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -780,7 +762,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 101.0,
+       "wert": 113.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -788,7 +770,7 @@
       {
        "regel": "frost_winter",
        "name": "Starkfrost im Winter",
-       "wert": 3.2,
+       "wert": 6.1,
        "einheit": "°C",
        "stufe": 0,
        "hinweis": null
@@ -810,7 +792,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 244.0,
+       "wert": 257.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -854,7 +836,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 77.0,
+       "wert": 85.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -862,7 +844,7 @@
       {
        "regel": "frost_winter",
        "name": "Starkfrost im Winter",
-       "wert": -3.9,
+       "wert": -0.1,
        "einheit": "°C",
        "stufe": 0,
        "hinweis": null
@@ -888,13 +870,13 @@
        "gewicht": 3,
        "metrik": "niederschlag_pct",
        "einheit": "% vom Normal",
-       "wert": 66.0,
-       "wert_beobachtet": 60.0,
+       "wert": 65.0,
+       "wert_beobachtet": 58.0,
        "stufe": 1,
        "basis": "beobachtet",
        "details": {
-        "ist_mm": 132.9,
-        "normal_mm": 200.0
+        "ist_mm": 132.8,
+        "normal_mm": 203.2
        }
       }
      ],
@@ -902,7 +884,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 66.0,
+       "wert": 65.0,
        "einheit": "% vom Normal",
        "stufe": 1,
        "hinweis": null
@@ -963,7 +945,7 @@
     "kausalkette": [
      {
       "schritt": "Ereignis",
-      "text": "Jaén (ES): 49 % des normalen Niederschlags; Sevilla/Granada (ES): 61 % des normalen Niederschlags; Fès-Meknès (MA): 66 % des normalen Niederschlags. Basis: beobachtet."
+      "text": "Jaén (ES): 57 % des normalen Niederschlags; Sevilla/Granada (ES): 72 % des normalen Niederschlags; Fès-Meknès (MA): 65 % des normalen Niederschlags. Basis: beobachtet."
      },
      {
       "schritt": "Wirkung auf die Pflanze",
@@ -971,7 +953,7 @@
      },
      {
       "schritt": "Angebot",
-      "text": "Betroffene Regionen stehen für rund 29 % der Weltproduktion; gewichteter Angebotsrisiko-Wert 14,6. Marktpuffer: normal. Zusätzlich aktiv: Starkfrost im Winter."
+      "text": "Betroffene Regionen stehen für rund 29 % der Weltproduktion; gewichteter Angebotsrisiko-Wert 13,8. Marktpuffer: normal."
      },
      {
       "schritt": "Weltmarkt",
@@ -1036,13 +1018,13 @@
       "gewicht": 20,
       "metrik": "niederschlag_pct",
       "einheit": "% vom Normal",
-      "wert": 49.0,
-      "wert_beobachtet": 45.0,
+      "wert": 57.0,
+      "wert_beobachtet": 44.0,
       "stufe": 2,
       "basis": "beobachtet",
       "details": {
-       "ist_mm": 112.8,
-       "normal_mm": 228.7
+       "ist_mm": 131.8,
+       "normal_mm": 231.8
       }
      },
      {
@@ -1053,30 +1035,13 @@
       "gewicht": 6,
       "metrik": "niederschlag_pct",
       "einheit": "% vom Normal",
-      "wert": 61.0,
+      "wert": 72.0,
       "wert_beobachtet": 56.0,
       "stufe": 1,
       "basis": "beobachtet",
       "details": {
-       "ist_mm": 132.7,
-       "normal_mm": 217.9
-      }
-     },
-     {
-      "regel": "frost_winter",
-      "regel_name": "Starkfrost im Winter",
-      "region": "la_mancha",
-      "region_name": "Castilla-La Mancha (ES)",
-      "gewicht": 4,
-      "metrik": "min_tmin",
-      "einheit": "°C",
-      "wert": -4.8,
-      "wert_beobachtet": -2.3,
-      "stufe": 1,
-      "basis": "Prognose",
-      "details": {
-       "datum": "2026-12-16",
-       "prognose": true
+       "ist_mm": 158.7,
+       "normal_mm": 221.3
       }
      },
      {
@@ -1087,13 +1052,13 @@
       "gewicht": 3,
       "metrik": "niederschlag_pct",
       "einheit": "% vom Normal",
-      "wert": 66.0,
-      "wert_beobachtet": 60.0,
+      "wert": 65.0,
+      "wert_beobachtet": 58.0,
       "stufe": 1,
       "basis": "beobachtet",
       "details": {
-       "ist_mm": 132.9,
-       "normal_mm": 200.0
+       "ist_mm": 132.8,
+       "normal_mm": 203.2
       }
      }
     ],
@@ -1120,8 +1085,8 @@
    "exposure_beispiel": true
   }
  ],
- "erstellt": "2026-12-14T20:50+00:00",
- "stichtag": "2026-12-14",
+ "erstellt": "2026-12-16T00:21+00:00",
+ "stichtag": "2026-12-16",
  "demo": false,
  "enso": {
   "phase": "el_nino",
@@ -1240,7 +1205,7 @@
   {
    "name": "Katastrophenmeldungen (GDACS)",
    "ok": true,
-   "hinweis": "210 Ereignisse"
+   "hinweis": "205 Ereignisse"
   }
  ],
  "beispiel_beschaffung": true,
@@ -1251,7 +1216,7 @@
    {
     "rohstoff": "olivenoel",
     "stufe": 3,
-    "text": "**Olivenöl:** Langanhaltende Dürre (6 Monate) in 3 Regionen mit rund 33 % der Weltproduktion. Der Weltmarkt hat noch nicht reagiert; Einkaufspreise voraussichtlich Januar 2027 – April 2027 betroffen (Konfidenz mittel)."
+    "text": "**Olivenöl:** Langanhaltende Dürre (6 Monate) in 3 Regionen mit rund 29 % der Weltproduktion. Der Weltmarkt hat noch nicht reagiert; Einkaufspreise voraussichtlich Januar 2027 – April 2027 betroffen (Konfidenz mittel)."
    },
    {
     "rohstoff": "kaffee",
@@ -1285,7 +1250,7 @@
   "uebersicht_titel": "1 von 2 Rohstoffen mit erhöhtem Einkaufspreisrisiko",
   "rohstoffe": {
    "olivenoel": {
-    "karte": "4 von 12 Anbauregionen zeigen Signale – betroffen sind rund 33 % der Weltproduktion",
+    "karte": "3 von 12 Anbauregionen zeigen Signale – betroffen sind rund 29 % der Weltproduktion",
     "preis": "Weltmarktpreis hat noch nicht reagiert (-0,6 % in 3 Monaten) – das Zeitfenster für Verhandlungen ist offen",
     "regionen": "Signale konzentrieren sich auf Spanien und Marokko; die übrigen Herkünfte sind unauffällig",
     "kalender": "Im Dezember verwundbar: Ernte & Winterregen",
