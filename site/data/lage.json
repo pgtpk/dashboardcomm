@@ -138,7 +138,7 @@
       {
        "regel": "duerre_fruchtfuellung_br",
        "name": "Dürre in der Kirschentwicklung (Brasilien)",
-       "wert": 111.0,
+       "wert": 112.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -184,7 +184,7 @@
       {
        "regel": "duerre_fruchtfuellung_br",
        "name": "Dürre in der Kirschentwicklung (Brasilien)",
-       "wert": 99.0,
+       "wert": 96.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -207,7 +207,7 @@
       {
        "regel": "duerre_fruchtfuellung_br",
        "name": "Dürre in der Kirschentwicklung (Brasilien)",
-       "wert": 104.0,
+       "wert": 102.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -230,7 +230,7 @@
       {
        "regel": "duerre_fruchtfuellung_br",
        "name": "Dürre in der Kirschentwicklung (Brasilien)",
-       "wert": 88.0,
+       "wert": 85.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -253,7 +253,7 @@
       {
        "regel": "regen_ernte_vietnam",
        "name": "Starkregen zur Ernte (Vietnam)",
-       "wert": 98.0,
+       "wert": 101.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -276,7 +276,7 @@
       {
        "regel": "nass_kolumbien",
        "name": "Anhaltende Nässe in Kolumbien",
-       "wert": 43.0,
+       "wert": 45.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -299,7 +299,7 @@
       {
        "regel": "nass_kolumbien",
        "name": "Anhaltende Nässe in Kolumbien",
-       "wert": 22.0,
+       "wert": 23.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -322,7 +322,7 @@
       {
        "regel": "duerre_ostafrika_indonesien",
        "name": "Trockenheit Ostafrika / Indonesien",
-       "wert": 82.0,
+       "wert": 77.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -368,7 +368,7 @@
       {
        "regel": "duerre_ostafrika_indonesien",
        "name": "Trockenheit Ostafrika / Indonesien",
-       "wert": 82.0,
+       "wert": 85.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -391,7 +391,7 @@
       {
        "regel": "duerre_ostafrika_indonesien",
        "name": "Trockenheit Ostafrika / Indonesien",
-       "wert": 100.0,
+       "wert": 99.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -444,6 +444,17 @@
    },
    "hypothese": null,
    "meldungen": [
+    {
+     "titel": "Green flood alert in Brazil",
+     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104216",
+     "typ": "FL",
+     "stufe": "Green",
+     "lat": -22.0702705,
+     "lon": -48.4333875,
+     "datum": "Fri, 09 Oct 2026 06:06:33 GMT",
+     "naechste_region": "Alta Mogiana (BR)",
+     "entfernung_km": 201
+    },
     {
      "titel": "Drought is on going in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
      "link": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1018545",
@@ -544,13 +555,13 @@
        "gewicht": 20,
        "metrik": "niederschlag_pct",
        "einheit": "% vom Normal",
-       "wert": 55.0,
-       "wert_beobachtet": 44.0,
+       "wert": 51.0,
+       "wert_beobachtet": 48.0,
        "stufe": 2,
        "basis": "beobachtet",
        "details": {
-        "ist_mm": 126.9,
-        "normal_mm": 231.8
+        "ist_mm": 120.1,
+        "normal_mm": 233.4
        }
       }
      ],
@@ -558,7 +569,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 55.0,
+       "wert": 51.0,
        "einheit": "% vom Normal",
        "stufe": 2,
        "hinweis": null
@@ -566,7 +577,7 @@
       {
        "regel": "frost_winter",
        "name": "Starkfrost im Winter",
-       "wert": 3.9,
+       "wert": 1.6,
        "einheit": "°C",
        "stufe": 0,
        "hinweis": null
@@ -588,7 +599,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 78.0,
+       "wert": 76.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -622,13 +633,13 @@
        "gewicht": 6,
        "metrik": "niederschlag_pct",
        "einheit": "% vom Normal",
-       "wert": 64.0,
-       "wert_beobachtet": 56.0,
+       "wert": 61.0,
+       "wert_beobachtet": 60.0,
        "stufe": 1,
        "basis": "beobachtet",
        "details": {
-        "ist_mm": 141.6,
-        "normal_mm": 221.3
+        "ist_mm": 136.5,
+        "normal_mm": 223.1
        }
       }
      ],
@@ -636,7 +647,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 64.0,
+       "wert": 61.0,
        "einheit": "% vom Normal",
        "stufe": 1,
        "hinweis": null
@@ -688,7 +699,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 91.0,
+       "wert": 94.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -696,7 +707,7 @@
       {
        "regel": "frost_winter",
        "name": "Starkfrost im Winter",
-       "wert": 0.2,
+       "wert": 1.2,
        "einheit": "°C",
        "stufe": 0,
        "hinweis": null
@@ -718,7 +729,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 106.0,
+       "wert": 110.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -762,7 +773,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 115.0,
+       "wert": 99.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -770,7 +781,7 @@
       {
        "regel": "frost_winter",
        "name": "Starkfrost im Winter",
-       "wert": 6.5,
+       "wert": 4.1,
        "einheit": "°C",
        "stufe": 0,
        "hinweis": null
@@ -792,7 +803,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 247.0,
+       "wert": 250.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -836,7 +847,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 76.0,
+       "wert": 95.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -844,7 +855,7 @@
       {
        "regel": "frost_winter",
        "name": "Starkfrost im Winter",
-       "wert": -0.1,
+       "wert": -0.3,
        "einheit": "°C",
        "stufe": 0,
        "hinweis": null
@@ -870,13 +881,13 @@
        "gewicht": 3,
        "metrik": "niederschlag_pct",
        "einheit": "% vom Normal",
-       "wert": 61.0,
-       "wert_beobachtet": 58.0,
+       "wert": 67.0,
+       "wert_beobachtet": 60.0,
        "stufe": 1,
        "basis": "beobachtet",
        "details": {
-        "ist_mm": 124.0,
-        "normal_mm": 203.2
+        "ist_mm": 136.4,
+        "normal_mm": 204.8
        }
       }
      ],
@@ -884,7 +895,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 61.0,
+       "wert": 67.0,
        "einheit": "% vom Normal",
        "stufe": 1,
        "hinweis": null
@@ -945,7 +956,7 @@
     "kausalkette": [
      {
       "schritt": "Ereignis",
-      "text": "Jaén (ES): 55 % des normalen Niederschlags; Sevilla/Granada (ES): 64 % des normalen Niederschlags; Fès-Meknès (MA): 61 % des normalen Niederschlags. Basis: beobachtet."
+      "text": "Jaén (ES): 51 % des normalen Niederschlags; Sevilla/Granada (ES): 61 % des normalen Niederschlags; Fès-Meknès (MA): 67 % des normalen Niederschlags. Basis: beobachtet."
      },
      {
       "schritt": "Wirkung auf die Pflanze",
@@ -1018,13 +1029,13 @@
       "gewicht": 20,
       "metrik": "niederschlag_pct",
       "einheit": "% vom Normal",
-      "wert": 55.0,
-      "wert_beobachtet": 44.0,
+      "wert": 51.0,
+      "wert_beobachtet": 48.0,
       "stufe": 2,
       "basis": "beobachtet",
       "details": {
-       "ist_mm": 126.9,
-       "normal_mm": 231.8
+       "ist_mm": 120.1,
+       "normal_mm": 233.4
       }
      },
      {
@@ -1035,13 +1046,13 @@
       "gewicht": 6,
       "metrik": "niederschlag_pct",
       "einheit": "% vom Normal",
-      "wert": 64.0,
-      "wert_beobachtet": 56.0,
+      "wert": 61.0,
+      "wert_beobachtet": 60.0,
       "stufe": 1,
       "basis": "beobachtet",
       "details": {
-       "ist_mm": 141.6,
-       "normal_mm": 221.3
+       "ist_mm": 136.5,
+       "normal_mm": 223.1
       }
      },
      {
@@ -1052,13 +1063,13 @@
       "gewicht": 3,
       "metrik": "niederschlag_pct",
       "einheit": "% vom Normal",
-      "wert": 61.0,
-      "wert_beobachtet": 58.0,
+      "wert": 67.0,
+      "wert_beobachtet": 60.0,
       "stufe": 1,
       "basis": "beobachtet",
       "details": {
-       "ist_mm": 124.0,
-       "normal_mm": 203.2
+       "ist_mm": 136.4,
+       "normal_mm": 204.8
       }
      }
     ],
@@ -1085,8 +1096,8 @@
    "exposure_beispiel": true
   }
  ],
- "erstellt": "2026-12-16T15:23+00:00",
- "stichtag": "2026-12-16",
+ "erstellt": "2026-12-17T10:57+00:00",
+ "stichtag": "2026-12-17",
  "demo": false,
  "enso": {
   "phase": "el_nino",
@@ -1205,7 +1216,7 @@
   {
    "name": "Katastrophenmeldungen (GDACS)",
    "ok": true,
-   "hinweis": "215 Ereignisse"
+   "hinweis": "243 Ereignisse"
   }
  ],
  "beispiel_beschaffung": true,
