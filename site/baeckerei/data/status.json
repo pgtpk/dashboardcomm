@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-14T23:37+00:00",
+ "erstellt": "2026-12-21T13:48+00:00",
  "quellen_status": [
   {
    "name": "Erzeugerpreise Mahl- und Schälmühlen",
@@ -34,7 +34,7 @@
   {
    "name": "Verbraucherpreise Brot und Backwaren (HVPI)",
    "ok": true,
-   "hinweis": "Eurostat · bis 2026-10 · Monthly, Index, 2025=100, Bread and bakery products (ND), Germany"
+   "hinweis": "Eurostat · bis 2026-11 · Monthly, Index, 2025=100, Bread and bakery products (ND), Germany"
   },
   {
    "name": "Brotweizen",
@@ -44,17 +44,17 @@
   {
    "name": "Roggen",
    "ok": true,
-   "hinweis": "Agri-food · bis 2026-11 · Milling rye, Mannheim, Departure from silo - after some storage - on truck or other transport means"
+   "hinweis": "Agri-food · bis 2026-12 · Milling rye, Mannheim, Departure from silo - after some storage - on truck or other transport means"
   },
   {
    "name": "Butter",
    "ok": true,
-   "hinweis": "Agri-food · bis 2026-11 · BUTTER"
+   "hinweis": "Agri-food · bis 2026-12 · BUTTER"
   },
   {
    "name": "Eier (Bodenhaltung)",
    "ok": true,
-   "hinweis": "Agri-food · bis 2026-11 · Barn"
+   "hinweis": "Agri-food · bis 2026-12 · Barn"
   },
   {
    "name": "Weißzucker (EU-Durchschnitt)",
@@ -74,17 +74,17 @@
   {
    "name": "OpenStreetMap Niedersachsen",
    "ok": true,
-   "hinweis": "3446 Bäckereien"
+   "hinweis": "3448 Bäckereien"
   },
   {
    "name": "OpenStreetMap Schleswig-Holstein",
    "ok": true,
-   "hinweis": "1218 Bäckereien"
+   "hinweis": "1217 Bäckereien"
   },
   {
    "name": "OpenStreetMap Mecklenburg-Vorpommern",
-   "ok": true,
-   "hinweis": "632 Bäckereien"
+   "ok": false,
+   "hinweis": "Overpass: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "name": "Bundesgesetzblatt (RSS)",
@@ -94,7 +94,7 @@
   {
    "name": "Nachrichten: Google News (RSS)",
    "ok": true,
-   "hinweis": "9/9 Abfragen, 476 Artikel"
+   "hinweis": "9/9 Abfragen, 464 Artikel"
   },
   {
    "name": "Nachrichten: GDELT",
