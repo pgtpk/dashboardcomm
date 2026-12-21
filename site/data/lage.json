@@ -138,7 +138,7 @@
       {
        "regel": "duerre_fruchtfuellung_br",
        "name": "Dürre in der Kirschentwicklung (Brasilien)",
-       "wert": 100.0,
+       "wert": 99.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -161,7 +161,7 @@
       {
        "regel": "duerre_fruchtfuellung_br",
        "name": "Dürre in der Kirschentwicklung (Brasilien)",
-       "wert": 85.0,
+       "wert": 84.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -184,7 +184,7 @@
       {
        "regel": "duerre_fruchtfuellung_br",
        "name": "Dürre in der Kirschentwicklung (Brasilien)",
-       "wert": 85.0,
+       "wert": 84.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -207,7 +207,7 @@
       {
        "regel": "duerre_fruchtfuellung_br",
        "name": "Dürre in der Kirschentwicklung (Brasilien)",
-       "wert": 98.0,
+       "wert": 97.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -230,7 +230,7 @@
       {
        "regel": "duerre_fruchtfuellung_br",
        "name": "Dürre in der Kirschentwicklung (Brasilien)",
-       "wert": 85.0,
+       "wert": 84.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -253,7 +253,7 @@
       {
        "regel": "regen_ernte_vietnam",
        "name": "Starkregen zur Ernte (Vietnam)",
-       "wert": 116.0,
+       "wert": 126.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -276,7 +276,7 @@
       {
        "regel": "nass_kolumbien",
        "name": "Anhaltende Nässe in Kolumbien",
-       "wert": 41.0,
+       "wert": 44.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -322,7 +322,7 @@
       {
        "regel": "duerre_ostafrika_indonesien",
        "name": "Trockenheit Ostafrika / Indonesien",
-       "wert": 85.0,
+       "wert": 95.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -345,7 +345,7 @@
       {
        "regel": "duerre_ostafrika_indonesien",
        "name": "Trockenheit Ostafrika / Indonesien",
-       "wert": 78.0,
+       "wert": 81.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -368,7 +368,7 @@
       {
        "regel": "duerre_ostafrika_indonesien",
        "name": "Trockenheit Ostafrika / Indonesien",
-       "wert": 87.0,
+       "wert": 88.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -391,7 +391,7 @@
       {
        "regel": "duerre_ostafrika_indonesien",
        "name": "Trockenheit Ostafrika / Indonesien",
-       "wert": 99.0,
+       "wert": 106.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -423,7 +423,18 @@
    "hypothese": null,
    "meldungen": [
     {
-     "titel": "Green forest fire notification in Uganda, South Sudan",
+     "titel": "Green flood alert in Ecuador, Indonesia",
+     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325",
+     "typ": "FL",
+     "stufe": "Green",
+     "lat": -4.0035183,
+     "lon": 101.8393474,
+     "datum": "Fri, 18 Dec 2026 11:35:45 GMT",
+     "naechste_region": "Lampung (ID)",
+     "entfernung_km": 329
+    },
+    {
+     "titel": "Green forest fire notification in South Sudan, Uganda",
      "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034622",
      "typ": "WF",
      "stufe": "Green",
@@ -440,7 +451,7 @@
      "stufe": "Green",
      "lat": 4.093749734604228,
      "lon": 31.78844048590738,
-     "datum": "Sun, 20 Dec 2026 09:29:45 GMT",
+     "datum": "Mon, 21 Dec 2026 08:42:53 GMT",
      "naechste_region": "Zentral-Uganda (UG)",
      "entfernung_km": 391
     },
@@ -544,13 +555,13 @@
        "gewicht": 20,
        "metrik": "niederschlag_pct",
        "einheit": "% vom Normal",
-       "wert": 48.0,
+       "wert": 47.0,
        "wert_beobachtet": 51.0,
        "stufe": 2,
        "basis": "beobachtet",
        "details": {
-        "ist_mm": 113.2,
-        "normal_mm": 238.1
+        "ist_mm": 112.2,
+        "normal_mm": 239.6
        }
       }
      ],
@@ -558,7 +569,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 48.0,
+       "wert": 47.0,
        "einheit": "% vom Normal",
        "stufe": 2,
        "hinweis": null
@@ -566,7 +577,7 @@
       {
        "regel": "frost_winter",
        "name": "Starkfrost im Winter",
-       "wert": 3.0,
+       "wert": 4.1,
        "einheit": "°C",
        "stufe": 0,
        "hinweis": null
@@ -597,8 +608,8 @@
        "stufe": 1,
        "basis": "Prognose",
        "details": {
-        "ist_mm": 175.0,
-        "normal_mm": 241.8
+        "ist_mm": 175.1,
+        "normal_mm": 243.6
        }
       }
      ],
@@ -640,13 +651,13 @@
        "gewicht": 6,
        "metrik": "niederschlag_pct",
        "einheit": "% vom Normal",
-       "wert": 58.0,
+       "wert": 59.0,
        "wert_beobachtet": 62.0,
        "stufe": 2,
        "basis": "Prognose",
        "details": {
-        "ist_mm": 132.8,
-        "normal_mm": 228.1
+        "ist_mm": 134.4,
+        "normal_mm": 229.7
        }
       }
      ],
@@ -654,7 +665,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 58.0,
+       "wert": 59.0,
        "einheit": "% vom Normal",
        "stufe": 2,
        "hinweis": null
@@ -714,7 +725,7 @@
       {
        "regel": "frost_winter",
        "name": "Starkfrost im Winter",
-       "wert": 1.7,
+       "wert": 1.9,
        "einheit": "°C",
        "stufe": 0,
        "hinweis": null
@@ -736,7 +747,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 108.0,
+       "wert": 107.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -763,12 +774,12 @@
        "metrik": "niederschlag_pct",
        "einheit": "% vom Normal",
        "wert": 75.0,
-       "wert_beobachtet": 77.0,
+       "wert_beobachtet": 78.0,
        "stufe": 1,
        "basis": "Prognose",
        "details": {
-        "ist_mm": 241.3,
-        "normal_mm": 321.6
+        "ist_mm": 241.8,
+        "normal_mm": 322.5
        }
       }
      ],
@@ -798,7 +809,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 106.0,
+       "wert": 99.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -806,7 +817,7 @@
       {
        "regel": "frost_winter",
        "name": "Starkfrost im Winter",
-       "wert": 4.9,
+       "wert": 5.8,
        "einheit": "°C",
        "stufe": 0,
        "hinweis": null
@@ -828,7 +839,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 241.0,
+       "wert": 239.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -876,13 +887,13 @@
        "gewicht": 6,
        "metrik": "niederschlag_pct",
        "einheit": "% vom Normal",
-       "wert": 75.0,
+       "wert": 73.0,
        "wert_beobachtet": 78.0,
        "stufe": 1,
        "basis": "Prognose",
        "details": {
-        "ist_mm": 234.7,
-        "normal_mm": 314.8
+        "ist_mm": 232.1,
+        "normal_mm": 318.1
        }
       }
      ],
@@ -890,7 +901,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 75.0,
+       "wert": 73.0,
        "einheit": "% vom Normal",
        "stufe": 1,
        "hinweis": null
@@ -925,12 +936,12 @@
        "metrik": "niederschlag_pct",
        "einheit": "% vom Normal",
        "wert": 58.0,
-       "wert_beobachtet": 63.0,
+       "wert_beobachtet": 62.0,
        "stufe": 2,
        "basis": "Prognose",
        "details": {
-        "ist_mm": 120.9,
-        "normal_mm": 209.5
+        "ist_mm": 123.4,
+        "normal_mm": 211.0
        }
       }
      ],
@@ -988,7 +999,7 @@
     "kausalkette": [
      {
       "schritt": "Ereignis",
-      "text": "Jaén (ES): 48 % des normalen Niederschlags; Sevilla/Granada (ES): 58 % des normalen Niederschlags; Fès-Meknès (MA): 58 % des normalen Niederschlags; Córdoba (ES): 72 % des normalen Niederschlags (+2 weitere). Basis: beobachtet."
+      "text": "Jaén (ES): 47 % des normalen Niederschlags; Sevilla/Granada (ES): 59 % des normalen Niederschlags; Fès-Meknès (MA): 58 % des normalen Niederschlags; Córdoba (ES): 72 % des normalen Niederschlags (+2 weitere). Basis: beobachtet."
      },
      {
       "schritt": "Wirkung auf die Pflanze",
@@ -1061,13 +1072,13 @@
       "gewicht": 20,
       "metrik": "niederschlag_pct",
       "einheit": "% vom Normal",
-      "wert": 48.0,
+      "wert": 47.0,
       "wert_beobachtet": 51.0,
       "stufe": 2,
       "basis": "beobachtet",
       "details": {
-       "ist_mm": 113.2,
-       "normal_mm": 238.1
+       "ist_mm": 112.2,
+       "normal_mm": 239.6
       }
      },
      {
@@ -1078,13 +1089,13 @@
       "gewicht": 6,
       "metrik": "niederschlag_pct",
       "einheit": "% vom Normal",
-      "wert": 58.0,
+      "wert": 59.0,
       "wert_beobachtet": 62.0,
       "stufe": 2,
       "basis": "Prognose",
       "details": {
-       "ist_mm": 132.8,
-       "normal_mm": 228.1
+       "ist_mm": 134.4,
+       "normal_mm": 229.7
       }
      },
      {
@@ -1096,12 +1107,12 @@
       "metrik": "niederschlag_pct",
       "einheit": "% vom Normal",
       "wert": 58.0,
-      "wert_beobachtet": 63.0,
+      "wert_beobachtet": 62.0,
       "stufe": 2,
       "basis": "Prognose",
       "details": {
-       "ist_mm": 120.9,
-       "normal_mm": 209.5
+       "ist_mm": 123.4,
+       "normal_mm": 211.0
       }
      },
      {
@@ -1117,8 +1128,8 @@
       "stufe": 1,
       "basis": "Prognose",
       "details": {
-       "ist_mm": 175.0,
-       "normal_mm": 241.8
+       "ist_mm": 175.1,
+       "normal_mm": 243.6
       }
      },
      {
@@ -1130,12 +1141,12 @@
       "metrik": "niederschlag_pct",
       "einheit": "% vom Normal",
       "wert": 75.0,
-      "wert_beobachtet": 77.0,
+      "wert_beobachtet": 78.0,
       "stufe": 1,
       "basis": "Prognose",
       "details": {
-       "ist_mm": 241.3,
-       "normal_mm": 321.6
+       "ist_mm": 241.8,
+       "normal_mm": 322.5
       }
      },
      {
@@ -1146,13 +1157,13 @@
       "gewicht": 6,
       "metrik": "niederschlag_pct",
       "einheit": "% vom Normal",
-      "wert": 75.0,
+      "wert": 73.0,
       "wert_beobachtet": 78.0,
       "stufe": 1,
       "basis": "Prognose",
       "details": {
-       "ist_mm": 234.7,
-       "normal_mm": 314.8
+       "ist_mm": 232.1,
+       "normal_mm": 318.1
       }
      }
     ],
@@ -1175,12 +1186,24 @@
      }
     ]
    },
-   "meldungen": [],
+   "meldungen": [
+    {
+     "titel": "Green flood alert in Italy",
+     "link": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
+     "typ": "FL",
+     "stufe": "Green",
+     "lat": 41.3906237,
+     "lon": 14.2031994,
+     "datum": "Mon, 21 Dec 2026 08:33:36 GMT",
+     "naechste_region": "Apulien (IT)",
+     "entfernung_km": 225
+    }
+   ],
    "exposure_beispiel": true
   }
  ],
- "erstellt": "2026-12-20T10:09+00:00",
- "stichtag": "2026-12-20",
+ "erstellt": "2026-12-21T11:49+00:00",
+ "stichtag": "2026-12-21",
  "demo": false,
  "enso": {
   "phase": "el_nino",
@@ -1299,7 +1322,7 @@
   {
    "name": "Katastrophenmeldungen (GDACS)",
    "ok": true,
-   "hinweis": "290 Ereignisse"
+   "hinweis": "279 Ereignisse"
   }
  ],
  "beispiel_beschaffung": true,
