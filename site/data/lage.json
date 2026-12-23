@@ -138,7 +138,7 @@
       {
        "regel": "duerre_fruchtfuellung_br",
        "name": "Dürre in der Kirschentwicklung (Brasilien)",
-       "wert": 97.0,
+       "wert": 94.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -161,7 +161,7 @@
       {
        "regel": "duerre_fruchtfuellung_br",
        "name": "Dürre in der Kirschentwicklung (Brasilien)",
-       "wert": 82.0,
+       "wert": 80.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -184,7 +184,7 @@
       {
        "regel": "duerre_fruchtfuellung_br",
        "name": "Dürre in der Kirschentwicklung (Brasilien)",
-       "wert": 81.0,
+       "wert": 79.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -207,7 +207,7 @@
       {
        "regel": "duerre_fruchtfuellung_br",
        "name": "Dürre in der Kirschentwicklung (Brasilien)",
-       "wert": 97.0,
+       "wert": 95.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -230,7 +230,7 @@
       {
        "regel": "duerre_fruchtfuellung_br",
        "name": "Dürre in der Kirschentwicklung (Brasilien)",
-       "wert": 81.0,
+       "wert": 80.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -253,7 +253,7 @@
       {
        "regel": "regen_ernte_vietnam",
        "name": "Starkregen zur Ernte (Vietnam)",
-       "wert": 127.0,
+       "wert": 134.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -276,7 +276,7 @@
       {
        "regel": "nass_kolumbien",
        "name": "Anhaltende Nässe in Kolumbien",
-       "wert": 44.0,
+       "wert": 49.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -322,7 +322,7 @@
       {
        "regel": "duerre_ostafrika_indonesien",
        "name": "Trockenheit Ostafrika / Indonesien",
-       "wert": 91.0,
+       "wert": 96.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -345,7 +345,7 @@
       {
        "regel": "duerre_ostafrika_indonesien",
        "name": "Trockenheit Ostafrika / Indonesien",
-       "wert": 84.0,
+       "wert": 86.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -368,7 +368,7 @@
       {
        "regel": "duerre_ostafrika_indonesien",
        "name": "Trockenheit Ostafrika / Indonesien",
-       "wert": 96.0,
+       "wert": 94.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -391,7 +391,7 @@
       {
        "regel": "duerre_ostafrika_indonesien",
        "name": "Trockenheit Ostafrika / Indonesien",
-       "wert": 106.0,
+       "wert": 102.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -443,7 +443,30 @@
     "hinweis": null
    },
    "hypothese": null,
-   "meldungen": [],
+   "meldungen": [
+    {
+     "titel": "Green forest fire notification in Uganda, South Sudan",
+     "link": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034622",
+     "typ": "WF",
+     "stufe": "Green",
+     "lat": 3.84619480637103,
+     "lon": 31.899868432877504,
+     "datum": "Sat, 19 Dec 2026 12:28:02 GMT",
+     "naechste_region": "Zentral-Uganda (UG)",
+     "entfernung_km": 362
+    },
+    {
+     "titel": "Drought is on going in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
+     "link": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1018545",
+     "typ": "DR",
+     "stufe": "Orange",
+     "lat": 13.746,
+     "lon": 107.999,
+     "datum": "Thu, 30 Apr 2026 13:07:47 GMT",
+     "naechste_region": "Zentrales Hochland (VN)",
+     "entfernung_km": 120
+    }
+   ],
    "exposure_beispiel": true
   },
   {
@@ -532,13 +555,13 @@
        "gewicht": 20,
        "metrik": "niederschlag_pct",
        "einheit": "% vom Normal",
-       "wert": 55.0,
+       "wert": 47.0,
        "wert_beobachtet": 50.0,
        "stufe": 2,
        "basis": "beobachtet",
        "details": {
-        "ist_mm": 133.1,
-        "normal_mm": 241.2
+        "ist_mm": 113.2,
+        "normal_mm": 242.8
        }
       }
      ],
@@ -546,7 +569,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 55.0,
+       "wert": 47.0,
        "einheit": "% vom Normal",
        "stufe": 2,
        "hinweis": null
@@ -554,7 +577,7 @@
       {
        "regel": "frost_winter",
        "name": "Starkfrost im Winter",
-       "wert": -1.0,
+       "wert": 0.8,
        "einheit": "°C",
        "stufe": 0,
        "hinweis": null
@@ -580,13 +603,13 @@
        "gewicht": 9,
        "metrik": "niederschlag_pct",
        "einheit": "% vom Normal",
-       "wert": 74.0,
-       "wert_beobachtet": 78.0,
+       "wert": 72.0,
+       "wert_beobachtet": 77.0,
        "stufe": 1,
        "basis": "Prognose",
        "details": {
-        "ist_mm": 181.1,
-        "normal_mm": 245.4
+        "ist_mm": 177.4,
+        "normal_mm": 247.2
        }
       }
      ],
@@ -594,7 +617,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 74.0,
+       "wert": 72.0,
        "einheit": "% vom Normal",
        "stufe": 1,
        "hinweis": null
@@ -602,7 +625,7 @@
       {
        "regel": "frost_winter",
        "name": "Starkfrost im Winter",
-       "wert": -0.7,
+       "wert": 1.5,
        "einheit": "°C",
        "stufe": 0,
        "hinweis": null
@@ -628,13 +651,13 @@
        "gewicht": 6,
        "metrik": "niederschlag_pct",
        "einheit": "% vom Normal",
-       "wert": 58.0,
-       "wert_beobachtet": 61.0,
+       "wert": 56.0,
+       "wert_beobachtet": 60.0,
        "stufe": 2,
-       "basis": "Prognose",
+       "basis": "beobachtet",
        "details": {
-        "ist_mm": 133.0,
-        "normal_mm": 231.3
+        "ist_mm": 129.4,
+        "normal_mm": 232.9
        }
       }
      ],
@@ -642,7 +665,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 58.0,
+       "wert": 56.0,
        "einheit": "% vom Normal",
        "stufe": 2,
        "hinweis": null
@@ -672,7 +695,7 @@
       {
        "regel": "frost_winter",
        "name": "Starkfrost im Winter",
-       "wert": -2.6,
+       "wert": -0.6,
        "einheit": "°C",
        "stufe": 0,
        "hinweis": null
@@ -694,7 +717,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 90.0,
+       "wert": 91.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -702,7 +725,7 @@
       {
        "regel": "frost_winter",
        "name": "Starkfrost im Winter",
-       "wert": 0.0,
+       "wert": -0.0,
        "einheit": "°C",
        "stufe": 0,
        "hinweis": null
@@ -750,13 +773,13 @@
        "gewicht": 6,
        "metrik": "niederschlag_pct",
        "einheit": "% vom Normal",
-       "wert": 73.0,
-       "wert_beobachtet": 75.0,
+       "wert": 75.0,
+       "wert_beobachtet": 76.0,
        "stufe": 1,
-       "basis": "beobachtet",
+       "basis": "Prognose",
        "details": {
-        "ist_mm": 236.1,
-        "normal_mm": 323.4
+        "ist_mm": 243.5,
+        "normal_mm": 324.2
        }
       }
      ],
@@ -764,7 +787,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 73.0,
+       "wert": 75.0,
        "einheit": "% vom Normal",
        "stufe": 1,
        "hinweis": null
@@ -786,7 +809,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 98.0,
+       "wert": 116.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -794,7 +817,7 @@
       {
        "regel": "frost_winter",
        "name": "Starkfrost im Winter",
-       "wert": 4.4,
+       "wert": 6.3,
        "einheit": "°C",
        "stufe": 0,
        "hinweis": null
@@ -816,7 +839,7 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 236.0,
+       "wert": 241.0,
        "einheit": "% vom Normal",
        "stufe": 0,
        "hinweis": null
@@ -853,34 +876,16 @@
      "lat": 37.84,
      "lon": 27.84,
      "gewicht": 6,
-     "stufe": 1,
-     "stufe_label": "Beobachten",
-     "signale": [
-      {
-       "regel": "duerre_halbjahr",
-       "regel_name": "Langanhaltende Dürre (6 Monate)",
-       "region": "aydin",
-       "region_name": "Aydın (TR)",
-       "gewicht": 6,
-       "metrik": "niederschlag_pct",
-       "einheit": "% vom Normal",
-       "wert": 73.0,
-       "wert_beobachtet": 80.0,
-       "stufe": 1,
-       "basis": "Prognose",
-       "details": {
-        "ist_mm": 236.2,
-        "normal_mm": 321.5
-       }
-      }
-     ],
+     "stufe": 0,
+     "stufe_label": "Unauffällig",
+     "signale": [],
      "messungen": [
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 73.0,
+       "wert": 93.0,
        "einheit": "% vom Normal",
-       "stufe": 1,
+       "stufe": 0,
        "hinweis": null
       },
       {
@@ -901,8 +906,8 @@
      "lat": 33.9,
      "lon": -5.55,
      "gewicht": 3,
-     "stufe": 1,
-     "stufe_label": "Beobachten",
+     "stufe": 2,
+     "stufe_label": "Warnung",
      "signale": [
       {
        "regel": "duerre_halbjahr",
@@ -912,13 +917,13 @@
        "gewicht": 3,
        "metrik": "niederschlag_pct",
        "einheit": "% vom Normal",
-       "wert": 63.0,
-       "wert_beobachtet": 62.0,
-       "stufe": 1,
-       "basis": "beobachtet",
+       "wert": 56.0,
+       "wert_beobachtet": 61.0,
+       "stufe": 2,
+       "basis": "Prognose",
        "details": {
-        "ist_mm": 132.9,
-        "normal_mm": 212.4
+        "ist_mm": 120.1,
+        "normal_mm": 213.9
        }
       }
      ],
@@ -926,9 +931,9 @@
       {
        "regel": "duerre_halbjahr",
        "name": "Langanhaltende Dürre (6 Monate)",
-       "wert": 63.0,
+       "wert": 56.0,
        "einheit": "% vom Normal",
-       "stufe": 1,
+       "stufe": 2,
        "hinweis": null
       }
      ],
@@ -965,7 +970,7 @@
     "haupt_regel": "duerre_halbjahr",
     "stufe": 3,
     "stufe_label": "Kritisch",
-    "kernaussage": "Langanhaltende Dürre (6 Monate) in 6 Region(en). Erwartete Richtung Weltmarkt: steigend, indikativ moderat bis deutlich (ca. 8–20 %). Einkaufspreise voraussichtlich betroffen zwischen Januar 2027 und April 2027.",
+    "kernaussage": "Langanhaltende Dürre (6 Monate) in 5 Region(en). Erwartete Richtung Weltmarkt: steigend, indikativ moderat bis deutlich (ca. 8–20 %). Einkaufspreise voraussichtlich betroffen zwischen Januar 2027 und April 2027.",
     "richtung": "steigend",
     "ausmass": "moderat bis deutlich (ca. 8–20 %)",
     "ausmass_hinweis": "Indikative Größenordnung als Regelannahme (Ampel × Marktpuffer) – mit Backtests kalibrieren.",
@@ -978,7 +983,7 @@
     "konfidenz": "mittel",
     "konfidenz_gruende": [
      "durch Messwerte bestätigt",
-     "6 Regionen betroffen"
+     "5 Regionen betroffen"
     ],
     "eingepreist": {
      "status": "offen",
@@ -987,7 +992,7 @@
     "kausalkette": [
      {
       "schritt": "Ereignis",
-      "text": "Jaén (ES): 55 % des normalen Niederschlags; Sevilla/Granada (ES): 58 % des normalen Niederschlags; Córdoba (ES): 74 % des normalen Niederschlags; Apulien (IT): 73 % des normalen Niederschlags (+2 weitere). Basis: beobachtet."
+      "text": "Jaén (ES): 47 % des normalen Niederschlags; Sevilla/Granada (ES): 56 % des normalen Niederschlags; Fès-Meknès (MA): 56 % des normalen Niederschlags; Córdoba (ES): 72 % des normalen Niederschlags (+1 weitere). Basis: beobachtet."
      },
      {
       "schritt": "Wirkung auf die Pflanze",
@@ -995,7 +1000,7 @@
      },
      {
       "schritt": "Angebot",
-      "text": "Betroffene Regionen stehen für rund 50 % der Weltproduktion; gewichteter Angebotsrisiko-Wert 20,4. Marktpuffer: normal."
+      "text": "Betroffene Regionen stehen für rund 44 % der Weltproduktion; gewichteter Angebotsrisiko-Wert 20,4. Marktpuffer: normal."
      },
      {
       "schritt": "Weltmarkt",
@@ -1007,7 +1012,7 @@
      }
     ],
     "gegenindikatoren": [
-     "Ohne Auffälligkeit: Peloponnes (GR), Sfax (TN).",
+     "Ohne Auffälligkeit: Peloponnes (GR), Sfax (TN), Aydın (TR).",
      "Hohe Übertragsbestände aus dem Vorjahr (AICA-Meldungen) puffern eine schwache Ernte.",
      "Gute Ernten in Tunesien, der Türkei oder Griechenland gleichen spanische Ausfälle teilweise aus.",
      "Späte Herbstregen können Fruchtgröße und Ölgehalt noch deutlich verbessern.",
@@ -1060,13 +1065,13 @@
       "gewicht": 20,
       "metrik": "niederschlag_pct",
       "einheit": "% vom Normal",
-      "wert": 55.0,
+      "wert": 47.0,
       "wert_beobachtet": 50.0,
       "stufe": 2,
       "basis": "beobachtet",
       "details": {
-       "ist_mm": 133.1,
-       "normal_mm": 241.2
+       "ist_mm": 113.2,
+       "normal_mm": 242.8
       }
      },
      {
@@ -1077,64 +1082,13 @@
       "gewicht": 6,
       "metrik": "niederschlag_pct",
       "einheit": "% vom Normal",
-      "wert": 58.0,
-      "wert_beobachtet": 61.0,
+      "wert": 56.0,
+      "wert_beobachtet": 60.0,
       "stufe": 2,
-      "basis": "Prognose",
-      "details": {
-       "ist_mm": 133.0,
-       "normal_mm": 231.3
-      }
-     },
-     {
-      "regel": "duerre_halbjahr",
-      "regel_name": "Langanhaltende Dürre (6 Monate)",
-      "region": "cordoba",
-      "region_name": "Córdoba (ES)",
-      "gewicht": 9,
-      "metrik": "niederschlag_pct",
-      "einheit": "% vom Normal",
-      "wert": 74.0,
-      "wert_beobachtet": 78.0,
-      "stufe": 1,
-      "basis": "Prognose",
-      "details": {
-       "ist_mm": 181.1,
-       "normal_mm": 245.4
-      }
-     },
-     {
-      "regel": "duerre_halbjahr",
-      "regel_name": "Langanhaltende Dürre (6 Monate)",
-      "region": "puglia",
-      "region_name": "Apulien (IT)",
-      "gewicht": 6,
-      "metrik": "niederschlag_pct",
-      "einheit": "% vom Normal",
-      "wert": 73.0,
-      "wert_beobachtet": 75.0,
-      "stufe": 1,
       "basis": "beobachtet",
       "details": {
-       "ist_mm": 236.1,
-       "normal_mm": 323.4
-      }
-     },
-     {
-      "regel": "duerre_halbjahr",
-      "regel_name": "Langanhaltende Dürre (6 Monate)",
-      "region": "aydin",
-      "region_name": "Aydın (TR)",
-      "gewicht": 6,
-      "metrik": "niederschlag_pct",
-      "einheit": "% vom Normal",
-      "wert": 73.0,
-      "wert_beobachtet": 80.0,
-      "stufe": 1,
-      "basis": "Prognose",
-      "details": {
-       "ist_mm": 236.2,
-       "normal_mm": 321.5
+       "ist_mm": 129.4,
+       "normal_mm": 232.9
       }
      },
      {
@@ -1145,13 +1099,47 @@
       "gewicht": 3,
       "metrik": "niederschlag_pct",
       "einheit": "% vom Normal",
-      "wert": 63.0,
-      "wert_beobachtet": 62.0,
-      "stufe": 1,
-      "basis": "beobachtet",
+      "wert": 56.0,
+      "wert_beobachtet": 61.0,
+      "stufe": 2,
+      "basis": "Prognose",
       "details": {
-       "ist_mm": 132.9,
-       "normal_mm": 212.4
+       "ist_mm": 120.1,
+       "normal_mm": 213.9
+      }
+     },
+     {
+      "regel": "duerre_halbjahr",
+      "regel_name": "Langanhaltende Dürre (6 Monate)",
+      "region": "cordoba",
+      "region_name": "Córdoba (ES)",
+      "gewicht": 9,
+      "metrik": "niederschlag_pct",
+      "einheit": "% vom Normal",
+      "wert": 72.0,
+      "wert_beobachtet": 77.0,
+      "stufe": 1,
+      "basis": "Prognose",
+      "details": {
+       "ist_mm": 177.4,
+       "normal_mm": 247.2
+      }
+     },
+     {
+      "regel": "duerre_halbjahr",
+      "regel_name": "Langanhaltende Dürre (6 Monate)",
+      "region": "puglia",
+      "region_name": "Apulien (IT)",
+      "gewicht": 6,
+      "metrik": "niederschlag_pct",
+      "einheit": "% vom Normal",
+      "wert": 75.0,
+      "wert_beobachtet": 76.0,
+      "stufe": 1,
+      "basis": "Prognose",
+      "details": {
+       "ist_mm": 243.5,
+       "normal_mm": 324.2
       }
      }
     ],
@@ -1178,8 +1166,8 @@
    "exposure_beispiel": true
   }
  ],
- "erstellt": "2026-12-22T11:37+00:00",
- "stichtag": "2026-12-22",
+ "erstellt": "2026-12-23T11:27+00:00",
+ "stichtag": "2026-12-23",
  "demo": false,
  "enso": {
   "phase": "el_nino",
@@ -1297,8 +1285,8 @@
   },
   {
    "name": "Katastrophenmeldungen (GDACS)",
-   "ok": false,
-   "hinweis": "Abruf fehlgeschlagen: https://www.gdacs.org/xml/rss.xml (HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnectio"
+   "ok": true,
+   "hinweis": "224 Ereignisse"
   }
  ],
  "beispiel_beschaffung": true,
@@ -1309,7 +1297,7 @@
    {
     "rohstoff": "olivenoel",
     "stufe": 3,
-    "text": "**Olivenöl:** Langanhaltende Dürre (6 Monate) in 6 Regionen mit rund 50 % der Weltproduktion. Der Weltmarkt hat noch nicht reagiert; Einkaufspreise voraussichtlich Januar 2027 – April 2027 betroffen (Konfidenz mittel)."
+    "text": "**Olivenöl:** Langanhaltende Dürre (6 Monate) in 5 Regionen mit rund 44 % der Weltproduktion. Der Weltmarkt hat noch nicht reagiert; Einkaufspreise voraussichtlich Januar 2027 – April 2027 betroffen (Konfidenz mittel)."
    },
    {
     "rohstoff": "kaffee",
@@ -1343,9 +1331,9 @@
   "uebersicht_titel": "1 von 2 Rohstoffen mit erhöhtem Einkaufspreisrisiko",
   "rohstoffe": {
    "olivenoel": {
-    "karte": "6 von 12 Anbauregionen zeigen Signale – betroffen sind rund 50 % der Weltproduktion",
+    "karte": "5 von 12 Anbauregionen zeigen Signale – betroffen sind rund 44 % der Weltproduktion",
     "preis": "Weltmarktpreis hat noch nicht reagiert (-2,0 % in 3 Monaten) – das Zeitfenster für Verhandlungen ist offen",
-    "regionen": "Signale konzentrieren sich auf Spanien, Italien, Türkei und Marokko; die übrigen Herkünfte sind unauffällig",
+    "regionen": "Signale konzentrieren sich auf Spanien, Italien und Marokko; die übrigen Herkünfte sind unauffällig",
     "kalender": "Im Dezember verwundbar: Ernte & Winterregen",
     "exposure": "2.220 t (100 %) des Einkaufsvolumens verlieren im Wirkfenster ihre Preisbindung – erste Frist 31.12.2026"
    },
